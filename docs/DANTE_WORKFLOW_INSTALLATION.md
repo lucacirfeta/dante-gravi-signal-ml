@@ -69,6 +69,12 @@ This is an installation diagnostic, not scientific preflight or multi-run
 release qualification. Existing run-specific method/input/calibration/null
 contracts and standalone verifiers remain mandatory; O4b is not enabled by it.
 
+Observed8October2026: fresh offline wheel/base installation with explicit WSL
+scientific worker passed the import diagnostic; base-only environment reported
+missing scientific dependencies as intended. Installed/source CLI/probe bytes
+matched. 73affected regressions PASS; no scientific numerical replay performed.
+Evidence: `artifacts/dante_workflow/common_runtime_diagnostic_20261008/qualification_v1.json`.
+
 Always identify the checkout explicitly when invoking an installed controller
 from another directory:
 

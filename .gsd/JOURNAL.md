@@ -1,5 +1,28 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - Fresh installed common doctor qualification complete
+
+- Freezee68a09d before real import/installed diagnostic. Source doctor actual
+  OS0/workerOS0 imports5coremodules, no constructor/raw/index/model access.
+  Fresh offlinewheel253454B/buildSHA b64d9c8f35fdef729b691cb7a32c1166af322d263a455639b5b640dbe4681431,
+  buildOS0; freshbasevenv/offlineinstallOS0, no system-site-packages.
+- Installed -I diagnostic module origin site-packages, exact installed/source
+  CLI and probe byteparity checkedOS0. Installed doctor with explicit dante_env
+  worker actualOS0/workerOS0/importPASS, emptyworkerstderr. LinuxCPU16/affinity16,
+  Torch8intra-op/16inter-opthreads, RTX5070CUDA13 visible. Settings unchanged;
+  no compute benchmark/utilization or fresh numerical scientific proof.
+- Negative checks: clean basewithoutscientificdeps -> BLOCKED_ENGINE_IMPORT
+  diagnostic; O4b -> BLOCKED_RUN_PROFILE/missingmethod+workflow. DirectWSLhost
+  toolreports1fornegativecommands; separateLinuxsubprocessobserved actualCLI2
+  forboth and outerOS0. No invented exits or scientificFAIL reinterpretation.
+- Source/core stillcheckout-provided, not cleaninstalledscientificwheel/replay.
+  FullscientificE2E,16kmethod/reference/calibration and O4bpreflight stillOPEN.
+  Newqualificationreceipt and08.53SUMMARY/STATE saved; no scientificsource/
+  config, scores, legacyverifier, historicalruns or useruntracked modified.
+- Zero-byteGitlock preserved previously, transientretry cleared without another
+  lock mutation; scopedstage/commit e68a09d succeeded. No originalcreatorclaim.
+  All stages/tests complete, no backgroundjob launched or monitoractivated.
+
 ## 2026-10-08 - Common CLI real scientific import diagnostics
 
 - User reasserts universal reusable pipeline is prerequisite to O4b, then

@@ -1,4 +1,17 @@
 ## Current Position
+- **08.53 common installed runtime diagnostic COMPLETE, not full E2E**:
+  Freezee68a09d,73WSLregressionPASS/26.35s/RuffPASS. Freshofflinewheel/basevenv
+  Linuxext4build/installOS0; installedmoduleorigins/site-packages and exact
+  CLI/diagnosticbytes parityPASS. Source and installed doctor via explicit
+  scientificworker bothOS0/workerOS0/import5coremodules fromintendedcheckout.
+  ObservedCPU16/affinity16/Torchthreads8+16/RTX5070CUDA13, no tuning/utilization
+  or numericalqualification claim. Base-only environment blocked as intended;
+  LinuxCLIexit2 observed separately (directWSLhostreported1 for negatives).
+  O4bmethod/workflow stillnull/BLOCKED_RUN_PROFILE. No new scientific run.
+  Full common scientific E2E stillOPEN; method/reference/input/statistical
+  contracts needed before enabling16k/A1/O4b. Diagnostics are not that gate.
+  Git lock recovered without deletion, originalcreatorunknown; commit succeeded.
+  Useruntracked/histories preserved, no push/promotion/O4b/monitorrestart.
 - **08.53 common scientific environment diagnostic implemented; install check next**:
   Author prioritizes reusable universal pipeline before O4b. Common CLI doctor
   now observes actual core imports in isolated explicit worker Python, versions,

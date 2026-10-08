@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "scope": "INSTALLED_IMPORT_DIAGNOSTIC_ONLY_NOT_SCIENTIFIC_REPLAY",
+  "source_freeze_commit": "e68a09d",
+  "linux_workspace": "/home/atafe/dante_bench/common_doctor_20261008_drFEDZ",
+  "scientific_execution_ready": false,
+  "tests": {"passed": 73, "seconds": 26.35, "os_exit_code": 0, "ruff_lint_and_format": "PASS"},
+  "wheel": {
+    "filename": "dante_workflow-3.8.1-py3-none-any.whl",
+    "bytes": 253454,
+    "build_reported_sha256": "b64d9c8f35fdef729b691cb7a32c1166af322d263a455639b5b640dbe4681431",
+    "offline_build_os_exit_code": 0,
+    "offline_base_install_os_exit_code": 0,
+    "base_env_uses_system_site_packages": false
+  },
+  "installed_module_parity": {
+    "check_os_exit_code": 0,
+    "runtime_diagnostics.py": "5ecb8beea878baafdee5691c6aad73d6f25895a0006148e7f9c07d8104622cd7",
+    "cli.py": "e3f5ac54cd5f676be1f5cb9de8142c9f5488309702d47dbad4421575fc0f759a",
+    "both_installed_bytes_match_source": true,
+    "installed_origin_directory": "/home/atafe/dante_bench/common_doctor_20261008_drFEDZ/base_env/lib/python3.11/site-packages/dante_workflow"
+  },
+  "source_doctor": {"os_exit_code": 0, "worker_exit_code": 0, "status": "PASS_ENGINE_IMPORT_DIAGNOSTIC_ONLY"},
+  "installed_doctor_with_scientific_worker": {
+    "os_exit_code": 0,
+    "worker_exit_code": 0,
+    "status": "PASS_ENGINE_IMPORT_DIAGNOSTIC_ONLY",
+    "scientific_worker_python": "/home/atafe/miniconda/envs/dante_env/bin/python",
+    "imported_core_modules": ["data_loader", "preprocessor", "patch_producer", "encoder", "patch_scorer"],
+    "all_core_origins_match_selected_checkout": true,
+    "worker_stderr": ""
+  },
+  "observed_resources_not_utilization": {
+    "cpu_count": 16,
+    "cpu_affinity_count": 16,
+    "torch_num_threads": 8,
+    "torch_num_interop_threads": 16,
+    "cuda_available": true,
+    "cuda_runtime": "13.0",
+    "device": "NVIDIA GeForce RTX 5070",
+    "torch_version": "2.12.1+cu130",
+    "settings_changed": false
+  },
+  "expected_negative_boundaries": {
+    "verification_parent_os_exit_code": 0,
+    "base_env_doctor_without_scientific_worker": {
+      "linux_cli_exit_code": 2,
+      "status": "BLOCKED_ENGINE_IMPORT_DIAGNOSTIC",
+      "reason": "base_controller_has_no_scientific_dependencies"
+    },
+    "o4b_run_readiness": {
+      "linux_cli_exit_code": 2,
+      "status": "BLOCKED_RUN_PROFILE",
+      "blockers": ["MISSING_DETECTOR_METHOD_CONTRACT", "MISSING_WORKFLOW_ADAPTER_CONTRACT"]
+    },
+    "direct_windows_wsl_launcher_reported_nonzero_exit_code": 1,
+    "linux_cli_exit_codes_observed_separately_via_subprocess": true
+  },
+  "scientific_stages_launched": false,
+  "raw_weights_indices_scores_opened": false,
+  "o4b_or_interrupted_verifier_launched": false,
+  "full_installed_scientific_end_to_end_verified": false
+}
