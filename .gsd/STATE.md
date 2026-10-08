@@ -1,4 +1,47 @@
 ## Current Position
+- **08.57 selective A1 mode PREPARED/TESTED, NOT LAUNCHED**:
+  Author approved context-only transport plus context integrity/fresh replay.
+  Explicit opt-in common profile/adapter, unchanged approved method/catalogue
+  and SAME frozen native reader. Four bounded spawned I/O readers retain
+  order; cache/coalescedHTTP206 only, no full-body fallback. Complete contexts
+  on Linux, existing E originals/partial untouched. New exact ALL-context
+  replay verdict explicitly excludes whole-frameMD5/referencePASS.
+  Final194WSLpassed/11warnings/97.77s/OS0 includes33new tests; RuffPASS.
+  Retained realcatalogue metadata bindingPASS1294/1196/SAMEplanSHA. No real
+  selective acquisition, install rebuild, scientific stage, monitor or O4b.
+  docs/DANTE_A1_SELECTIVE_INPUTS_2026-10-08.md; next separate execution gate.
+- **08.56 acquisition STOPPED BY AUTHOR on2026-10-08 at16:11:36UTC**:
+  Author approved stopping the bulk download and investigating context-only
+  transport. SIGINT sent only to confirmed acquireworker457; workerexit-2,
+  commonCLIexit1 durably observed, ledger verifier NOT_RUN. Controller434,
+  Windows supervisor16712/launcher8736 exited; no verifier launched.
+  Preserved73 complete HDF5 plus one152043520Bpartial, total34683007848B.
+  failure.json/KeyboardInterrupt evidence retained; worker removed its own
+  lock. No manual lock deletion/retry/resume; no admitted input/referencePASS.
+  Bounded single-context rangeprobe OS0/PASS:5012084B versus512416852B,
+  exact655360float64samples/SHA and allfinite; independent local wholefile
+  officialMD5 match.56HTTP206requests/60.87s, noETag/Last-Modified. RuffPASS.
+  Diagnostic only, no wholepopulation/remote wholefilechecksum proof or
+  measured end-to-end speedup. Unchanged scientific sources/configs;
+  new context integrity/replay contract needs author before implementation.
+  Evidence .gsd/debug/A1_RANGE_FEASIBILITY_2026-10-08.md.
+- **08.56 A1 INPUT_ACQUIRE ACTIVE, not admitted/verified**:
+  After authorized storage cleanup, docs-only localcommit0789681 freezes
+  source. Commonplan actualOS0 gives runkey483fa0df99e641de1f5b10783bf87d82acc0768bc9183da6cdf7bfe90b8bce7f.
+  Common adopt-verified through INPUT_CATALOG actualOS0; SAME catalogueSHA
+  4173350d8f18a0cb0fb3cfef102304886a9983b6b5ee00eb0d465fdb609293de,
+ 1196frames/1294identities, freshCAPACITY_AVAILABLE. Read-only verifier only,
+  no second catalogue creation/fetch. AdoptreceiptSHA3a45f15bc03fb497ce091546e41868e7ea41aab4d986ab49f1a73e657ca3f09b.
+  One hidden WMI-owned Windows supervisor16712/WSLlauncher8736 launched
+  2026-10-08T13:44:44UTC; Linux commoncontroller434 -> acquireworker457.
+  First partial actually71303168B by Linuxstat at13:46UTC; no failure, expected
+  context controller.lock457, no run/verifier/commonCLI exit observed yet.
+  Logs E:/dante_cache/dante_workflow/a1_inputs_20261008/acquire_483fa0df;
+  workingcontexts Linuxext4, originalframes E: new a1_native_reference_v1.
+  Common controller launches its standalone verify-acquire only after runOS0.
+  Never independently duplicate/retry/resume stages or edit frozen science.
+  No preprocessing/veto/DINO/indexfit/referencePASS/O4b/monitorrestart.
+  Frozen input-source fixtures remain prior156PASS, not new post-run evidence.
 - **O3a raw deletion COMPLETE; A1 disk shortage RESOLVED at observation**:
   Explicit author `cancella i raw`: only726 rawO3a HDF5 files in
   E:/o3a/H1 and E:/o3a/L1 deleted permanently, actualOS0. Exact inventory

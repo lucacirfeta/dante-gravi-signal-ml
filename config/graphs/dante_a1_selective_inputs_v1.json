@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "profile_id": "a1-selective-inputs-v1",
+  "observing_run": "O4a",
+  "detectors": [
+    "H1",
+    "L1"
+  ],
+  "adapter": "a1_selective_inputs",
+  "stages": [
+    {
+      "name": "INPUT_ACQUIRE",
+      "dependencies": [],
+      "config_refs": [
+        "a1_method",
+        "selective_transport",
+        "selective_worker",
+        "selective_cli",
+        "catalogue_worker",
+        "raw_reader",
+        "transport"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root",
+        "external:pinned_catalogue"
+      ],
+      "expected_outputs": [
+        "a1_selective_context_replay_receipt"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_selective_inputs.py",
+        "--stage",
+        "verify-selective"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "contract_digest": "7736eab72f11ffc0b1030e5bb1507d9d32836fa92c03424bb51ca78b6ddc5dba"
+}

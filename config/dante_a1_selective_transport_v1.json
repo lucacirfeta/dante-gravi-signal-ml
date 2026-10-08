@@ -1,0 +1,29 @@
+{
+  "approval": "author_yes_prepare_and_test_selective_mode_20261008",
+  "catalogue_plan_sha256": "4173350d8f18a0cb0fb3cfef102304886a9983b6b5ee00eb0d465fdb609293de",
+  "catalogue_subdirectory": "a1_inputs_v1/catalogue",
+  "digest": "4cf4bc39cceb9bdff16ba2ee51a5f3ef998109cdad16943ed37650c785e2c3d5",
+  "fresh_replay": "all_contexts_exact_float64",
+  "operational": {
+    "cache_bytes": 16777216,
+    "max_bytes_per_frame_context": 33554432,
+    "max_requests_per_frame_context": 128,
+    "read_ahead_bytes": 1048576,
+    "timeout_seconds": 30,
+    "workers": 4
+  },
+  "output_subdirectory": "a1_selective_inputs_v1/contexts",
+  "schema_version": 1,
+  "scope": "APPROVED_A1_NATIVE_CONTEXTS_ONLY",
+  "source_pins": {
+    "scripts/check_dante_o4a_transfer_metadata.py": "d4c20cf17fb73a68a5c80437bdb6f0154fed08a102c49eb8297ef6cdff59f9de",
+    "scripts/run_dante_a1_inputs.py": "d73432f82a37e2542798f20acae13ecbd1bf96760c533598b9a1aa0ff257f723",
+    "scripts/run_dante_a1_selective_inputs.py": "f8a5a9f9686df609a6c0d9786b2e7674c22033a71214f5db0d84449b5eb0a062",
+    "src/dante_workflow/a1_inputs.py": "cd64066de804bcdec255fa88df82fc8d91b5203b1be6d6b56fed80b2c5bac192",
+    "src/dante_workflow/a1_selective_inputs.py": "11f0660199ae57543ba305c4a083aa84d5716a3c032c7831e340bc30f1a43d75",
+    "src/dante_workflow/calibration_recovery.py": "a1050655fee87552e1763500d3439b967845ac42f4e183a322997af573b53bfe",
+    "src/dante_workflow/calibration_transport.py": "ba7136349fdb48ab2665933f56ebb189aba77d15d7b595e63d322aaceadf09c9"
+  },
+  "transport_id": "a1-selective-native-contexts-v1",
+  "whole_file_md5_verified": false
+}

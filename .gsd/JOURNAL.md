@@ -1,5 +1,87 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - Selective A1 mode prepared/tested, not launched
+
+- Author yes explicitly approves preparing/testing context-only transport,
+  retaining same scientific identities/rate/pad/release and declaring new
+  context integrity/exact fresh replay boundary instead of wholeframeMD5.
+- New standalone selective worker/CLI/contract plus opt-in common adapter and
+  graph. Frozen raw sample primitive/full-frame worker/CLI/method unchanged.
+  Four bounded spawned I/O readers, order preserved, HTTP206/cache budgets,
+  no fallback/retry/resume; all retained contexts reread in standalone verifier.
+- Final observed WSL194passed/11upstreamwarnings/97.77s/actualOS0,33new tests.
+  RuffPASS5changedPython. Real read-only retained catalogue binding printed
+  PASS1294identities/1196frames/1294contexts and SAMEplanSHA, not strain/scoring.
+- Early unusedimports/importcollection and generated configpath errors fixed.
+  Removed only3our newly generated misplaced config copies, regenerated them
+  under intended repo viaapply_patch; no scientific input or user file removed.
+- Existing73originals/partial/failure and interruptedrun remain unchanged.
+  No actual selective acquisition/verifier/science, new installed qualification,
+  monitor/push/O4b. docs/DANTE_A1_SELECTIVE_INPUTS_2026-10-08.md and08.57
+  PLAN/SUMMARY/VERIFICATION record preparation, not a real population PASS.
+
+## 2026-10-08 - Author stops bulk A1 download; bounded range feasibility
+
+- Explicit author approval after proposal to stop download and test partial
+  reads. At16:11:36UTC sent SIGINT only to live acquireworker457. Actual
+  attemptexit-2, commonCLIexit1 in durable supervisor log; verifier NOT_RUN
+  in attempts.jsonl. Controller434, supervisor16712, launcher8736 all exited.
+- Retained73 complete HDF5 and one152043520Bpartial, total34683007848B;
+  failure.json and KeyboardInterrupt traceback preserved. Worker removed
+  its own lock; no deletion, forced SIGKILL, resume or relaunch.
+- Probe .gsd/debug/a1_range_feasibility_20261008.py is isolated diagnostic,
+  not production transport/verifier. Reads one approved context remotely
+  through bounded exact HTTP206 ranges and compares with existing full file;
+  never falls back to full GET. No production/scientific config changes.
+- Initial probe setup failed twice before remote fetch: JSON GPS floating
+  indices, then wrong config section for sample rate. Corrected exact native
+  grid conversion and read versioned noise.sample_rate_hz; no source waiver.
+- Final observed OS0/PASS_BOUNDED_SINGLE_CONTEXT_TRANSPORT_PROBE_ONLY:
+  5012084B/56HTTP206requests/60.87018s vs512416852B fullframe. Exact native
+  655360sample equality/SHA,finitePASS; fresh full localMD5 matches official.
+  NoETag/Last-Modified returned; no remote whole-file checksum proof. Ruff
+  probePASS/OS0. Receipt /home/atafe/dante_bench/a1_range_probe_20261008.json;
+  detailed report .gsd/debug/A1_RANGE_FEASIBILITY_2026-10-08.md.
+  A new versioned context-only verification boundary needs author approval;
+  no production implementation, population-wide probe, resume or speedclaim.
+
+## 2026-10-08 - A1 catalogue adopted; one raw acquisition active
+
+- Local docs-only cleanup commit0789681532fce40fcec79afc55c10c050835f3bd;
+  no scientific/source/config change. Common plan actualOS0, current runkey
+ 483fa0df99e641de1f5b10783bf87d82acc0768bc9183da6cdf7bfe90b8bce7f.
+  Common adopt-verified through INPUT_CATALOG actualOS0, read-only verifier0:
+  PASS_VERIFIED_A1_INPUT_CATALOG_ONLY,1196frames/1294identities, SAME planSHA
+ 4173350d8f18a0cb0fb3cfef102304886a9983b6b5ee00eb0d465fdb609293de.
+  ReceiptSHA3a45f15bc03fb497ce091546e41868e7ea41aab4d986ab49f1a73e657ca3f09b;
+  execution mode ADOPTED_VERIFIED_EXISTING, no repeated catalogue fetch.
+- Fresh capacity from that verifier: rawfree607305990144B,
+  ext4logicalfree823651258368B, rawneed587940205131B/workneed6789586944B,
+  headroom10737418240B/CAPACITY_AVAILABLE. Cphysical backing separately
+  observed313817563136B. Maximum frame516638273B within frozen512MiB
+  transport guard. Destinations absent before launch; exact plan hash verified.
+- One common CLI run through INPUT_ACQUIRE; new-only operational namespace
+  E:/dante_cache/dante_workflow/a1_inputs_20261008/acquire_483fa0df.
+  Launcher syntax PASS, exact HEAD/clean tracked tree/physical capacity guards,
+  archived launcherSHA3ad723a4a3b3cff7ba8cef8160156e0dded2c876f31e0dc0e3d0686014ca8810.
+  Hidden WMI worker starts foreground WSL and records actual terminal exit,
+  never retries or independently launches a verifier. CreationCIM0/launchOS0
+  at13:44:44UTC; supervisor16712 persists after caller exit, WSLlauncher8736
+  and its WSL relay10188 are one chain, not duplicated scientific workers.
+- Observed Linux commoncontroller434 -> acquireworker457, context lock457.
+  First native raw partial71303168B by Linuxstat at13:46UTC, no failure,
+  stdout/stderr empty while common controller captures stage output. Windows
+  Get-Item temporarily reported0B while Linuxstat/process I/O proved growth;
+  monitor authoritative Linux file sizes for an open DrvFS writer.
+  No acquisition/commonCLI/verifier exit or admissionPASS yet. Source/config
+  frozen unchanged; common controller verifies after actual runOS0. No score,
+  preprocessing/model/GPU/indexfit, O4b or automatic monitor restart.
+- Prior scoped156fixturePASS/Ruff evidence remains unchanged, not relabelled
+  post-run validation. Download588GB is network/storage work; no ETA inferred
+  from the first transient sample. On failure retain evidence, no automatic
+  resume/reset/retry; on completion inspect durable stage run/verify exits and
+  full admission before advancing the reference implementation.
+
 ## 2026-10-08 - Explicitly authorized O3a raw deletion; space recovered
 
 - Author `cancella i raw` follows the named726 O3a raw-file proposal. Only
