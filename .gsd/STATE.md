@@ -1,4 +1,21 @@
 ## Current Position
+- **08.58 selective A1 acquisition FAILED, not verified**:
+  Author procedi authorizes one new common CLI INPUT_ACQUIRE plus its automatic
+  standalone full-context exact fresh replay verifier. Freeze b66d272; fresh
+  planOS0/runkey8c4d33c161874e62d328b06db423d2b318cfd0e29d0748c48732b43c7c6b3898.
+  Launch17:06:15UTC08Oct: Windows29180/WSL19528/common432/acquire470,
+  four bounded readers487/490/491/492 and expected ownlock470 observed.
+  End17:08:19UTC: workerOS1/commonCLI1 observed; verifier NOT_RUN. Five complete
+  NPY+receipts retained; no partial/tmp/locks or active controller/pool at audit.
+  HTTP502 Proxy Error triggered failure; HTTPError cannot pickle BufferedReader
+  across spawned pool, masking the HTTP cause in failure.json. Local isolated
+  pickle reproductionOS0/PASS. No numeric/provenance failure observed.
+  Linux selective failure/run evidence preserved; E originals intact.
+  Logs E:/dante_cache/dante_workflow/a1_selective_20261008/acquire_8c4d33c1.
+  Do not duplicate/retry/resume, restart monitor or launch science/O4b.
+  Next technical increment: serialize remote errors safely, tests/new freeze;
+  any new acquisition requires a separate isolated namespace. No retry added.
+  08.58 PLAN/SUMMARY/VERIFICATION record FAILED execution, never admitted PASS.
 - **08.57 selective A1 mode PREPARED/TESTED, NOT LAUNCHED**:
   Author approved context-only transport plus context integrity/fresh replay.
   Explicit opt-in common profile/adapter, unchanged approved method/catalogue

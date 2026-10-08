@@ -1,5 +1,27 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - Selective A1 common CLI FAILED, not verified
+
+- Author procedi: launch one new acquisition and common automatic verifier.
+  Fresh postcommitplan actualOS0, freeze b66d272, runkey8c4d33c161874e62d328b06db423d2b318cfd0e29d0748c48732b43c7c6b3898.
+- New namespace absent, no duplicate controller; capacity sufficient. Launcher
+  parser0errors/archiveSHA checked. CIMreturn0 at17:06:15UTC; hidden independent
+  Windows29180/WSL19528/common432 -> acquire470 -> four spawned487/490/491/492.
+  Ownlock470/no failure observed; actual run/verify exits remain pending.
+- Linux complete contexts only; same pinned1294identities/1196containingframes.
+  Original73HDF5/partial/interruptedrun untouched; no full raw bulk download.
+- Durable E:/dante_cache/dante_workflow/a1_selective_20261008/acquire_8c4d33c1
+  and Linux common ledger. No new scientific stage, suite rerun, push/monitor/O4b.
+  Scientific sources/configs unchanged; launch retains original HEAD identity.
+  Failure notes committed only after all processes ended; no PASS claim.
+- Terminal17:08:19UTC workerOS1/commonCLI1/ledgerNOT_RUN verifier; 5completeNPY
+  +5receipts retained, no partial/tmp/locks or active controller/pool/launcher.
+  HTTP502 Proxy Error underneath unpicklable HTTPError BufferedReader in pool.
+  One local no-network pickle reproduction actualOS0/PASS; no numerical/source
+  mismatch inferred. Failure preserved unchanged; no retry/resume/fix/newrun.
+  Next: error serialization regression/freeze; new isolated run only, no silent
+  retry-policy change.08.58SUMMARY/VERIFICATION distinguish failure from PASS.
+
 ## 2026-10-08 - Selective A1 mode prepared/tested, not launched
 
 - Author yes explicitly approves preparing/testing context-only transport,
