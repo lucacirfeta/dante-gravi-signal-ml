@@ -1,0 +1,84 @@
+{
+  "schema": "dante_o4_transfer_allocation_v1",
+  "scope": "APPROVED_PARTIAL_PLANNING_ONLY_NOT_EXECUTABLE",
+  "approval": "author_procedi_after_08_52_population_budget_checkpoint_2026_10_08",
+  "scientific_execution_ready": false,
+  "detectors": ["H1", "L1"],
+  "budget_sources": {
+    "reference": {
+      "path": "config/dante_o4a_corrected_native_v1.json",
+      "sha256": "c601205d5ceabe9aaca7f15a03afb91467eb23e45cd89d0d1add02397a83850b",
+      "field": "historical_parity.balanced_target_per_detector"
+    },
+    "calibration_and_evaluation": {
+      "path": "config/dante_o4a_corrected_native_calibration_v2.json",
+      "sha256": "f5dd04747b04b1224d1f0158cacc7d1c75040b90d8a97db974a55e5a75200584",
+      "field": "population.target_rows_by_detector",
+      "application_to_new_roles_explicitly_approved": true,
+      "historical_statistical_rules_automatically_adopted": false
+    }
+  },
+  "approved_identity_sources": {
+    "A1.reference": {
+      "descriptor": "artifacts/dante_light/o4a_v1_parity/corrected_native_cohort.json",
+      "descriptor_sha256": "4c0908a8c967c56e0e07f17b1db837819e144bd2c4e8415697545c3997e13b59",
+      "ledger_sha256": "358138d942267b73d5bbd95a8a0204b8dd2f260f1d2797e6cde2f6bd75252b46"
+    },
+    "A1.calibration": {
+      "descriptor": "artifacts/dante_light/o4a_v1_parity/corrected_native_calibration_v2.json",
+      "descriptor_sha256": "a97aacc920f4c95db5a9ad761558aa8a69412d9a0fa1d24254a6923c8083658f",
+      "ledger_sha256": "31438cd2d2df2014732467b99cf15dbcffd5f38cddf4784f1dc74fbe5ab47c00"
+    }
+  },
+  "arms": {
+    "A1": {
+      "run": "O4a",
+      "reference": {"target_by_detector": {"H1": 647, "L1": 647}, "identity_source": "A1.reference"},
+      "calibration": {"target_by_detector": {"H1": 5000, "L1": 5000}, "identity_source": "A1.calibration", "fresh_16k_scoring_required": true},
+      "evaluation": {"target_by_detector": {"H1": 5000, "L1": 5000}, "members": null, "historical_exposure_must_be_reported": true}
+    },
+    "A2": {
+      "run": "O4b",
+      "reference": {"byte_identical_index_from": "A1.reference"},
+      "calibration": {"target_by_detector": {"H1": 5000, "L1": 5000}, "members": null, "fresh_16k_scoring_required": true},
+      "evaluation": {"target_by_detector": {"H1": 5000, "L1": 5000}, "members": null}
+    },
+    "B": {
+      "run": "O4b",
+      "role": "secondary_adapted_reference_comparison_not_guaranteed_upper_bound",
+      "reference": {"target_by_detector": {"H1": 647, "L1": 647}, "members": null},
+      "calibration": {"same_identities_as": "A2.calibration", "own_scores_and_thresholds_required": true},
+      "evaluation": {"same_identities_as": "A2.evaluation"}
+    }
+  },
+  "approved_method_scope_not_qualification": {
+    "sample_rate_hz": 16384,
+    "bandpass_hz": [20, 2000],
+    "q_transform_frequency_range_hz": [20, 2048],
+    "complete_scientific_method_contract": null
+  },
+  "boundaries": {
+    "disjoint_reference_calibration_evaluation_required": true,
+    "complete_padded_context_firewall_required": true,
+    "new_selection_must_not_read_scores": true,
+    "historical_rgb_embedding_score_threshold_reuse_allowed": false,
+    "historical_runs_immutable": true,
+    "v1_included": false,
+    "v1_h1_l1_null_reuse_allowed": false
+  },
+  "pending": {
+    "final_release_gps_dq_admission": null,
+    "new_member_selection_rule_seed_grid_blocks_guards": null,
+    "new_member_ledgers": null,
+    "calibration_validation_statistics_and_nulls": null,
+    "official_method_and_workflow_contracts": null,
+    "fresh_raw_16k_admission": null,
+    "scientific_end_to_end_qualification": null
+  },
+  "execution": {
+    "strain_acquisition_authorized": false,
+    "scientific_stage_launch_authorized": false,
+    "o4b_launch_authorized": false,
+    "production_promotion_authorized": false
+  }
+}

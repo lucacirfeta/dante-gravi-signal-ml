@@ -1,10 +1,23 @@
 ---
 phase: 08-multi-run-productization
 plan: 52
-status: preparation_complete_population_checkpoint
+status: allocation_approved_partial_contract_complete
 ---
 
 # Summary: approved A1/A2/B and native O4a source feasibility
+
+## Latest increment: allocation adopted, execution still gated
+
+- Author approves previous role table: historical A1 calibration identities
+  fresh16k, new5000evaluation/detector; A2 new5000cal+5000eval/detector;
+  B647reference/detector, same A2 cal/eval identities with own scores/thresholds.
+- Disabled allocation config plus8newtests: final8PASS/1.10s/actualOS0,
+  Ruff lint/formatPASS after formatting correction. Exact budget/descriptor
+  pins checked, no new population members or statistical rules selected.
+- Official dispatcher O4a-only and O4b null registry contracts checked live;
+  administrative installation/CLI/UI qualified, scientific16k/O4b NOT done.
+  No raw acquisition, replay, interrupted verifier retry, production promotion
+  or new push. Earlier proposal status below is historical, superseded here.
 
 - Author approved A1/O4a, same-reference A2/O4b and secondary adapted B;
   retained16k/filter20..2000/Q20..2048. Corrected training confirmed1294/647each.

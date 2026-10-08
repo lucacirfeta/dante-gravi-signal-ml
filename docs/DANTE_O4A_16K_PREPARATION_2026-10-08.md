@@ -45,7 +45,16 @@ equivalenza della calibrazione rispetto ai vecchi raw, validità fisica/DQ o
 prestazioni del metodo. L'acquisizione16k e la verifica del contenuto restano
 uno stage futuro esplicito, non una procedura già avviata.
 
-## 3. Separazione dei ruoli: proposta concreta da approvare
+## 3. Separazione dei ruoli: proposta successivamente approvata
+
+**Aggiornamento:** l'autore `procedi, ma questo lo stiamo facendo con la pipeline
+ufficiale? quella è finita?` approva la tabella seguente e il riuso delle sole
+identità di calibrazione A1. I budget non richiedono una nuova conferma.
+La descrizione della proposta originaria è conservata sotto come storico.
+L'allocazione approvata è registrata in
+`config/dante_o4_transfer_allocation_v1.json`, contratto parziale non eseguibile:
+nuovi membri/GPS e decisioni ancora aperte restano null; tutti i flag di
+acquisizione/esecuzione/promozione sono false. Nessun loader attivo lo usa.
 
 La preparazione dei ruoli è autorizzata; non sono stati forniti nuovi numeri
 o GPS di calibrazione/evaluation. Per evitare una scelta silenziosa propongo
@@ -92,16 +101,43 @@ V1 ha il proprio ramo, reference/calibrazione/null: non viene aggiunto qui.
 
 ## Checkpoint e sequenza operativa
 
-Occorre approvare o modificare **la tabella dei ruoli proposta**, in particolare
-il riuso delle sole identità di calibrazione A1 e il budget5000per detector per
-evaluation/calibrazione O4b. La disponibilità del training non è più un blocker.
-Non serve riconfermare A1/A2/B,16k o filtro20–2000/Q20–2048.
+La tabella dei ruoli e il riuso delle sole identità A1 sono ora approvati;
+la disponibilità del training non è più un blocker. Non serve riconfermare
+A1/A2/B, i budget,16k o filtro20–2000/Q20–2048. Restano da congelare GPS,
+regola score-blind e ammissione release/DQ, metodo completo e criteri di
+calibrazione/validazione/null: approvare i budget non seleziona quei valori.
 
 Dopo questa decisione: preparare il contratto concreto di allocazione con GPS e
 regola score-blind, farlo revisionare prima dell'ammissione scientifica,
 acquisizione16k isolata, verifica del contenuto, test/freeze del metodo e solo
 poi nuova reference e qualificazione A1. O4b richiede comunque autorizzazione
 separata dopo readiness. Monitor rimane sospeso; verifier254 non ritentato.
+
+## Pipeline ufficiale: ciò che è finito e ciò che non lo è
+
+Il controllo di disponibilità appena concluso è un'utility di metadati,
+non una run scientifica della pipeline ufficiale. Il contratto parziale nuovo
+registra il disegno: non costruisce reference, non calcola score o soglie.
+
+Il motore scientifico DANTE già utilizzato per O4a/O3a resta il riferimento;
+non viene sostituito da un algoritmo parallelo. Esiste anche il workflow
+ufficiale O4a: `src/dante_workflow/adapters/__init__.py` instrada solo
+`o4a_corrected`. Il registro `config/dante_workflow_runs_v1.json` mantiene
+per O4b `method_contract` e `workflow_contract` null e un vecchio URL4k;
+non è quindi già un ingresso attivo O4b16k. Nessun fallback O4a adottato.
+
+CLI, UI e installazione hanno superato la qualificazione amministrativa
+documentata in `docs/DANTE_WORKFLOW_INSTALLED_BOUNDARY_2026-10-06.md`.
+Questo non conclude la pipeline universale scientifica: restano aperti la
+qualificazione reference/metodo16k, calibrazione numerica verificata, catena
+scientifica end-to-end installata e contratto/preflight O4b. Il verifier
+native_v2 interrotto dall'autore con exit254 non ha PASS_VERIFIED: nessun
+retry/resume è stato eseguito. I risultati storici O4a/O3a non si riaprono.
+
+Nuova verifica proporzionata:8test WSL di bookkeeping PASS/1.10s/OSexit0,
+Ruff lint/formatPASS. Validano flag disabilitati, budget/versioni/descrittori,
+riuso delle sole identità e mancata registrazione attiva; non sono una
+qualificazione scientifica né un nuovo controllo integrale dei raw/ledger.
 
 ## Verifica e limiti tecnici
 

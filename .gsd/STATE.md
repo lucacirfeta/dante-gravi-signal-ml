@@ -1,4 +1,20 @@
 ## Current Position
+- **08.52 role budgets and identity reuse APPROVED; partial contract COMPLETE**:
+  Author `procedi, ma questo lo stiamo facendo con la pipeline ufficiale?
+  quella è finita?` accepts previous allocation table: A1 corrected training,
+  historical calibration identities freshly scored16k; new5000eval/detector;
+  A2 new5000cal+5000eval/detector; B647reference/detector, SAME A2 cal/eval
+  identities with own scores/thresholds. No further budget confirmation needed.
+  config/dante_o4_transfer_allocation_v1.json is disabled planning only,
+  pins both identity descriptors and parent budgets; new member lists and
+  scientific method/statistical/admission choices remain null. Not registered
+  as official method/workflow. New8WSL testsPASS/1.10s/OS0, RuffPASS.
+  Official O4a engine exists; CLI/UI/installation administrative boundary
+  qualified. Universal16k/O4b science NOT complete: registry O4b method/workflow
+  null and dispatcher only o4a_corrected; full scientific E2E remainsOPEN.
+  Interrupted native verifier254 still NOT PASS_VERIFIED and not retried.
+  No strain, source promotion, monitor restart, O4b launch or push/main.
+  Previous budget checkpoint below is historical and superseded by approval.
 - **08.52 preparation COMPLETE; population-budget checkpoint OPEN**:
   Confirmedtraining1294/647each unchanged. Testedmetadata helperfreezeee1e70f;
   actualcatalogcheckOS0/8.35s:1294full40scontexts coveredby16kfiles AND DATA,

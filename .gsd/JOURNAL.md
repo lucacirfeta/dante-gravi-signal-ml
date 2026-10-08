@@ -1,5 +1,28 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - Transfer allocation approved; official pipeline boundary checked
+
+- Latest author `procedi, ma questo lo stiamo facendo con la pipeline ufficiale?
+  quella è finita?` approves previous role budgets and identity reuse. A1
+  keeps corrected training and calibration identities, fresh16k processing;
+  new5000evaluation/detector. A2 new5000calibration+5000evaluation/detector;
+  B647reference/detector, shared A2 cal/eval identities, own scores/thresholds.
+- Added disabled partial allocation JSON and8bookkeeping tests. Parent budget
+  and descriptor rawSHA checked freshly; identity ledger pins linked through
+  descriptors, not a repeated full ledger/raw or numeric audit. New members,
+  GPS/DQ/admission, method and statistics/null choices unselected. No active
+  production loader/registry/adapter change or scientific execution authority.
+- Current official dispatcher implements only o4a_corrected; O4b registry
+  method_contract/workflow_contract remain null (old4k dataURL not promoted).
+  Installed boundary documents administrative CLI/UI/package success, NOT
+  scientific fresh installed end-to-end. Native verifier254 remains stopped
+  and unverified. Historical O4a/O3a results not reopened or discredited.
+- Initial Ruff format check requested formatting; formatted test file before
+  final8WSL PASS/1.10s/actualOS0 and Ruff lint/formatPASS. No historical suite,
+  strain download, scorer, calibration, verifier, O4b or monitor run repeated.
+  New config/test/doc/GSD changes only; user untracked and all run histories
+  preserved. Local checkpoint only, no new push/main or shutdown.
+
 ## 2026-10-08 - A1 public16k coverage verified; disjoint-role proposal
 
 - Testedhelper frozen ee1e70f before one bounded correctedcatalogcheck, actual
