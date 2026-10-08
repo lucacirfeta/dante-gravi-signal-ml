@@ -1,5 +1,27 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - Installed scientific-worker planning qualification complete
+
+- Freeze47068da before fresh offlinewheel/basevenv on Linuxext4. Build/create/
+  install actualOS0;253645B wheelSHA1a47446203029cd2e85ee741ffd51ac84b5f8cf8a40768ccb149dc26983fe63b.
+  Python3.11.15/include-system-site-packages=false; installedCLIorigin under
+  site-packages, exact sourceCLIbyteparitySHA614fdece9e0de49f3580969dd8c3fd9d4268b761263359d3a14dfefadc550f02.
+- Actual source and installed -I plan bothOS0/completeJSONequal/15stages.
+  Installed adapter inspection verifies all30run/verifierargv[0] use explicit
+  scientificdante_env Python, PREFLIGHTpending and no executionlease.
+  Workerchangechangesexistingrunkey; no scientificargv/config/adapterchange.
+- NegativeCLIreturncodes observed inside Linux subprocess: missingworker1,
+  noinvalidworkflowdirectory/fallback; O4b2/BLOCKED_RUN_PROFILE with missing
+  method/workflow. Outerqualification actualOS0. Valid plans persist only their
+  existing administrative ledgers under new isolatedqualification directory;
+  no raw/cache directory, scienceworker/stage/import/model/index/score access.
+- Receipt08.54SUMMARY/STATE and installation guide updated. Full scientific E2E
+  remainsOPEN, not inferred from commandbinding/install success. A1fullmethod,
+  newmemberGPS/release/DQ/statistical/null contracts remainauthor checkpoints;
+  acceptedbudget/sample/bands unchanged. Oldverifier254 never retried.
+- No scienceprocess or recurringmonitor launched, no push/main/shutdown; current
+  trackedfreeze clean before documentation, useruntracked/historicalruns preserved.
+
 ## 2026-10-08 - Connect common CLI to explicit scientific worker
 
 - Author `procewdi` continues universal pipeline work. Found actual connection

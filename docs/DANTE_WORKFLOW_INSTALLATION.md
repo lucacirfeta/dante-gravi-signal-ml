@@ -122,6 +122,13 @@ uses the orchestrator's same explicit-interpreter interface; this is not a new
 scientific engine. Native16k A1/A2/B and O4b remain unavailable until their
 method, input, calibration and validation contracts are complete and approved.
 
+Observed8October2026: fresh offline wheel/basevenv planning from outside the
+checkout matched the source CLI exactly; all30run/verifier commands in the
+15-stage existing workflow bound to the explicit scientific interpreter.
+Missing worker was rejected without state/fallback; O4b remained blocked.
+Only planning was exercised, not numerical scientific execution. Evidence:
+`artifacts/dante_workflow/common_worker_routing_20261008/qualification_v1.json`.
+
 Run keys include the selected checkout, its Git state, the workflow contract,
 environment-dependent worker command, and configured paths. Changing those
 inputs is expected to produce a different identity.

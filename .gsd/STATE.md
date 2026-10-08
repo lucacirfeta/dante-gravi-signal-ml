@@ -1,4 +1,18 @@
 ## Current Position
+- **08.54 common installed scientific-worker connection COMPLETE, not science E2E**:
+  Freeze47068da, explicit interpreter now reaches existingCLI
+  stage/verifiercommands. Fresh offlinewheel253645B/Linuxext4basevenv no system
+  packages/build+installOS0; installedorigin/site-packages and CLIbyteparityPASS.
+  Actual source/installedplanOS0, fullJSONsame/15stages/30commandsboundtoworker;
+  pendingPREFLIGHT/nolease. Workerchangechangesrunidentity; missingworkerCLI1
+  nofallback/noinvalidstate; O4bCLI2/BLOCKEDmethod+workflow. OuterqualificationOS0.
+  Plans write only existing administrative ledgers in isolatedqualificationroot,
+  no scienceworker/stage/raw/model/index/score or new16k method promotion.
+  117distinct affected cases have PASS observations across initial116P/1test
+  assumptionF and corrected25P/104.71s; RuffPASS, NOT finalfull117suiteclaim.
+  Full scientific E2E/A1method/newGPS/DQ/statistical contracts remainOPEN.
+  Previouslyapprovedbudgets/bands not reopened. Nativeverifier254 unchanged,
+  useruntracked preserved; localonly/noO4b/push/monitorrestart/shutdown.
 - **08.54 common CLI scientific-worker routing implemented; installed check next**:
   CLI forwards explicit --worker-python to existing orchestrator for stage/run
   and verifier commands; default controller Python retained, venv symlink not

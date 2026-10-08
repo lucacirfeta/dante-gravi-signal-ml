@@ -1,0 +1,60 @@
+{
+  "schema": "dante_common_worker_routing_qualification_v1",
+  "status": "PASS_INSTALLED_SCIENTIFIC_WORKER_ROUTING_ONLY",
+  "source_freeze": "47068dad4154e0d10b944a627b1727bc6248b93e",
+  "qualification_directory": "/home/atafe/dante_bench/common_worker_20261008_lcplt_5p",
+  "wheel": {
+    "filename": "dante_workflow-3.8.1-py3-none-any.whl",
+    "size_bytes": 253645,
+    "sha256": "1a47446203029cd2e85ee741ffd51ac84b5f8cf8a40768ccb149dc26983fe63b",
+    "build_exit_code": 0,
+    "offline_install_exit_code": 0
+  },
+  "base_environment": {
+    "python_version": "3.11.15",
+    "include_system_site_packages": false,
+    "installed_cli_origin": "/home/atafe/dante_bench/common_worker_20261008_lcplt_5p/base_env/lib/python3.11/site-packages/dante_workflow/cli.py",
+    "installed_source_cli_sha256": "614fdece9e0de49f3580969dd8c3fd9d4268b761263359d3a14dfefadc550f02",
+    "installed_source_byte_parity": true
+  },
+  "scientific_worker": "/home/atafe/miniconda/envs/dante_env/bin/python",
+  "planning": {
+    "source_exit_code": 0,
+    "installed_exit_code": 0,
+    "source_installed_json_equal": true,
+    "stages": 15,
+    "commands_bound_to_worker": 30,
+    "run_key": "81085c96b0b6ffd34283cd3ea274e8ac1d7bd8948075380e4c5e194b887014da",
+    "other_worker_run_key": "adac56a59eb0668212a084d0a787441e94ea47d6b37af26f3418a750b6dc0857",
+    "pending_stage": "PREFLIGHT",
+    "execution_lease_exists": false,
+    "administrative_ledgers_written_in_qualification_directory": true
+  },
+  "negative_checks": {
+    "missing_worker_cli_exit_code": 1,
+    "missing_worker_status": "WORKFLOW_ERROR",
+    "invalid_worker_state_created": false,
+    "o4b_readiness_cli_exit_code": 2,
+    "o4b_status": "BLOCKED_RUN_PROFILE",
+    "o4b_blockers": ["MISSING_DETECTOR_METHOD_CONTRACT", "MISSING_WORKFLOW_ADAPTER_CONTRACT"]
+  },
+  "tests": {
+    "initial_scoped_suite_passed": 116,
+    "initial_scoped_suite_failed": 1,
+    "initial_seconds": 277.20,
+    "failure": "new test incorrectly assumed valid planning creates no administrative state",
+    "corrected_cli_package_passed": 25,
+    "corrected_seconds": 104.71,
+    "corrected_suite_exit_code": 0,
+    "distinct_affected_cases_with_passing_observation_across_runs": 117,
+    "final_full_117_case_rerun_performed": false,
+    "ruff_lint_format": "PASS"
+  },
+  "qualification_supervisor_exit_code": 0,
+  "scientific_stage_execution": false,
+  "scientific_worker_launched_by_plan": false,
+  "raw_model_index_score_access": false,
+  "scientific_end_to_end_qualification": false,
+  "native_16k_method_promotion": false,
+  "o4b_execution": false
+}
