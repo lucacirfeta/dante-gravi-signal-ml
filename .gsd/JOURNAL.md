@@ -1,5 +1,29 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - Actual A1 catalogue verified; storage checkpoint
+
+- Aftereadd36e freeze, one commonCLIrun through INPUT_CATALOG only. Session70304
+  full terminalobject exit_code0, A1_CATALOG_COMMON_CLI_EXIT_CODE=0. Durable
+  stage receipt explicitly run_exit_status0/verify_exit_status0, empty stage
+  stderr. Verdict PASS_VERIFIED_A1_INPUT_CATALOG_ONLY,1196frames/1294identities,
+  no secondfetch or strain read during catalogue verifier. PlanSHA4173350d8f18a0cb0fb3cfef102304886a9983b6b5ee00eb0d465fdb609293de,
+  same independently observed sha256sum. Runkeyd38cdf76eb144a3ca5c7c892f2a6734763edd59878d1dc4edc9e2e6076a5fb12.
+- All HEADsizes sum587940205131B; observedEfree515638018048B. Capacity
+  BLOCKED_STORAGE; deficit83039605323B including10GiB headroom. Nativecontext
+  workingbudget6789586944B/Linuxext4, logicalfree823651336192B not claimed
+  separatephysicalcapacity; Cbackingfree independently observed about292GiB.
+- No acquire invoked, rawrootabsent(Test-Path false), workingcontextdirabsent
+  (WSLtestexit1). TerminalCLI and worker absent in targeted ps observation;
+  noactivebackgroundprocess from increment. INPUT_ACQUIRE PENDING. No strain,
+  preprocessing, model/indexfit or scientificreference/PASS/O4b started.
+- Preserve snapshots/logs/ledgers and oldfailure/interruption evidence; no
+  raw deletion/reduction/retry/defaultpromotion/push/main/monitorrestart.
+  Author resource choice needed: about85GB additional Efree or another archive
+  destination; revised frame retention requires explicit design approval.
+- Docs and compact repo receipt added. Test evidence remains observed pre-run
+ 156fixturePASS, not invented scientific/post-run regression claim. Metadata
+  stageactualOS0 recorded separately. Local checkpoint only.
+
 ## 2026-10-08 - Explicit common A1 input graph tested (08.56 task2)
 
 - Common build_adapter dispatch adds only a1_native_inputs with exact approved

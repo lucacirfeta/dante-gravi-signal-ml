@@ -1,0 +1,32 @@
+{
+  "scope": "ACTUAL_METADATA_CATALOG_ONLY_NOT_RAW_ADMISSION_OR_REFERENCE",
+  "source_freeze": "eadd36e",
+  "common_cli_observed_exit_code": 0,
+  "run_observed_exit_code": 0,
+  "verifier_observed_exit_code": 0,
+  "verdict": "PASS_VERIFIED_A1_INPUT_CATALOG_ONLY",
+  "run_key": "d38cdf76eb144a3ca5c7c892f2a6734763edd59878d1dc4edc9e2e6076a5fb12",
+  "stage_receipt_sha256": "cdb89d7ee8a9b88ea0c86b48a400e9635498f15494a5eadaea5a5b479eab7976",
+  "plan_sha256": "4173350d8f18a0cb0fb3cfef102304886a9983b6b5ee00eb0d465fdb609293de",
+  "plan_path": "/home/atafe/dante_bench/a1_inputs_20261008/profile_v1/a1_inputs_v1/catalogue/plan.json",
+  "files": 1196,
+  "identities": 1294,
+  "release": "O4a_16KHZ_R1",
+  "capacity": {
+    "status": "BLOCKED_STORAGE",
+    "raw_free_bytes": 515638018048,
+    "raw_required_bytes": 587940205131,
+    "context_working_bytes": 6789586944,
+    "operational_headroom_bytes": 10737418240,
+    "additional_raw_free_bytes_needed": 83039605323
+  },
+  "next_stage": "INPUT_ACQUIRE",
+  "next_stage_status": "PENDING",
+  "strain_downloaded": false,
+  "raw_admitted": false,
+  "reference_verified": false,
+  "o4b_started": false,
+  "background_processes_from_this_increment": false,
+  "stdout_path": "E:/dante_cache/dante_workflow/a1_inputs_20261008/catalogue.stdout.log",
+  "stderr_path": "E:/dante_cache/dante_workflow/a1_inputs_20261008/catalogue.stderr.log"
+}

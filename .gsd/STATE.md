@@ -1,4 +1,19 @@
 ## Current Position
+- **08.56 implementation/catalogue COMPLETE; raw acquisition BLOCKED_STORAGE**:
+  Common isolated A1 sourcefreeze7c73029/eadd36e; final156scopedWSLPASS/
+  11upstreamwarnings/103.80s/actualOS0/Ruff6PASS. Actual commonCLIcatalogue
+  OS0/runOS0/verifierOS0, PASS_VERIFIED_A1_INPUT_CATALOG_ONLY/1196frames/
+  1294identities. PlanSHA4173350d8f18a0cb0fb3cfef102304886a9983b6b5ee00eb0d465fdb609293de.
+  Exactraw587940205131B, Efree515638018048B; needadditional83039605323B
+  incl10GiB operationalheadroom. Workcontexts6789586944B staysLinuxext4;
+  Cphysicalbacking separatelychecked sufficientforwork, notallraw. Author
+  storage/retention direction required. No strain/rawadmission/preprocessing/
+  model/indexfit/referencePASS; INPUT_ACQUIRE PENDING; raw/contextdirs absent,
+  noactivecatalogue/controller. Do not silently delete/evict/split originals,
+  reducepopulation, retryhistoricalverifier254, push/main/O4b or restartmonitor.
+  M1/R1/veto-fail closed; futurestats/evaluation separate. Docs+artifactreceipt
+  recordexactobservations. Nextcommonrun afterdocGitHEAD change can adopt
+  catalogue throughread-only verifier only; do not reruncatalogue creation.
 - **08.56 common A1 input graph tested; catalogue-only execution next**:
   Explicit INPUT_CATALOG -> INPUT_ACQUIRE through same common CLI/worker;
   default/registry/O4b unchanged. Final156scopedWSLPASS/11warnings/103.80s/OS0,
