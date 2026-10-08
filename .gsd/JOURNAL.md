@@ -1,5 +1,29 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - Approved A1 native method/preprocessing foundation
+
+- Author `procedi` adopts M1/R1/veto-fail after3b67ace. Scope not limited back
+  to another decision packet; implementation now versioned in08.55. Planner/
+  PlanChecker two-task bounded plan passed; no new algorithm/parameters chosen.
+- New method pins9current byte sources; rate/context/Q/index parameters derived
+  from existing versioned parents. Historicalcohort projected to identities/
+  order only; no4k hash/array replay substitution or oldguard modification.
+  Official primitives used, original veto failure raises before rendering.
+  Method/ledger binding, malformed membership/grid/count, source/authority and
+  package/default drift fixtures fail closed. Receipts explicitly not admission.
+- First33PASS/10.79s/OS0; final57scopedmethod/allocation/PatchProducer-context/
+  light-preprocessingPASS/11upstreamwarnings/12.91s/OS0, Rufflint+formatPASS.
+  Codefreeze8a6f623d5a1ceead7a7f9df1d0cd9707ca798e0a; postfreeze3targeted
+  nativeRGB/vetoPASS/8.32s/OS0. Fixtureparity has veto stubbed false; rejection
+  stubtrue; actual original veto separately positive on synthetic2s impulse.
+  No extrapolation to real1294veto dispositions or complete native pipeline.
+- No raw acquisition/admission, model/index/score/threshold/statistical stage
+  launched. Acquisition/commonadapter/referencefit+verifier remain next already
+  authorized implementation tasks. New scientific criteria need separate review.
+  Old verifier254/failures/runs/defaults/useruntracked preserved; no push/main/
+  O4b/monitor/shutdown/backgroundscience. Initial absentfilename searches fixed
+  without inventing tests or results. Local commit only.
+
 ## 2026-10-08 - Concrete A1 reference-only scientific decision packet
 
 - Author `procedi`: prepared bounded method/admission/veto recommendation,

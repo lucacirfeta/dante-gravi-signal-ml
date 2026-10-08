@@ -1,8 +1,11 @@
 # A1: decisione sul primo ingresso scientifico a16k
 
-Stato: **proposta non eseguibile, in attesa dell'autore**. Base del checkout:
-`556b30c`. Questo documento prepara la revisione scientifica separata; non
-approva un metodo, non registra un adapter e non autorizza O4b.
+**Aggiornamento:** l'autore `procedi` dopo il commit3b67ace approva
+**M1 + R1 + veto-fail**. Non serve un'altra conferma di queste tre scelte.
+Contratto isolato ora versionato in `config/dante_a1_reference_method_v1.json`;
+nessuna promozione del default, registrazione O4b o approvazione delle future
+statistiche di calibrazione/evaluation. La proposta sotto resta come storico.
+Base della preparazione originaria: `556b30c`.
 
 ## Il prossimo incremento, delimitato
 
@@ -143,9 +146,43 @@ acquisizione, config attiva, push o monitor avviati in questo incremento.
 
 ## Controllo di questo documento
 
-Verifica PowerShell osservata OSexit0:15 controlli di coerenza con i config e
+Verifica documentale originaria PowerShell osservata OSexit0:15 controlli di coerenza con i config e
 9 percorsi sorgente presenti; diff check pulito. Due ulteriori controlli
 vincolano peso/revision del modello al protocol-v4 (OSexit0). Nessun test
 scientifico eseguito: per un diff soltanto documentale non si ripetono suite,
 Stage A o verifiche storiche già concluse. Eccezione `.gitignore` limitata
-all'inclusione di questo documento. Le approvazioni scientifiche restano aperte.
+all'inclusione di questo documento. Le tre scelte sono successivamente approvate
+come indicato nell'aggiornamento iniziale; gli altri checkpoint restano aperti.
+
+## Implementazione approvata: incremento08.55
+
+Freeze locale `8a6f623d5a1ceead7a7f9df1d0cd9707ca798e0a`:
+
+- `load_method` verifica autorità/seal e byte di9 riferimenti. Deriva rate,
+  padding, rappresentazione e capacità dalle fonti versionate; non adotta
+  il modello di rumore, le dosi o le conclusioni CW dello Stage A.
+- `project_cohort` legge soltanto il ledger hash-bound e restituisce identità,
+  ordine e binding del metodo. Vecchi raw/clean/RGB/token non sono consumati.
+- `preprocess_context` ammette soltanto membri del binding dichiarato e
+  contesti completi finiti al rate nativo. Chiama le primitive ufficiali
+  whitening→bandpass→crop→veto→Q→RGB uint8; il veto solleva un errore, non
+  restituisce uno skip. Nuovi hash di campioni/clean/RGB, nessun confronto4k.
+- Le receipt dicono esplicitamente `raw_admission_verified=false`: questa
+  funzione non sostituisce DATA/release/file-provenance admission né il verifier.
+
+Evidenza realmente osservata: prima33fixture PASS/10.79s/OS0; dopo completamento
+dei controlli binding/runtime, suite mirata finale **57PASS/12.91s/OS0**,11warning
+GWpy/matplotlib upstream. Ruff lint e formatPASS. Dopo il freeze,3test mirati
+native-RGB/parity/veto **3PASS/8.32s/OS0**. Nessuna suite storica completa ripetuta.
+
+La parità RGB usa un contesto gaussiano sintetico16k e un veto sostituito con
+false per isolare la catena; il fail-gate è testato con veto sostituito con true.
+Separatamente il vero veto congelato viene chiamato su un impulso sintetico2s
+con esito positivo. Non sono1294 esiti reali del veto, una reference costruita,
+un replay numerico CUDA, una verifica fisica/DQ o una qualificazione universale.
+
+**Prossima implementazione già nel perimetro approvato:** acquisizione/ammissione
+dei raw e stage A1 espliciti nella CLI comune, poi token/fit/verifier. Controllare
+spazio e percorsi prima dei download. Il modulo è una fondazione della pipeline,
+non un adapter eseguibile già registrato. Nessuna acquisizione, reference reale,
+monitor o processo scientifico rimane in background da questo incremento.
