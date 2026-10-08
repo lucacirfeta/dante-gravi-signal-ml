@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "method_id": "dante-a1-native-reference-v1",
+  "scope": "APPROVED_ISOLATED_A1_REFERENCE_ONLY",
+  "approval": "author_procedi_after_3b67ace_M1_R1_veto_fail",
+  "release": "O4a_16KHZ_R1",
+  "input_policy": "fixed_approved_identities_full_padded_DATA_finite_native_grid_no_reselection",
+  "veto_policy": "inherited_excess_power_true_stops_whole_reference",
+  "historical_lineage": "identity_and_order_only_no_4k_hash_or_array_reuse",
+  "boundary": {
+    "default_promotion": false,
+    "scoring": false,
+    "thresholds_or_nulls": false,
+    "o4b": false,
+    "virgo": false,
+    "automatic_resume": false
+  },
+  "references": {
+    "preprocessing": {"path": "config/dante_cw_stage_a_v1.json", "sha256": "2124e321d5f40b068d022d48b021a0ea22cd70d88e4a48e8a30fd292abe2347e"},
+    "index": {"path": "config/dante_o4a_corrected_native_index_v1.json", "sha256": "4d63db624e7bb8abf25730b1981b85d48c3a520f298d3d4ecff13f99e49efbce"},
+    "protocol": {"path": "config/dante_o4a_corrected_protocol_v4.json", "sha256": "d88535676a73301c329e3f942a140b6557c6499a6fb2fc66eb966f4a7bb875dc"},
+    "allocation": {"path": "config/dante_o4_transfer_allocation_v1.json", "sha256": "352c2fb6e5cbe726efe6ddbfc1cc7061dee713e8c618cca02a68b556f5d76699"},
+    "cohort": {"path": "artifacts/dante_light/o4a_v1_parity/corrected_native_cohort.json", "sha256": "4c0908a8c967c56e0e07f17b1db837819e144bd2c4e8415697545c3997e13b59"},
+    "preprocessor_source": {"path": "src/core/preprocessor.py", "sha256": "e31a9b618482cfb4db09048f350bd9084849ff27cf1f88dd94088bf912736fc2"},
+    "utils_source": {"path": "src/core/utils.py", "sha256": "909234d6716342622c03c098be06b7e04b0978afcfb9230b0547719fabf2a9a6"},
+    "veto_source": {"path": "src/pipeline_v3_multiscale/micro_mdc_multiscale.py", "sha256": "84abada0c4264177938f22362aa30277cb9b56edaf2c1b9082de5eb8f898bca8"},
+    "runtime_config": {"path": "config.yaml", "sha256": "8706c65bf80c88e933d9e64e7e095790f1574c652be3816bb838872037ff0fef"}
+  },
+  "contract_digest": "ab767746c7946c0d8511cc5c2621537daf5a246b9f645ecefcbe042526535ef1"
+}
