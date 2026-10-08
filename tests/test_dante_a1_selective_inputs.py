@@ -5,7 +5,10 @@ import io
 import json
 from pathlib import Path
 import re
+import pickle
+import ssl
 from types import SimpleNamespace
+from urllib.error import HTTPError, URLError
 
 import h5py
 import numpy as np
@@ -20,7 +23,7 @@ from src.dante_workflow.calibration_recovery import file_hashes, sealed
 from src.dante_workflow.schema import load_workflow_spec
 
 ROOT = Path(__file__).resolve().parents[1]
-CONFIG = ROOT / "config/dante_workflow_a1_selective_inputs_v1.json"
+CONFIG = ROOT / "config/dante_workflow_a1_selective_inputs_v2.json"
 
 
 class Response(io.BytesIO):
@@ -83,6 +86,149 @@ def fixture_results(server):
 def spawned_fixture_reader(task):
     paths = {frame["url"]: Path(frame["fixture_path"]) for frame in task[1]}
     return s.read_context(task, opener=FixtureServer(paths))
+
+
+class ErrorServer:
+    def __init__(self, path, status, failures):
+        self.stream = path.open("rb")
+        self.status, self.failures, self.calls = status, failures, 0
+
+    def open(self, request, timeout):
+        self.calls += 1
+        if self.calls <= self.failures:
+            raise HTTPError(
+                request.full_url, self.status, "fixture proxy error", {}, self.stream
+            )
+        raise AssertionError("no unexpected extra request")
+
+
+def spawned_http_failure(task):
+    frame, release, options, path = task
+    with s.RangeFile(
+        frame, release, options, opener=ErrorServer(Path(path), 404, 1)
+    ) as reader:
+        return reader.read(8)
+
+
+def test_http_error_crosses_real_spawned_pool_without_pickle_mask(bundle, tmp_path):
+    _, plan, contract = setup(bundle, tmp_path)
+    frame = plan["frames"][0]
+    task = (
+        frame,
+        plan["release"],
+        contract["operational"],
+        str(bundle[-1][frame["url"]]),
+    )
+    with pytest.raises(s.RangeTransportError, match="HTTP 404.*attempts=1"):
+        list(s._results([task], 2, reader=spawned_http_failure))
+
+
+@pytest.mark.parametrize("status", [408, 429, 500, 502, 503, 504])
+def test_transient_http_retry_same_range_then_exact_bytes(
+    bundle, tmp_path, monkeypatch, status
+):
+    _, plan, contract = setup(bundle, tmp_path)
+    frame = plan["frames"][0]
+    fixture = FixtureServer(bundle[-1])
+    calls, errors = [], []
+    sleeps = []
+    monkeypatch.setattr(s.time, "sleep", sleeps.append)
+
+    class RecoveringServer:
+        def open(self, request, timeout):
+            calls.append((request.full_url, request.get_header("Range")))
+            if len(calls) == 1:
+                stream = bundle[-1][frame["url"]].open("rb")
+                errors.append(stream)
+                raise HTTPError(request.full_url, status, "temporary", {}, stream)
+            return fixture.open(request, timeout)
+
+    with s.RangeFile(
+        frame, plan["release"], contract["operational"], opener=RecoveringServer()
+    ) as reader:
+        assert reader.read(8) == fixture.bodies[frame["url"]][:8]
+        assert calls[0] == calls[1]
+        assert reader.request_count == 2
+        assert len(reader.receipt()["ranges"]) == 1
+        assert reader.receipt()["transferred_bytes"] == min(
+            contract["operational"]["read_ahead_bytes"],
+            len(fixture.bodies[frame["url"]]),
+        )
+    assert errors[0].closed
+    assert sleeps == [contract["operational"]["retry_backoff_ms"] / 1000]
+
+
+@pytest.mark.parametrize("status", [301, 400, 401, 403, 404, 412, 416])
+def test_nontransient_http_not_retried_and_exception_picklable(
+    bundle, tmp_path, monkeypatch, status
+):
+    _, plan, contract = setup(bundle, tmp_path)
+    frame = plan["frames"][0]
+    server = ErrorServer(bundle[-1][frame["url"]], status, 1)
+    monkeypatch.setattr(s.time, "sleep", lambda _: pytest.fail("no backoff"))
+    with s.RangeFile(
+        frame, plan["release"], contract["operational"], opener=server
+    ) as reader:
+        with pytest.raises(s.RangeTransportError) as caught:
+            reader.read(8)
+        assert str(pickle.loads(pickle.dumps(caught.value))) == str(caught.value)
+        assert server.calls == 1 and server.stream.closed
+
+
+def test_exhaustion_counts_all_attempts_and_preserves_failure_no_summary(
+    bundle, tmp_path, monkeypatch
+):
+    catalogue, plan, contract = setup(bundle, tmp_path)
+    frame = s._tasks(plan, contract["operational"])[0][1][0]
+    server = ErrorServer(bundle[-1][frame["url"]], 502, 100)
+    monkeypatch.setattr(s.time, "sleep", lambda _: None)
+    work = tmp_path / "failed_v2"
+    with pytest.raises(s.RangeTransportError, match="HTTP 502.*attempts=4"):
+        s.acquire(
+            bundle[0],
+            bundle[1],
+            catalogue,
+            contract,
+            work,
+            results=fixture_results(server),
+            disk_usage=abundant,
+        )
+    assert server.calls == contract["operational"]["request_attempts"]
+    assert json.loads((work / "failure.json").read_text())["automatic_retry"] is False
+    assert not (work / "controller.lock").exists()
+    assert not (work / "summary.json").exists()
+
+
+def test_failed_attempt_budget_refuses_another_request(bundle, tmp_path, monkeypatch):
+    _, plan, contract = setup(bundle, tmp_path)
+    frame = plan["frames"][0]
+    options = {**contract["operational"], "max_requests_per_frame_context": 1}
+    server = ErrorServer(bundle[-1][frame["url"]], 502, 100)
+    monkeypatch.setattr(s.time, "sleep", lambda _: None)
+    with s.RangeFile(frame, plan["release"], options, opener=server) as reader:
+        with pytest.raises(s.RangeTransportError, match="attempt budget"):
+            reader.read(8)
+        assert server.calls == 1
+
+
+def test_certificate_failure_never_retried(bundle, tmp_path, monkeypatch):
+    _, plan, contract = setup(bundle, tmp_path)
+
+    class CertificateServer:
+        def open(self, request, timeout):
+            raise URLError(ssl.SSLCertVerificationError("untrusted certificate"))
+
+    monkeypatch.setattr(
+        s.time, "sleep", lambda _: pytest.fail("no retry of TLS failure")
+    )
+    with s.RangeFile(
+        plan["frames"][0],
+        plan["release"],
+        contract["operational"],
+        opener=CertificateServer(),
+    ) as reader:
+        with pytest.raises(s.RangeTransportError, match="untrusted certificate"):
+            reader.read(8)
 
 
 def test_real_spawned_pool_preserves_native_results_and_order(bundle, tmp_path):

@@ -8,7 +8,7 @@ class A1SelectiveInputsAdapter(StageAdapter):
     detectors = ("H1", "L1")
     expected_paths = {
         "a1_method": "config/dante_a1_reference_method_v1.json",
-        "selective_transport": "config/dante_a1_selective_transport_v1.json",
+        "selective_transport": "config/dante_a1_selective_transport_v2.json",
         "selective_worker": "src/dante_workflow/a1_selective_inputs.py",
         "selective_cli": "scripts/run_dante_a1_selective_inputs.py",
         "catalogue_worker": "src/dante_workflow/a1_inputs.py",
@@ -22,7 +22,7 @@ class A1SelectiveInputsAdapter(StageAdapter):
         if (
             spec.adapter != "a1_selective_inputs"
             or profile is None
-            or profile.profile_id != "a1-selective-inputs-v1"
+            or profile.profile_id != "a1-selective-inputs-v2"
             or profile.observing_run != self.observing_run
             or profile.detectors != self.detectors
             or tuple(s.name for s in spec.stages) != ("INPUT_ACQUIRE",)

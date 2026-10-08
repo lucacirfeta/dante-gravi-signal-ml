@@ -1,5 +1,19 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - v2 transient transport correction tested before launch
+
+- Latest author: procedi fino ad ottenere il risultato finale. Scope remains
+  1294verified selective inputs, no O4b/reference/scoring/defaultpromotion.
+- Message-only HTTP errors survive spawned pool. Configured bounded attempts
+  on identical range after transient HTTP/connection error; TLS/integrity errors
+  fatal, attempted requests and bytes budgeted, retry diagnostics retainedstderr.
+  No stage retry/resume; new v2 output/profile, old v1 failure/configs untouched.
+- WSL211passed/11warnings/78.75s/actualOS0 includes17new regressions; Ruff3PASS.
+  Initial6fixtureassertionfailures corrected to requested block rather than
+  wholefile bytecount; finalsuite green, no science/data validation relaxation.
+- Rawmethod/reader/legacyworker/v1contracts SHA unchanged. 08.59PLAN/SUMMARY/
+  VERIFICATION records preparation; full actual acquire/verifier not yet PASS.
+
 ## 2026-10-08 - Selective A1 common CLI FAILED, not verified
 
 - Author procedi: launch one new acquisition and common automatic verifier.

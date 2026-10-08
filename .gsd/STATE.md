@@ -1,4 +1,11 @@
 ## Current Position
+- **08.59 selective transport v2 TESTED, real replay pending**:
+  Latest author requests proceed until final verified selective inputs. Safe
+  serialized HTTP errors and bounded same-range transient request retries;
+  no stage resume/retry, scientific change, integrity/TLS bypass or O4b.
+  New v2 profile/config/output; v1 failure/contracts and E originals preserved.
+  WSL211PASS/11warnings/78.75s/OS0; Ruff3filelint/formatPASS. Same native reader,
+  method/catalogue/population. Freeze and fresh common CLI plan/run next.
 - **08.58 selective A1 acquisition FAILED, not verified**:
   Author procedi authorizes one new common CLI INPUT_ACQUIRE plus its automatic
   standalone full-context exact fresh replay verifier. Freeze b66d272; fresh

@@ -10,6 +10,11 @@ import multiprocessing
 import os
 from pathlib import Path
 import shutil
+import ssl
+import sys
+import time
+from http.client import IncompleteRead
+from urllib.error import HTTPError, URLError
 from urllib.request import Request, build_opener
 
 from . import a1_inputs as legacy
@@ -17,7 +22,7 @@ from .a1_reference_method import load_method, project_cohort
 from .calibration_recovery import read_sealed, sealed, write_json
 from .calibration_transport import _NoRedirect
 
-CONTRACT = "config/dante_a1_selective_transport_v1.json"
+CONTRACT = "config/dante_a1_selective_transport_v2.json"
 SOURCES = (
     "src/dante_workflow/a1_selective_inputs.py",
     "scripts/run_dante_a1_selective_inputs.py",
@@ -37,12 +42,12 @@ def validate_transport(root, contract):
     if (
         sealed(body)["digest"] != digest
         or contract["schema_version"] != 1
-        or contract["transport_id"] != "a1-selective-native-contexts-v1"
+        or contract["transport_id"] != "a1-selective-native-contexts-v2"
         or contract["scope"] != "APPROVED_A1_NATIVE_CONTEXTS_ONLY"
         or contract["whole_file_md5_verified"] is not False
         or contract["fresh_replay"] != "all_contexts_exact_float64"
         or contract["catalogue_subdirectory"] != "a1_inputs_v1/catalogue"
-        or contract["output_subdirectory"] != "a1_selective_inputs_v1/contexts"
+        or contract["output_subdirectory"] != "a1_selective_inputs_v2/contexts"
         or contract["source_pins"] != source_pins(root)
     ):
         raise ValueError("selective transport source/scope mismatch")
@@ -54,11 +59,27 @@ def validate_transport(root, contract):
         "max_requests_per_frame_context",
         "timeout_seconds",
         "workers",
+        "request_attempts",
+        "retry_backoff_ms",
+        "retry_http_statuses",
     }
     if set(options) != expected or any(
-        type(v) is not int or v <= 0 for v in options.values()
+        type(v) is not int or v <= 0
+        for k, v in options.items()
+        if k != "retry_http_statuses"
     ):
         raise ValueError("invalid operational transport bounds")
+    statuses = options["retry_http_statuses"]
+    if (
+        not isinstance(statuses, list)
+        or not statuses
+        or any(
+            type(code) is not int or code not in {408, 429, 500, 502, 503, 504}
+            for code in statuses
+        )
+        or len(set(statuses)) != len(statuses)
+    ):
+        raise ValueError("only transient HTTP statuses may be retried")
     if (
         options["cache_bytes"] < options["read_ahead_bytes"]
         or options["max_bytes_per_frame_context"] < options["read_ahead_bytes"]
@@ -79,6 +100,10 @@ def validated_plan(method, cohort, catalogue, contract):
     return plan
 
 
+class RangeTransportError(RuntimeError):
+    """A message-only exception can cross a spawned process without response IO."""
+
+
 class RangeFile(io.RawIOBase):
     """Seekable bounded range reader; caching changes I/O only, never samples."""
 
@@ -87,6 +112,7 @@ class RangeFile(io.RawIOBase):
         legacy._url(frame["url"], release)
         self.frame, self.options = frame, options
         self.pos, self.transferred = 0, 0
+        self.request_count, self.requested_bytes = 0, 0
         self.cache, self.ranges = OrderedDict(), []
         self.validators = None
         self.opener = opener or build_opener(_NoRedirect())
@@ -129,6 +155,61 @@ class RangeFile(io.RawIOBase):
             and not self.validators[0].startswith("W/")
         ):
             headers["If-Match"] = self.validators[0]
+        block = self._fetch(start, end, headers, length)
+        self.transferred += length
+        self.ranges.append(
+            {"start": start, "end": end, "sha256": hashlib.sha256(block).hexdigest()}
+        )
+        self.cache[start] = block
+        while sum(map(len, self.cache.values())) > self.options["cache_bytes"]:
+            self.cache.popitem(last=False)
+        return block
+
+    def _fetch(self, start, end, headers, length):
+        for attempt in range(1, self.options["request_attempts"] + 1):
+            if (
+                self.request_count >= self.options["max_requests_per_frame_context"]
+                or self.requested_bytes + length
+                > self.options["max_bytes_per_frame_context"]
+            ):
+                raise RangeTransportError(
+                    "partial transport attempt budget exhausted; no fallback"
+                )
+            self.request_count += 1
+            # Charge the full requested range even if an attempt returns no body.
+            self.requested_bytes += length
+            try:
+                return self._response_block(headers, start, end, length)
+            except HTTPError as exc:
+                message = f"HTTP {exc.code}: {exc.reason} for {self.frame['url']} bytes={start}-{end}"
+                retryable = exc.code in self.options["retry_http_statuses"]
+                exc.close()
+            except URLError as exc:
+                message = f"{type(exc).__name__}: {exc.reason} for {self.frame['url']} bytes={start}-{end}"
+                retryable = not isinstance(exc.reason, ssl.SSLError)
+            except (TimeoutError, ConnectionError, IncompleteRead) as exc:
+                message = f"{type(exc).__name__}: {exc} for {self.frame['url']} bytes={start}-{end}"
+                retryable = True
+            if not retryable or attempt == self.options["request_attempts"]:
+                # Do not send urllib.HTTPError's unpicklable response to the parent.
+                raise RangeTransportError(
+                    f"{message}; attempts={attempt}; no stage retry"
+                )
+            print(
+                json.dumps(
+                    {
+                        "event": "TRANSIENT_RANGE_RETRY",
+                        "attempt": attempt,
+                        "error": message,
+                    }
+                ),
+                file=sys.stderr,
+                flush=True,
+            )
+            time.sleep(self.options["retry_backoff_ms"] / 1000 * 2 ** (attempt - 1))
+        raise AssertionError("bounded request loop must return or raise")
+
+    def _response_block(self, headers, start, end, length):
         with self.opener.open(
             Request(self.frame["url"], headers=headers),
             timeout=self.options["timeout_seconds"],
@@ -154,13 +235,6 @@ class RangeFile(io.RawIOBase):
             block = response.read(length + 1)
             if len(block) != length:
                 raise ValueError("partial body length mismatch")
-        self.transferred += length
-        self.ranges.append(
-            {"start": start, "end": end, "sha256": hashlib.sha256(block).hexdigest()}
-        )
-        self.cache[start] = block
-        while sum(map(len, self.cache.values())) > self.options["cache_bytes"]:
-            self.cache.popitem(last=False)
         return block
 
     def read(self, size=-1):

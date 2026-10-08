@@ -1,4 +1,26 @@
-# Selective A1 native inputs — prepared, not launched
+# Selective A1 native inputs
+
+## Current v2 correction (2026-10-08)
+
+v1 real acquisition failed after5contexts on HTTP502; the pool then masked the
+HTTP exception because its response stream is not picklable. Failed v1 outputs
+and contracts remain intact. v2 uses new opt-in transport/workflow/graph files
+with the `_v2.json` suffix and Linux `a1_selective_inputs_v2/contexts`.
+
+Four configured attempts per identical range with500ms exponential backoff
+handle only transient HTTP408/429/500/502/503/504 and connection/read errors.
+Nontransient HTTP, TLS certificate, content-range/encoding/body/validator and
+scientific metadata/numerical failures remain fatal. All attempts charge the
+same bounded per-context request/byte budgets, never a full-body fallback.
+Serializable errors preserve the HTTP cause; retry diagnostics are on stderr.
+Successful range/value provenance and exact replay criteria are unchanged.
+No stage retry/resume; exhausted failures preserved in their isolated namespace.
+
+Current pre-run211WSLPASS/11warnings/78.75s/OS0, Ruff3lint/formatPASS. This is
+not actual acquisition/replay completion. No changes to population/method/native
+primitive, v1 retained artifacts/default registry or scientific acceptance.
+
+## Historical v1 preparation (before its recorded failed launch)
 
 Author approved preparing/testing this mode after explicitly stopping the full
 frame acquisition. The interrupted run,73 complete originals, one partial,
