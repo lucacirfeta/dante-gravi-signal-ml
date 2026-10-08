@@ -1,4 +1,16 @@
 ## Current Position
+- **08.54 common CLI scientific-worker routing implemented; installed check next**:
+  CLI forwards explicit --worker-python to existing orchestrator for stage/run
+  and verifier commands; default controller Python retained, venv symlink not
+  dereferenced, missing worker fails before ledger without silent fallback.
+  No adapter/core/config/statistical or16k promotion change. Initial117cases:
+  116PASS/1newtest-assumptionFAIL/277.20s; plan's existing administrative ledger
+  creation diagnosed, test now verifies pending stages/no execution lease.
+  FinalCLI/package25PASS/104.71s/OS0, Ruff3filesPASS. 117distinct affected cases
+  have passing observations across runs, NOT a final full117suite rerun claim.
+  Earlier command selected nonexistent UI test filename, no tests ran; corrected
+  before measured suite. Installed split-environment plan qualification follows
+  technical code freeze. Full scientific E2E/A1 method stillOPEN; no O4b/push.
 - **08.53 common installed runtime diagnostic COMPLETE, not full E2E**:
   Freezee68a09d,73WSLregressionPASS/26.35s/RuffPASS. Freshofflinewheel/basevenv
   Linuxext4build/installOS0; installedmoduleorigins/site-packages and exact

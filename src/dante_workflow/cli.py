@@ -4,7 +4,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from pathlib import Path
+import shutil
 import sys
 
 from .adapters import AdapterError, WorkflowPaths, build_adapter
@@ -48,6 +50,11 @@ def _add_common(
         "--cache-root", type=Path, default=Path("E:/dante_cache/dante_light")
     )
     parser.add_argument("--workflow-root", type=Path)
+    parser.add_argument(
+        "--worker-python",
+        default=sys.executable,
+        help="Scientific-stage Python executable; defaults to controller Python",
+    )
     parser.add_argument(
         "--expected-run-key", help="Reject a changed UI launch identity"
     )
@@ -127,6 +134,9 @@ def _orchestrator(args: argparse.Namespace) -> WorkflowOrchestrator:
             )
         config = selected_config
     spec = load_workflow_spec(config, root=repository_root)
+    worker_python = shutil.which(args.worker_python)
+    if worker_python is None:
+        raise ValueError(f"worker Python is not executable: {args.worker_python!r}")
     return WorkflowOrchestrator.from_spec(
         spec=spec,
         paths=WorkflowPaths(
@@ -135,6 +145,9 @@ def _orchestrator(args: argparse.Namespace) -> WorkflowOrchestrator:
             cache_root=args.cache_root,
         ),
         workflow_root=args.workflow_root,
+        # abspath retains a venv interpreter symlink; resolving its target could
+        # select the base environment instead. Never treat this as shell text.
+        python_executable=os.path.abspath(worker_python),
     )
 
 

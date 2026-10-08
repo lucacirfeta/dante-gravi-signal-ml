@@ -85,6 +85,43 @@ dante-workflow plan \
   --cache-root /path/to/dante-cache
 ```
 
+## Connect a base controller to the scientific worker
+
+The official CLI now accepts `--worker-python` on workflow commands, not just
+on `doctor`. This allows the installed dependency-free controller to route
+existing stage and verifier commands to a separate scientific environment:
+
+```shell
+dante-workflow plan \
+  --repository-root /path/to/dante-gravi-signal-ml \
+  --worker-python /path/to/scientific/environment/bin/python \
+  --raw-root /path/to/raw \
+  --cache-root /path/to/dante-cache \
+  --workflow-root /path/to/workflows
+```
+
+Use the same explicit worker and paths for `run`, `resume`, `status`, `verify`
+and `report`. Without the option, the historical default remains the
+controller's Python. The executable must exist and be executable; a missing
+explicit worker fails before workflow state creation, with no fallback to the
+base interpreter. Pass one executable path or a command name on PATH, never
+shell commands such as `wsl python ...`. Venv interpreter symlinks are retained
+because resolving them to the base Python can select a different environment.
+
+Changing the worker changes the existing command digests and run identity. It
+does not change scientific arguments, config values, adapters or populations.
+Plan success does not import the engine, validate its numerical runtime, launch
+stages, or admit new run profiles. Run `doctor` for imports/resources and honor
+the profile's scientific preflight and independent numerical verifier before
+execution. Catalogue/readiness commands do not launch the selected worker.
+As before, `plan` persists an administrative run contract/ledger under the
+chosen workflow root; this is not scientific output or a started stage.
+
+The UI already exposes its own `--worker-python` setting. The common CLI now
+uses the orchestrator's same explicit-interpreter interface; this is not a new
+scientific engine. Native16k A1/A2/B and O4b remain unavailable until their
+method, input, calibration and validation contracts are complete and approved.
+
 Run keys include the selected checkout, its Git state, the workflow contract,
 environment-dependent worker command, and configured paths. Changing those
 inputs is expected to produce a different identity.
@@ -122,8 +159,8 @@ the workflow contract. It is not a portable demonstration command. Use the
 installed controller or compatibility script with the same explicit paths:
 
 ```shell
-dante-workflow plan --repository-root . --raw-root <raw-root> --cache-root <cache-root>
-python scripts/run_dante_workflow.py plan --raw-root <raw-root> --cache-root <cache-root>
+dante-workflow plan --repository-root . --worker-python <science-python> --raw-root <raw-root> --cache-root <cache-root>
+python scripts/run_dante_workflow.py plan --worker-python <science-python> --raw-root <raw-root> --cache-root <cache-root>
 ```
 
 With the same Python executable and arguments, these two forms must emit the

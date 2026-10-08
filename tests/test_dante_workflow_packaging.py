@@ -17,7 +17,9 @@ ROOT = Path(__file__).resolve().parents[1]
 pytestmark = pytest.mark.smoke
 
 
-def _run_module(*args: str, pythonpath: Path | None = None) -> subprocess.CompletedProcess:
+def _run_module(
+    *args: str, pythonpath: Path | None = None
+) -> subprocess.CompletedProcess:
     environment = os.environ.copy()
     if pythonpath is not None:
         environment["PYTHONPATH"] = str(pythonpath)
@@ -74,7 +76,10 @@ def test_release_metadata_is_consistent_and_does_not_relabel_old_doi() -> None:
     assert historical[0]["doi"] == "10.5281/zenodo.21912589"
 
 
-def test_checkout_wrapper_and_package_module_have_identical_plan(tmp_path: Path) -> None:
+@pytest.mark.parametrize("explicit_worker", [False, True])
+def test_checkout_wrapper_and_package_module_have_identical_plan(
+    tmp_path: Path, explicit_worker: bool
+) -> None:
     common = (
         "plan",
         "--repository-root",
@@ -86,10 +91,10 @@ def test_checkout_wrapper_and_package_module_have_identical_plan(tmp_path: Path)
         "--workflow-root",
         str(tmp_path / "workflow"),
     )
+    if explicit_worker:
+        common += ("--worker-python", sys.executable)
     wrapper = _run_module("scripts/run_dante_workflow.py", *common)
-    package = _run_module(
-        "-m", "dante_workflow.cli", *common, pythonpath=ROOT / "src"
-    )
+    package = _run_module("-m", "dante_workflow.cli", *common, pythonpath=ROOT / "src")
 
     wrapper_plan = json.loads(wrapper.stdout)
     package_plan = json.loads(package.stdout)

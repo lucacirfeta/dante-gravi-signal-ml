@@ -1,5 +1,29 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - Connect common CLI to explicit scientific worker
+
+- Author `procewdi` continues universal pipeline work. Found actual connection
+  gap: doctor/UI/from_spec accept worker Python, main workflow CLI did not pass
+  it. Common option now routes existing run/verifier argv[0] through that same
+  interface; executable resolution has no shell/fallback, preserves venv symlink.
+- All scientific argv after interpreter and config digests unchanged in new
+  test; worker change correctly changes existing content-addressed run identity.
+  Missing executable fails before ledger creation. Valid plan still writes its
+  existing administrative ledger; pending PREFLIGHT/no lease is not execution.
+- Planner/PlanChecker08.54 passed six dimensions: existing interface wiring,
+  two bounded tasks, valid08.53dependency, no science/schema/promotion changes.
+  Targeted first command included nonexistent UI filename: no tests ran.
+  Corrected broader suite observed116PASS/1FAIL/277.20s/OS1. Debugger identified
+  new test's incorrect assumption that valid planning writes no state; production
+  behavior was not changed to satisfy it. Test now asserts pending/no lease.
+- FinalCLI/package25PASS/104.71s/actualOS0, Ruff lint/format3filesPASS.
+  Together with unchanged orchestrator/run-profile/runtime/UI passing results,
+  all117distinct affected cases have PASS observations; no claim of a fresh
+  final117test execution. Existing closed scientific/admin suites not repeated.
+- Local technical freeze before new installed plan proof. No scientific imports,
+  raw/model/index/score access, historical verifier retry or O4b execution.
+  Core/config/registry unchanged, user untracked and historical runs preserved.
+
 ## 2026-10-08 - Fresh installed common doctor qualification complete
 
 - Freezee68a09d before real import/installed diagnostic. Source doctor actual
