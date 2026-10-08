@@ -1,5 +1,22 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - Corrected O4a membership confirmed; metadata check prepared
+
+- Author `procedi con tutti e 3 i punti` confirms exactcorrected1294identities
+  647H1+647L1 and preparation of sourceavailability and disjointroles.
+- First ad-hoc PowerShell accounting was invalid: comma/plus precedence
+  constructed [start,start,duration] instead of [start,start+duration]; minimal
+  reproduction confirmed. Timeline URL also needsduration, notendGPS, as in
+  existing metadata collector. No provenance/numerical mismatch or scientific
+  stage failure; invalid intermediate coverage NOT accepted as evidence.
+- Isolated Python metadata checker adds explicit file/DATA querybindings,
+  adjacentfile coverage and metadata-only URL restrictions; fixture regression
+  includes malformed PowerShell tuple and wrongtimeline end. No frozen science
+  source/config or historical artifacts changed. No strain/score acquired/read.
+- Final pre-query validation:43WSL fixtures PASS/1.67s/actualOS0, including13new
+  metadata fixtures; Ruff lint/formatPASS. Initial lintE741 fixed before final
+  validation. This is bookkeeping validation, not native16k scientificPASS.
+
 ## 2026-10-08 - Working-branch push and A1/A2/B approval recorded
 
 - Explicit `pusha`: git push origin HEAD:refs/heads/science/o3-transfer-readiness

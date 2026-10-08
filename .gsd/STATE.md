@@ -1,4 +1,10 @@
 ## Current Position
+- **08.52 corrected O4a training CONFIRMED; preparation authorized**:
+  Author `procedi con tutti e 3 i punti` adopts exact1294identities647H1+647L1,
+  ledgerSHA358138d9; no membership replacement. Native16k metadata availability
+  and disjoint-role preparation follow; no raw acquisition or scientificstage.
+  New helper restricted to officialJSON/metadata, no strain/scoring invocation.
+  Older ledger checkpoint below nowclosed; monitor remainspaused.
 - **08.52 A1/A2/B design APPROVED; O4a identity checkpoint OPEN**:
   Author `pusha` approves working-branch push and A1 historicalO4a16k/held-out
   O4a, A2 SAME reference/O4b, B adaptedO4b SECONDARY; retainedfilter20..2000,

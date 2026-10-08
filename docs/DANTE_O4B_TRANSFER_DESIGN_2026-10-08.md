@@ -82,10 +82,10 @@ disegno H1/L1 non autorizza riuso dei null o coerenza a tre detector.
 
 ## Checkpoint unico prima della ricostruzione
 
-**Proposta:** intendere per finestre storiche O4a la coorte corretta
-detector-aware verificata sopra (1294identità,647H1+647L1).
-Serve conferma dell'autore, perché scegliere tra i due ledger modifica la
-popolazione di training. Non si inferiscono detector del vecchio elenco.
+**Confermato:** la successiva risposta dell'autore `procedi con tutti e 3 i
+punti` approva la coorte corretta detector-aware verificata sopra
+(1294identità,647H1+647L1). Il checkpoint sui membri di training è chiuso.
+Non si inferiscono detector del vecchio elenco e non si cambia il membership.
 
 Dopo conferma: verifica della disponibilità raw16k sugli stessi contesti e
 proposta concreta delle popolazioni disgiunte/metodo isolato; test e freeze
