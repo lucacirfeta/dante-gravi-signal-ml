@@ -1,4 +1,12 @@
 ## Current Position
+- **08.56 A1 raw input implementation tested; common CLI inventory next**:
+  Catalogue/DATA/official checksum/HEADsize, capacity before GET, isolated raw
+  originals+complete native contexts and read-only full-content replay added.
+  Final58raw+methodfixturesPASS/11warnings/18.08s/OS0/RuffPASS. Initial1test
+  message expectation corrected (guard already refused). No actual strain,
+  population admission, model/indexfit or referencePASS. E free515638018048B;
+  one frame511934995B, full1196frame exactcapacity inventory next. Defaults,
+  scientific frozen parents, historicalverifier254/useruntracked unchanged.
 - **08.55 A1 native method/preprocessing foundation COMPLETE, not reference run**:
   Author `procedi` after3b67ace approves M1/R1/veto-fail; approval checkpoint
   below closed, not to reopen. Source freeze8a6f623; isolatedmethod9bytepins,

@@ -1,5 +1,29 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - A1 raw input transport/admission implementation (08.56 task1)
+
+- New isolated catalogue snapshots official release/links/DATA/MD5 and HEAD
+  lengths; uses approved identity projection. No strain GET in catalogue.
+  Capacity uses full transfer bytes, native-context storage and operational
+  headroom; shortage refuses before creating destinations or downloading.
+- Acquisition retains original full frames in new supplied archive directory,
+  verifies whole-file official MD5/SHA/size and released GWOSC channel, then
+  uses unchanged recovery.samples_from_frames for complete finite native
+  contexts. No resampling/reselection/preprocessing/model/score/indexfit.
+  Read-only verifier rehashes full originals and re-reads native slices, exact
+  equality plus per-context receipts. Partial/failure evidence preserved;
+  no overwrite/resume/retry/default adoption. Original source channel naming
+  differs from released GWOSC GWF channel; admission binds the latter.
+- Initial new raw fixture suite27PASS/1test-message-assumptionFAIL/8.36s/OS1:
+  malformed overlapping file was already refused at identity/checksum gate,
+  earlier than the fixture's expected coverage message. Expectation corrected,
+  no weakened guard. Final raw+approved-method58PASS/11upstreamwarnings/18.08s/
+  actualOS0. Ruff fivefilesPASS. All new raw files are synthetic temporary
+  fixtures, NOT real approved population admission or scientific qualification.
+- Read-only disk observation: E free515638018048B, Linux logical free823663820800B;
+  C physical free about292GiB. One official HEAD frame511934995B; all-file
+  inventory still required before real download. No strain/legacy modifications.
+
 ## 2026-10-08 - Approved A1 native method/preprocessing foundation
 
 - Author `procedi` adopts M1/R1/veto-fail after3b67ace. Scope not limited back
