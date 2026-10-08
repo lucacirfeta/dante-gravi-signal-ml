@@ -93,6 +93,11 @@ prima delle esecuzioni. Nessun config scientifico attivo, acquisizione strain,
 ricostruzione dell'indice o lancio O4b in questo incremento. O3a e tutti gli
 artefatti storici/interruzioni restano immutabili; monitor resta sospeso.
 
+Aggiornamento: training confermato e disponibilità pubblica dei contesti16k
+verificata nei metadati. Preparazione e proposta concreta dei ruoli in
+[DANTE_O4A_16K_PREPARATION_2026-10-08.md](DANTE_O4A_16K_PREPARATION_2026-10-08.md).
+Non equivale ad avere acquisito/ammesso i raw o qualificato la catena numerica.
+
 ## Push e verifica osservati
 
 Su richiesta esplicita `pusha`,132commit precedentemente locali sono stati

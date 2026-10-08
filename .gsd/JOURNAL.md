@@ -1,5 +1,25 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - A1 public16k coverage verified; disjoint-role proposal
+
+- Testedhelper frozen ee1e70f before one bounded correctedcatalogcheck, actual
+  OS0/8.35s. Five officialJSONresponses query-bound/hash-recorded:1294/1294
+  full40scontexts coveredby native16384Hz fileintervals AND DATA,647each.
+  RequirednativeHDF51196=599H1+597L1. No strain/score read/downloaded.
+  LocallegacyrootE:/o4a contains0/1199ledger sourcepaths; not globalcensus.
+- CandidateA1calibrationledger exactSHA31438cd2,10000uniqueidentities5000each;
+  minimumcrossdetstartdistancetotraining128s/0fullcontextoverlap. No new16k
+  calibrationadmission or score/threshold reuse. Publicationavailability is
+  not finiteness, numericalequivalence, physicalDQ or newmethodqualification.
+- Concreteproposaldoc retainsconfirmedtraining, proposes historicalcalibration
+  identities freshlyprocessed16k and balanced5000eval/detector. A2/Bshare new
+  O4bcal/evalidentities, owncalibrations; Bbalanced647training/detector. This
+  applies oldconfigbudgets to newroles onlyas PROPOSAL, not silentlyactive.
+  Newpopulation/statisticalchoices remainauthorcheckpoint perAGENTS/Executor.
+- EvidenceJSON, preparationdoc and state/plan updated. No scientificconfig,
+  immutable source, run/failure/interruption or useruntracked changed. No O4b,
+  nativeverifier254 retry, monitorrestart, push/main or shutdown.
+
 ## 2026-10-08 - Corrected O4a membership confirmed; metadata check prepared
 
 - Author `procedi con tutti e 3 i punti` confirms exactcorrected1294identities

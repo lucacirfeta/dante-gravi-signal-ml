@@ -1,0 +1,48 @@
+{
+  "scope": "METADATA_COVERAGE_ONLY_NOT_STRAIN_ADMISSION",
+  "observed_utc": "2026-10-08T07:43:29.964573+00:00",
+  "freeze_commit": "ee1e70f",
+  "observed_os_exit_code": 0,
+  "source_sha256": "d4c20cf17fb73a68a5c80437bdb6f0154fed08a102c49eb8297ef6cdff59f9de",
+  "ledger_sha256": "358138d942267b73d5bbd95a8a0204b8dd2f260f1d2797e6cde2f6bd75252b46",
+  "total": 1294,
+  "pad_s": 4.0,
+  "dataset": "O4a_16KHZ_R1",
+  "sample_rate_hz": 16384.0,
+  "definition_url": "https://gwosc.org/archive/dataset/O4a_16KHZ_R1/json/",
+  "definition_response_sha256": "b0924af4f20924a079ccfac2a99f9aa864a07da8d8bcd97f6333fc1671aeab2c",
+  "detectors": [
+    {
+      "detector": "H1",
+      "rows": 647,
+      "query_gps": [1369226652, 1389388164],
+      "files_url": "https://gwosc.org/archive/links/O4a_16KHZ_R1/H1/1369226652/1389388164/json/",
+      "files_response_sha256": "5751dd82c4ca08e8053c32a851bd84bdb20ea9fea1b4c4afaf4babfd3537de4f",
+      "data_url": "https://gwosc.org/timeline/segments/json/O4a/H1_DATA/1369226652/20161512/",
+      "data_response_sha256": "fa2545585aa1996b2f2e6ce27271c7b33edd7df4ed921234ace95ce668e74f28",
+      "catalog_hdf5_files": 3848,
+      "required_hdf5_files": 599,
+      "full_context_file_covered": 647,
+      "full_context_DATA_covered": 647
+    },
+    {
+      "detector": "L1",
+      "rows": 647,
+      "query_gps": [1369068892, 1389357540],
+      "files_url": "https://gwosc.org/archive/links/O4a_16KHZ_R1/L1/1369068892/1389357540/json/",
+      "files_response_sha256": "b75baa7be1790a5a1b1814a20d3059928d25938e80ecb4193408fb4876792bca",
+      "data_url": "https://gwosc.org/timeline/segments/json/O4a/L1_DATA/1369068892/20288648/",
+      "data_response_sha256": "7e0624ccfd3effb03c088cd1ab41ff02cd7bd86c4583dd5dc5c4c6c409347f41",
+      "catalog_hdf5_files": 3815,
+      "required_hdf5_files": 597,
+      "full_context_file_covered": 647,
+      "full_context_DATA_covered": 647
+    }
+  ],
+  "local_root_checked": "E:\\o4a",
+  "expected_legacy_local_files": 1199,
+  "present_legacy_local_files": 0,
+  "strain_downloaded": false,
+  "strain_samples_read": false,
+  "scientific_execution_ready": false
+}

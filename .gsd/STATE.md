@@ -1,4 +1,16 @@
 ## Current Position
+- **08.52 preparation COMPLETE; population-budget checkpoint OPEN**:
+  Confirmedtraining1294/647each unchanged. Testedmetadata helperfreezeee1e70f;
+  actualcatalogcheckOS0/8.35s:1294full40scontexts coveredby16kfiles AND DATA,
+  requiredHDF5=1196(599H1+597L1). LegacyrootE:/o4a present0/1199listedpaths;
+  no globalabsenceclaim, no strainacquisition/admission or numericPASS.
+  Exact candidateA1calibrationledger10000unique/5000each/SHA31438cd2:
+  crossdettrainingminimum128s, zero40scontextoverlap; identitiesonlychecked.
+  Rolesproposal: retainA1calidentities, new5000perdetector eval; O4b newbalanced
+  5000cal+5000eval/sharedA2Bidentities, B647each. Sizes/GPS/statistics NOTadopted.
+  Needauthorapprove/revisebudget+identityreuse before concretepopulationfreeze.
+  43scopedWSLfixturesPASS/1.67s/RuffPASS; no old suites/replay/verifier repeated.
+  Evidence/doc saved; localcommitsonly, frozen science unchanged, monitorpaused.
 - **08.52 corrected O4a training CONFIRMED; preparation authorized**:
   Author `procedi con tutti e 3 i punti` adopts exact1294identities647H1+647L1,
   ledgerSHA358138d9; no membership replacement. Native16k metadata availability
