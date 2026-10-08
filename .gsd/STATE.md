@@ -1,4 +1,11 @@
 ## Current Position
+- **08.56 common A1 input graph tested; catalogue-only execution next**:
+  Explicit INPUT_CATALOG -> INPUT_ACQUIRE through same common CLI/worker;
+  default/registry/O4b unchanged. Final156scopedWSLPASS/11warnings/103.80s/OS0,
+  Rufflint+format6PASS. Initial3integration failures diagnosed/corrected,
+  existing malformedgraph refusal now explicit at adapter boundary; no waiver.
+  No real acquisition or scientific referencePASS. Freeze before actual
+  public HEAD/checksum/DATA inventory; capacity checkpoint precedes strain GET.
 - **08.56 A1 raw input implementation tested; common CLI inventory next**:
   Catalogue/DATA/official checksum/HEADsize, capacity before GET, isolated raw
   originals+complete native contexts and read-only full-content replay added.

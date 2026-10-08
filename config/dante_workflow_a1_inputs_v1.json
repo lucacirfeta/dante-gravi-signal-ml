@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "workflow_id": "dante-a1-native-inputs-v1",
+  "adapter": "a1_native_inputs",
+  "graph_profile": {
+    "path": "config/graphs/dante_a1_inputs_v1.json",
+    "sha256": "4a15c3296eb3901fcdf65e7d3a71616e92f0d6cfe968cba31debd52ef076dd73"
+  },
+  "scientific_configs": {
+    "a1_method": {
+      "path": "config/dante_a1_reference_method_v1.json",
+      "sha256": "ff100d8b89d33a8573e4b24ad36d19cee56f4d078e6427cc7a7106dd09b12131"
+    },
+    "input_worker": {
+      "path": "src/dante_workflow/a1_inputs.py",
+      "sha256": "cd64066de804bcdec255fa88df82fc8d91b5203b1be6d6b56fed80b2c5bac192"
+    },
+    "input_cli": {
+      "path": "scripts/run_dante_a1_inputs.py",
+      "sha256": "d73432f82a37e2542798f20acae13ecbd1bf96760c533598b9a1aa0ff257f723"
+    },
+    "metadata_selector": {
+      "path": "scripts/check_dante_o4a_transfer_metadata.py",
+      "sha256": "d4c20cf17fb73a68a5c80437bdb6f0154fed08a102c49eb8297ef6cdff59f9de"
+    },
+    "raw_reader": {
+      "path": "src/dante_workflow/calibration_recovery.py",
+      "sha256": "a1050655fee87552e1763500d3439b967845ac42f4e183a322997af573b53bfe"
+    },
+    "transport": {
+      "path": "src/dante_workflow/calibration_transport.py",
+      "sha256": "ba7136349fdb48ab2665933f56ebb189aba77d15d7b595e63d322aaceadf09c9"
+    }
+  },
+  "stages": [
+    {
+      "name": "INPUT_CATALOG",
+      "dependencies": [],
+      "config_refs": [
+        "a1_method",
+        "input_worker",
+        "input_cli",
+        "metadata_selector",
+        "raw_reader",
+        "transport"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root"
+      ],
+      "expected_outputs": [
+        "a1_input_catalog_receipt"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_inputs.py",
+        "--stage",
+        "verify-catalogue"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    },
+    {
+      "name": "INPUT_ACQUIRE",
+      "dependencies": [
+        {
+          "stage": "INPUT_CATALOG",
+          "gate": "VERIFIED_STAGE"
+        }
+      ],
+      "config_refs": [
+        "a1_method",
+        "input_worker",
+        "input_cli",
+        "metadata_selector",
+        "raw_reader",
+        "transport"
+      ],
+      "required_inputs": [
+        "a1_input_catalog_receipt",
+        "external:raw_root",
+        "external:cache_root"
+      ],
+      "expected_outputs": [
+        "a1_raw_admission_receipt"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_inputs.py",
+        "--stage",
+        "verify-acquire"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "policies": {
+    "scientific_configs_read_only": true,
+    "new_run_on_contract_change": true,
+    "resume_requires_identical_contract": true,
+    "preserve_historical_runs": true,
+    "hide_outcomes_until_verified": true,
+    "verified_reports_only": true,
+    "ui_worker_independent": true,
+    "no_discovery_or_realtime_claim": true
+  },
+  "contract_digest": "e2a8014de61ca56b6c7cca331fceb38b389186426408e114e41166f1b706cd34"
+}

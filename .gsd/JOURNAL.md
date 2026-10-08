@@ -1,5 +1,24 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - Explicit common A1 input graph tested (08.56 task2)
+
+- Common build_adapter dispatch adds only a1_native_inputs with exact approved
+  method/source paths and two bound stages INPUT_CATALOG -> INPUT_ACQUIRE.
+  V2 profile/worker commands preserve default registry and old O4a route;
+  no O4b fallback, science stages or active method promotion. Generic
+  input-readiness remains denied: this profile has its own concrete catalogue
+  and admission stages, not a claim about old registry input contracts.
+- Initial integration95PASS/3FAIL/83.01s/OS1. Two fixtures assumed nonexistent
+  CLI output fields/run-registry-free input-readiness; corrected to the actual
+  digest-only plan and direct metadata inspector. Malformed direct graph
+  already failed closed in schema but adapter now rejects stage names before
+  graph traversal with its explicit scope error. No scientific change.
+- Final all scoped raw/method/new adapter/legacy adapter/schema-v2/commonCLI
+  suite156PASS/11upstreamwarnings/103.80s/actualOS0. Rufflint sixfilesPASS;
+  finalformat sixfilesPASS. Fake runner tests do NOT constitute real admission.
+  Commit/freeze precedes public catalogue-only common CLI execution. The
+  acquisition command must not run if observed archive capacity is inadequate.
+
 ## 2026-10-08 - A1 raw input transport/admission implementation (08.56 task1)
 
 - New isolated catalogue snapshots official release/links/DATA/MD5 and HEAD

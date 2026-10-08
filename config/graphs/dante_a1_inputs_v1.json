@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "profile_id": "a1-native-inputs-v1",
+  "observing_run": "O4a",
+  "detectors": [
+    "H1",
+    "L1"
+  ],
+  "adapter": "a1_native_inputs",
+  "stages": [
+    {
+      "name": "INPUT_CATALOG",
+      "dependencies": [],
+      "config_refs": [
+        "a1_method",
+        "input_worker",
+        "input_cli",
+        "metadata_selector",
+        "raw_reader",
+        "transport"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root"
+      ],
+      "expected_outputs": [
+        "a1_input_catalog_receipt"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_inputs.py",
+        "--stage",
+        "verify-catalogue"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    },
+    {
+      "name": "INPUT_ACQUIRE",
+      "dependencies": [
+        {
+          "stage": "INPUT_CATALOG",
+          "gate": "VERIFIED_STAGE"
+        }
+      ],
+      "config_refs": [
+        "a1_method",
+        "input_worker",
+        "input_cli",
+        "metadata_selector",
+        "raw_reader",
+        "transport"
+      ],
+      "required_inputs": [
+        "a1_input_catalog_receipt",
+        "external:raw_root",
+        "external:cache_root"
+      ],
+      "expected_outputs": [
+        "a1_raw_admission_receipt"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_inputs.py",
+        "--stage",
+        "verify-acquire"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "contract_digest": "d9fb826690a38b526c521c4f969ef9ebe570f05ff9c9c0b29093a4a314036808"
+}
