@@ -1,4 +1,13 @@
 ## Current Position
+- **08.53 common scientific environment diagnostic implemented; install check next**:
+  Author prioritizes reusable universal pipeline before O4b. Common CLI doctor
+  now observes actual core imports in isolated explicit worker Python, versions,
+  origins, CPU affinity/Torch threads/CUDA devices; no scientific instantiation,
+  strain, model/index, score, workflow state or active adapter change.
+  Final73scopedWSL regressionPASS/26.35s/OS0, Ruff lint/formatPASS.
+  Freeze technical code before fresh Linux ext4 wheel/base-install diagnostic.
+  Full scientific E2E remainsOPEN; unapproved16k/new-member/null/method choices
+  and interruptedverifier254 unchanged. No O4b/promotion/push/monitorrestart.
 - **08.52 role budgets and identity reuse APPROVED; partial contract COMPLETE**:
   Author `procedi, ma questo lo stiamo facendo con la pipeline ufficiale?
   quella è finita?` accepts previous allocation table: A1 corrected training,

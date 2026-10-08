@@ -69,6 +69,13 @@ def _parser(
     repository_root = (default_repository_root or Path.cwd()).resolve()
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
+    doctor = commands.add_parser(
+        "doctor",
+        help="Diagnose real scientific imports/resources; no run or data access",
+    )
+    doctor.add_argument("--repository-root", type=Path, default=repository_root)
+    doctor.add_argument("--worker-python", default=sys.executable)
+    doctor.add_argument("--timeout-seconds", type=float, default=30)
     for name in (
         "plan",
         "preflight",
@@ -150,6 +157,17 @@ def main(
 
     args = _parser(default_repository_root=default_repository_root).parse_args(argv)
     try:
+        if args.command == "doctor":
+            from .runtime_diagnostics import inspect_scientific_runtime
+
+            result = inspect_scientific_runtime(
+                repository_root=args.repository_root,
+                worker_python=args.worker_python,
+                timeout_seconds=args.timeout_seconds,
+            )
+            print(json.dumps(result, indent=2, sort_keys=True))
+            print(result["status"], file=sys.stderr)
+            return 2 if result["blockers"] else 0
         if args.command in {
             "input-readiness",
             "coverage-readiness",

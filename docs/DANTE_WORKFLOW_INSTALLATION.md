@@ -30,6 +30,45 @@ The base package has no third-party runtime dependencies. It supports schema,
 state, planning, status, verification, and orchestration APIs. Commands that
 execute scientific stages require the corresponding scientific environment.
 
+## Check the scientific environment without launching a run
+
+Use the common controller's `doctor` command before scientific execution:
+
+```shell
+dante-workflow doctor --repository-root /path/to/dante-gravi-signal-ml \
+  --worker-python /path/to/scientific/environment/bin/python
+```
+
+Without `--worker-python`, the probe uses the controller's interpreter. A clean
+base installation will therefore report missing scientific dependencies, not
+silently install them or claim that scientific execution is ready. On Windows,
+use a native scientific Python or invoke this command inside the intended WSL
+environment; `--worker-python` accepts an executable, not a shell command.
+
+The probe imports the actual checkout reader, preprocessor, PatchProducer,
+encoder and PatchScorer in an isolated subprocess. It reports exact module
+origins, dependency versions, CPU count/affinity, Torch thread settings, CUDA
+availability and visible GPU names. It does not instantiate a model/scorer,
+open raw samples/indices/weights, fetch strain or create workflow state. Thread
+counts are settings, not measured utilization or an automatic tuning choice.
+
+Exit0/`PASS_ENGINE_IMPORT_DIAGNOSTIC_ONLY` means imports/resource inspection
+succeeded. Exit2 reports missing imports, wrong checkout, worker launch failure
+or timeout. `--timeout-seconds` defaults to30 and applies only to this disposable
+diagnostic subprocess. CPU-only imports are allowed; this does not qualify a
+CPU numerical runtime for a CUDA-frozen scientific contract. Driver/library
+versions are observations, never a replacement for numerical replay.
+
+The source wrapper exposes exactly the same diagnostic:
+
+```shell
+python scripts/run_dante_workflow.py doctor --repository-root .
+```
+
+This is an installation diagnostic, not scientific preflight or multi-run
+release qualification. Existing run-specific method/input/calibration/null
+contracts and standalone verifiers remain mandatory; O4b is not enabled by it.
+
 Always identify the checkout explicitly when invoking an installed controller
 from another directory:
 

@@ -1,5 +1,34 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - Common CLI real scientific import diagnostics
+
+- User reasserts universal reusable pipeline is prerequisite to O4b, then
+  `procedi`. Added common doctor endpoint rather than another scientific script:
+  separate explicit worker imports current checkout reader/preprocessor/
+  producer/encoder/scorer; reports package versions, origins, CPU affinity,
+  Torch thread settings and CUDA devices. No classes instantiated, raw/model/
+  index read, network fetch, workflow execution or scientific readiness claim.
+- Base wheel remains stdlib-only controller; missing scientific environment
+  produces structured blockers. All diagnostic caches use disposable temp
+  directory for cwd/Matplotlib/XDG caches; inherited scientific thread
+  settings observed, not modified.
+  Import success alone never admits O4b or qualifies numerical equivalence.
+- 08.53 plan checked against six dimensions, bounded two tasks/CLI wiring and
+  fresh installed diagnostic validation. Discovery0 existing internal patterns,
+  no scientific method, adapter promotion or package architecture change.
+- First73testsPASS/48.23s; CLI formatting check requested formatting, fixed
+  before final73scopedWSL PASS/26.35s/actualOS0 and Ruff lint/formatPASS.
+  Covers new boundary plus affected CLI/run-profile/package regressions only;
+  not repeated full scientific suite or historical native verifier.
+- Technical code freeze precedes fresh installed diagnostic. Task2 pending;
+  no installed or real scientific import result claimed yet. Source/core and
+  historical config/run artifacts unchanged; user untracked preserved.
+- Git staging/commit initially blocked by zero-byte index.lock, unchanged
+  since08:47UTC. Repeated Windows/WSL checks found no Git process; exclusive
+  read handle succeeded. Exact unchanged lock recoverably moved to
+  .git/index.lock.preserved-20261008T085111Z; no deletion/reset or scientific
+  controller-lock action. Original lock creator not established. Retry follows.
+
 ## 2026-10-08 - Transfer allocation approved; official pipeline boundary checked
 
 - Latest author `procedi, ma questo lo stiamo facendo con la pipeline ufficiale?
