@@ -1,5 +1,28 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - Concrete A1 reference-only scientific decision packet
+
+- Author `procedi`: prepared bounded method/admission/veto recommendation,
+  not a scientific adoption. Existing reference membership/budgets/bands
+  retained; future evaluation/statistical/O4b choices need not delay this
+  reference-only contract once its own decisions are approved.
+- Read versioned native-index/protocol/StageA contracts and preprocessing/
+  native-index replay. Historical cleanhash+veto replay is4k-specific; no
+  sampling flag change, hash waiver, reselection or frozen source edit.
+- M1 inherits explicit representation/index parameters; R1 proposes final
+  publicnativeO4arelease and fullcontextDATA/contentadmission; veto-fail stops
+  the whole reference on veto disposition change. Diagnostic-only veto is
+  a separate unapproved alternative, not an observed result.
+- Official GWOSC source checked for release and DATA caveat. VersionedGWpy
+  webdocumentation fetch unavailable; effective default details are attributed
+  to retained StageA local diagnosis, not inferred from current stable docs.
+- Documentation only; no new thresholds/statistics/nulls, active profile,
+  raw/model/score access, science execution, retry254, monitorrestart or push.
+  Separate scientific review/author approval remains the next checkpoint.
+- Observed documentation consistency15PASS/sourcepaths9present/OS0, plus
+  modelweight/revision2PASS/OS0; diffcheck clean. No scientific suite rerun.
+  Gitignore whitelist limited to the new decision document; user files intact.
+
 ## 2026-10-08 - Installed scientific-worker planning qualification complete
 
 - Freeze47068da before fresh offlinewheel/basevenv on Linuxext4. Build/create/

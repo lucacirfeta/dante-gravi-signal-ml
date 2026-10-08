@@ -1,4 +1,15 @@
 ## Current Position
+- **A1 reference-only16k scientific decision PREPARED, awaiting author**:
+  docs/DANTE_A1_16K_METHOD_DECISION_2026-10-08.md proposes M1 inherited
+  representation/index, R1 finalnativeO4arelease/full40sDATA+contentadmission,
+  veto-fail unchanged veto primitive as all-members qualification gate.
+  Alreadyapproved1294identities/647each,16k/bands/rolebudgets not reopened.
+  Oldnative-index replay binds4kclean hashes and veto disposition: not usable
+  by sample-rate substitution/guardwaiver. New16k identity-only lineage needed.
+  No veto outcome observed; diagnostic-only alternative requires explicitchoice.
+  Narrow firststage does not require futureevaluation/O4b/statistical decisions
+  yet; those remain checkpoints before their stages. No activecontract/adapter,
+  science/test/acquisition launch, historicalretry, push or monitorrestart.
 - **08.54 common installed scientific-worker connection COMPLETE, not science E2E**:
   Freeze47068da, explicit interpreter now reaches existingCLI
   stage/verifiercommands. Fresh offlinewheel253645B/Linuxext4basevenv no system
