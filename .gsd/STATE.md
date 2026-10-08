@@ -1,13 +1,34 @@
 ## Current Position
-- **08.56 implementation/catalogue COMPLETE; raw acquisition BLOCKED_STORAGE**:
+- **O3a raw deletion COMPLETE; A1 disk shortage RESOLVED at observation**:
+  Explicit author `cancella i raw`: only726 rawO3a HDF5 files in
+  E:/o3a/H1 and E:/o3a/L1 deleted permanently, actualOS0. Exact inventory
+  retained atE:/dante_cache/storage_cleanup_20261008/o3a_raw_deletion;
+  all13 O3a manifest/run SHA256 PASS, results/failures/otherraw retained.
+  Observed recovery91022082048B; finalEfree607305990144B, remainingmargin
+  8628366773B above A1 raw+10GiB headroom. Independent726absentchecks PASS.
+  Deleted raw paths cannot be freshly replayed without reacquisition and
+  verification. INPUT_ACQUIRE still PENDING/rootabsent; no science launch.
+  Remeasure capacity before next invocation; retain verified catalogue.
+- **Prior E: technical cleanup COMPLETE (before authorized raw deletion)**:
+  Author requested removal of unneeded material. Four clean temporary review
+  checkouts and185 downloaded package archives removed, actualOS0; four
+  verified recoveryGitbundles andsix SHA256-exact ignored log/cache copies
+  preserved atE:/dante_cache/storage_cleanup_20261008. Observed net
+  recovery646090752B; finalfree516284059648B, remainingA1deficit82393563723B
+  including10GiB headroom.189deletedtargets absent/sixretainedSHA PASS.
+  Scientific raw/results/manifests/failures/quarantine/archives untouched;
+  all726O3araw remain. No hidden raw eviction/retention change, acquisition,
+  new scientific tests, monitor or background launch. Larger cleanup would
+  require choosing which scientific inputs to discard or relocate.
+- **08.56 implementation/catalogue COMPLETE; acquisition PENDING**:
   Common isolated A1 sourcefreeze7c73029/eadd36e; final156scopedWSLPASS/
   11upstreamwarnings/103.80s/actualOS0/Ruff6PASS. Actual commonCLIcatalogue
   OS0/runOS0/verifierOS0, PASS_VERIFIED_A1_INPUT_CATALOG_ONLY/1196frames/
   1294identities. PlanSHA4173350d8f18a0cb0fb3cfef102304886a9983b6b5ee00eb0d465fdb609293de.
-  Exactraw587940205131B, Efree515638018048B; needadditional83039605323B
-  incl10GiB operationalheadroom. Workcontexts6789586944B staysLinuxext4;
-  Cphysicalbacking separatelychecked sufficientforwork, notallraw. Author
-  storage/retention direction required. No strain/rawadmission/preprocessing/
+  Catalogue-time exactraw587940205131B, Efree515638018048B, prior shortfall
+  83039605323B incl10GiB headroom; resolved by authorized raw deletion above.
+  Workcontexts6789586944B staysLinuxext4; Cphysicalbacking separatelychecked
+  sufficientforwork, notallraw. No strain/rawadmission/preprocessing/
   model/indexfit/referencePASS; INPUT_ACQUIRE PENDING; raw/contextdirs absent,
   noactivecatalogue/controller. Do not silently delete/evict/split originals,
   reducepopulation, retryhistoricalverifier254, push/main/O4b or restartmonitor.

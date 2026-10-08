@@ -1,5 +1,55 @@
 # DANTE v6 execution journal
 
+## 2026-10-08 - Explicitly authorized O3a raw deletion; space recovered
+
+- Author `cancella i raw` follows the named726 O3a raw-file proposal. Only
+  E:/o3a/H1 and E:/o3a/L1 direct GWOSC_O3a_4KHZ_R1 HDF5 files deleted:
+  365H1+361L1,91020453453logicalbytes. Literal resolved roots/files and
+  reparse ancestors checked; no recursive root deletion or cross-shell
+  operation. No active Python/WSL/robocopy reader/writer found before removal.
+- Generated exact filename/size/mtime inventory before deleting. Permanent
+  Remove-Item, not Recycle Bin. Future raw replay at these paths requires
+  reacquisition and verification; no future byte recovery/equality claimed.
+  Results, other scientific cache inputs, manifests, runs, failures and
+  backup/quarantine untouched. All13 existing O3a manifest/run files SHA256
+  compared before/after and independently rechecked PASS.
+- Script actualOS0/COMPLETE_OBSERVED;726 paths absent, H1/L1 directories remain
+  empty. Durable receipt: E:/dante_cache/storage_cleanup_20261008/
+  o3a_raw_deletion/deletion.result.json. Freebefore516284059648B,
+  immediate freeafter607306141696B: observed recovery91022082048B.
+  Independent final free607305990144B, A1 raw+10GiB headroom margin8628366773B.
+  Space shortage resolved at this observation, not raw admission/sciencePASS.
+  A1 acquisition root still absent; no acquisition or scientific stage started.
+
+## 2026-10-08 - Author-requested E: technical cleanup
+
+- Author requests `libera E`, then `elimina tutto quello che non serve`.
+  Cleanup limited to proven disposable technical material; historical raw,
+  results, receipts, manifests, failures, quarantine and backups retained.
+- Removed four clean temporary review checkouts under E:/dante_cache:
+  clean_clone_v5_merge_review_4eb192d, clean_clone_v5_merge_review_b1ed864,
+  clean_clone_v5_plan2_fe30283, clean_clone_v6_design_4691eb7. No tracked or
+  untracked edits; all visible Git refs exist in primary repo and all four
+  checkout HEADs are ancestors of current HEAD. Before removal created and
+  verified four complete Git bundles, preserved six ignored log/cache files
+  with exact SHA256 copies. Checkout trees contained zero reparse points.
+- Removed 185 downloaded .conda/.tar.bz2 package archives only from the
+  validated E:/dante_tools/mamba-root/pkgs tree. Extracted package trees and
+  installed environments untouched. Micromamba dry-run failed on an existing
+  Linux symlink; no micromamba cleanup was executed. Explicit PowerShell
+  archive-only removal checked each literal target and reparse ancestors.
+- Operational script actual OS0. Durable plan/result and recovery bundles:
+  E:/dante_cache/storage_cleanup_20261008. Free before515638013952B,
+  immediately after516284104704B: observed net recovery646090752B.
+  Independent final check:189 removed targets absent, six preserved evidence
+  SHA256 PASS, four bundles present, all726 O3a raw frames retained; five
+  checked protected archive/quarantine/historical-run roots present. Free
+  after report writes516284059648B; A1 deficit82393563723B including10GiB
+  headroom remains. No raw acquisition/science/test/controller launch.
+- Same-name/size inventory found potential large-file duplicate copies, not
+  proof of content equality or dispensability. Referenced historical raw
+  paths were not deleted, relinked or moved; no retention-policy change.
+
 ## 2026-10-08 - Actual A1 catalogue verified; storage checkpoint
 
 - Aftereadd36e freeze, one commonCLIrun through INPUT_CATALOG only. Session70304

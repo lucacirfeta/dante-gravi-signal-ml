@@ -74,17 +74,27 @@ Plan SHA `4173350d8f18a0cb0fb3cfef102304886a9983b6b5ee00eb0d465fdb609293de`.
 Run key `d38cdf76eb144a3ca5c7c892f2a6734763edd59878d1dc4edc9e2e6076a5fb12`.
 Both stage stderr files empty. This is metadata proof, not admitted strain.
 
-**Resource checkpoint:** actual summed HEAD lengths are 587,940,205,131B;
+**Catalogue-time resource checkpoint (resolved below):** actual summed HEAD lengths are 587,940,205,131B;
 E free515,638,018,048B. Deficit72,302,187,083B, or83,039,605,323B including
-ten-GiB operational headroom. Free at least about85GB more on E or select
+ten-GiB operational headroom. That checkpoint required about85GB more on E or
 another archive destination with about600GB free. Native context working
 allocation6,789,586,944B remains Linux ext4. Its logical free space is not
 additional physical disk capacity: the Windows backing C drive was separately
 checked (about292GiB free), enough for this working allocation, not all raw.
 
+**2026-10-08 storage resolution:** after technical cleanup, the author explicitly
+authorized deletion of the named726 O3a raw HDF5 files in E:/o3a/H1 and
+E:/o3a/L1 (365H1+361L1). Observed recovery91,022,082,048B; final checked E free
+607,305,990,144B, exceeding this A1 raw budget plus10GiB headroom by
+8,628,366,773B. All13 retained O3a manifest/run files passed SHA256 comparison;
+results and other inputs remain. Deleted O3a raw paths need reacquisition and
+verification before any future replay. Exact deletion inventory/receipt:
+E:/dante_cache/storage_cleanup_20261008/o3a_raw_deletion/deletion.result.json.
+This resolves observed storage only; recheck capacity before acquisition.
+
 `INPUT_ACQUIRE` is PENDING. The raw directory and context directory do not
 exist. No strain GET, preprocessing, model/index/scientific verifier launched;
-catalogue/controller processes have exited. No archive deletion or relocation.
+catalogue/controller processes have exited. No A1 archive deletion or relocation.
 Sequential frame eviction / keeping only selected contexts would change the
 retained-input verification boundary and is NOT silently implemented here.
 
