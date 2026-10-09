@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "profile_id": "a1-reference-preprocessing-v1",
+  "observing_run": "O4a",
+  "detectors": [
+    "H1",
+    "L1"
+  ],
+  "adapter": "a1_reference_preprocessing",
+  "stages": [
+    {
+      "name": "REFERENCE_PREPROCESS",
+      "dependencies": [],
+      "config_refs": [
+        "a1_method",
+        "preprocessing_job",
+        "method_worker",
+        "preprocessing_worker",
+        "preprocessing_cli",
+        "identity_reader",
+        "sealed_io"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root",
+        "external:verified_native_input_receipt"
+      ],
+      "expected_outputs": [
+        "a1_native_reference_images_only"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_reference_preprocessing.py",
+        "--stage",
+        "verify"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "contract_digest": "6f9278848dac7e2fc6832f539b9aab22674eb828e2dc1dfb1e63f637f03e113e"
+}

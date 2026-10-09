@@ -1,4 +1,20 @@
 ## Current Position
+- **08.61 official native A1 preprocessing prepared for isolated launch**:
+  Author procedi after08.60. New common REFERENCE_PREPROCESS adapter/worker,
+  same frozen M1/R1/veto-fail, all1294 identities; no new selection/download.
+  Exact verified input summary/receipt/log binding preflightOS0. WSL251pre-run
+  PASS/11warnings/103.78s, Ruff5filePASS/parserPASS; no real scientific PASS yet.
+  Launch only after local freeze using scripts/launch_dante_a1_reference_preprocessing_v1.ps1.
+  Durable logs E:/dante_cache/dante_workflow/a1_reference_20261009/preprocessing_v1;
+  cache /home/atafe/dante_bench/a1_reference_20261009/preprocessing_v1;
+  ledger /home/atafe/dante_bench/a1_reference_20261009/preprocessing_workflow_v1.
+  Log records freeze/PID/runkey/actual common exits. Do not duplicate stages or
+  change sources/config/HEAD while active. Four spawnedCPU workers; whole-veto
+  failure stops reference, no skip/reselection. Exact local verifier only after
+  actualrunOS0. Post-run251suite automatic only after commonVERIFIED/OS0.
+  No encoder/indexfit/calibration/scoring/default/O4b. Existing monitorsPAUSED.
+  After PASS/postrun closure continue official DINO/index in separate increment;
+  veto/mismatch: preserve failure and ask before any changed scientific rule.
 - **08.60 selective A1 inputs COMPLETE/VERIFIED, no reference/O4b**:
   Actual verifierOS0/commonadoptionOS0; PASS_VERIFIED_A1_SELECTIVE_CONTEXT_REPLAY_ONLY
   all1294contexts (647H1+647L1), new attemptc25eb807f0244b64b345420affd5eafa.

@@ -1,5 +1,20 @@
 # DANTE v6 execution journal
 
+## 2026-10-09 - Approved official A1 preprocessing increment prepared
+
+- New opt-in common REFERENCE_PREPROCESS adapter/worker/job, official frozen
+  native method only. Consume verified08.60 contexts/receipt, not old4k arrays;
+  no re-download, re-selection, encoder/indexfit or O4b/defaultpromotion.
+- Final WSL251pre-runPASS/11warnings/103.78s/actualOS0; Ruff5filePASS/parserPASS.
+  Binding preflightOS0 all1294/647H1+647L1; same inputsummary/verifiedreceipt/logs.
+  Real-spawn negative synthetic fixture; no real veto/referencePASS inferred.
+- Launcher fresh ext4 output/commonledger and durableElogs; four CPU workers,
+  same-chain exact local replay only after actualrunOS0, post-run251suite only
+  after commonVERIFIED. Freeze before launch, actual PID/exits in supervisorlog.
+  Any veto stops whole reference; preserve failure/partial outputs, no retry.
+- Skills influenced bounded preprocessing-before-index sequencing, targeted
+  discovery and actual pre-run versus post-run evidence. Local commits only.
+
 ## 2026-10-09 - Selective A1 inputs VERIFIED, autonomous input scope complete
 
 - Actual standaloneverifier0/commonadoption0, newattemptc25eb807f0244b64b345420affd5eafa;

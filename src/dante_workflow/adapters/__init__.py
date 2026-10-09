@@ -4,6 +4,7 @@ from .base import AdapterError, StageAdapter, StageCommand, WorkflowPaths
 from .o4a_corrected import O4aCorrectedAdapter
 from .a1_inputs import A1InputsAdapter
 from .a1_selective_inputs import A1SelectiveInputsAdapter
+from .a1_reference_preprocessing import A1ReferencePreprocessingAdapter
 from ..schema import WorkflowSpec
 
 
@@ -18,6 +19,10 @@ def build_adapter(
         return A1InputsAdapter(spec, python_executable=python_executable)
     if spec.adapter == "a1_selective_inputs":
         return A1SelectiveInputsAdapter(spec, python_executable=python_executable)
+    if spec.adapter == "a1_reference_preprocessing":
+        return A1ReferencePreprocessingAdapter(
+            spec, python_executable=python_executable
+        )
     raise AdapterError(f"unsupported workflow adapter: {spec.adapter!r}")
 
 

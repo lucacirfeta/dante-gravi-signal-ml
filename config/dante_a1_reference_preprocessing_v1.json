@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "scope": "APPROVED_A1_NATIVE_PREPROCESSING_ONLY",
+  "approval": "author_procedi_after_08_60_verified_inputs_under_M1_R1_veto_fail",
+  "input_summary": {
+    "path": "/home/atafe/dante_bench/a1_inputs_20261008/profile_v1/a1_selective_inputs_v2/contexts/summary.json",
+    "sha256": "494082be294d6ea7c370a3971997e140c6261d235a4d1a08a87982d5b0420975"
+  },
+  "verified_input_receipt": {
+    "path": "/home/atafe/dante_bench/a1_selective_20261009/verify_retry_v1/workflow_4e1401e40e209c99eb4ee09de9e8c014ba2a552fb93dd6b3088a65034183db8c/attempts/input_acquire/c25eb807f0244b64b345420affd5eafa/verified_stage_receipt.json",
+    "sha256": "4bd312c101219f3c2ef0b7e6f5b355e8e5d027ace83c6b69929b1de87f0a36c9"
+  },
+  "input_workflow_digest": "9d96fd335f4932cfe1c4b01ff37188ed592d2c7be6f0d53491154ae29447c118",
+  "input_run_key": "4e1401e40e209c99eb4ee09de9e8c014ba2a552fb93dd6b3088a65034183db8c",
+  "input_attempt_id": "c25eb807f0244b64b345420affd5eafa",
+  "measurement_rule": "unchanged official native preprocessing for every fixed identity; inherited veto fails whole reference; full exact uint8 and raw/clean receipt replay with same scientific primitives",
+  "operational": {
+    "workers": 4
+  },
+  "boundary": {
+    "encoder_or_index": false,
+    "scoring_or_calibration": false,
+    "default_promotion": false,
+    "o4b": false,
+    "virgo": false
+  },
+  "digest": "5b8cef1b64a0e32624fd1016556b1bddaed37f866347613d9b8fea94d52f01e9"
+}

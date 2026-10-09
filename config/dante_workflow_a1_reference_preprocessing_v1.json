@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "workflow_id": "dante-a1-native-reference-preprocessing-v1",
+  "adapter": "a1_reference_preprocessing",
+  "graph_profile": {
+    "path": "config/graphs/dante_a1_reference_preprocessing_v1.json",
+    "sha256": "2c78483d33185fcf04196509385ffde59606a04d43f70f5d2c3b9a4660ce9b5f"
+  },
+  "scientific_configs": {
+    "a1_method": {
+      "path": "config/dante_a1_reference_method_v1.json",
+      "sha256": "ff100d8b89d33a8573e4b24ad36d19cee56f4d078e6427cc7a7106dd09b12131"
+    },
+    "preprocessing_job": {
+      "path": "config/dante_a1_reference_preprocessing_v1.json",
+      "sha256": "5699e35e2725106f8c7768295b40d2463cc75ee9ec915db8ef944dba4af9eb8f"
+    },
+    "method_worker": {
+      "path": "src/dante_workflow/a1_reference_method.py",
+      "sha256": "2004c7d78927220828ddb9a928e19f30267591dd9f6dd78812b866b6c7cad6ce"
+    },
+    "preprocessing_worker": {
+      "path": "src/dante_workflow/a1_reference_preprocessing.py",
+      "sha256": "33b9a7382bf6ed777cf7897ebf2af48f41598658f891c10ed9a0fbc621162b71"
+    },
+    "preprocessing_cli": {
+      "path": "scripts/run_dante_a1_reference_preprocessing.py",
+      "sha256": "c57fe6807bfe1660d0154ac81733b245b1bed658c29c9cdf53433ed1b8306d01"
+    },
+    "identity_reader": {
+      "path": "src/dante_workflow/a1_inputs.py",
+      "sha256": "cd64066de804bcdec255fa88df82fc8d91b5203b1be6d6b56fed80b2c5bac192"
+    },
+    "sealed_io": {
+      "path": "src/dante_workflow/calibration_recovery.py",
+      "sha256": "a1050655fee87552e1763500d3439b967845ac42f4e183a322997af573b53bfe"
+    }
+  },
+  "stages": [
+    {
+      "name": "REFERENCE_PREPROCESS",
+      "dependencies": [],
+      "config_refs": [
+        "a1_method",
+        "preprocessing_job",
+        "method_worker",
+        "preprocessing_worker",
+        "preprocessing_cli",
+        "identity_reader",
+        "sealed_io"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root",
+        "external:verified_native_input_receipt"
+      ],
+      "expected_outputs": [
+        "a1_native_reference_images_only"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_reference_preprocessing.py",
+        "--stage",
+        "verify"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "policies": {
+    "scientific_configs_read_only": true,
+    "new_run_on_contract_change": true,
+    "resume_requires_identical_contract": true,
+    "preserve_historical_runs": true,
+    "hide_outcomes_until_verified": true,
+    "verified_reports_only": true,
+    "ui_worker_independent": true,
+    "no_discovery_or_realtime_claim": true
+  },
+  "contract_digest": "5f3b72d502ef3a3776a27cb0f81362272f963e2fec44c7a37606518a7d62ff9b"
+}
