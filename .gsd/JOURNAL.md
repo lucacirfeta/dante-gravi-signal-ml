@@ -1,5 +1,18 @@
 # DANTE v6 execution journal
 
+## 2026-10-09 - 08.62 diagnostic VERIFIED; distinct1271 reference approved
+
+- Actualrun0/verifier0/common0, all1294NPY/receipts, exact full replay;23veto
+  rejects7H1+16L1.267postrunPASS/11warnings/109.03s/OS0; complete17:09:54UTC.
+- No active controller/test/supervisor, zero incomplete/failure. Terminal
+  parent/source/log/receipt audit OS0 with recorded threadenvironment1.
+  Diagnostic reference/encoder/index/calibration/scoring/O4b boundariesfalse.
+- Author procedi approves new1271population640H1+631L1, no replacements and
+  explicitly declared historicalA1 difference. Fresh separate original-veto
+  preprocessing, not promotion/reuse of diagnostic images or failed08.61.
+- Empirical Validation requires actual separate exits and terminal evidence;
+  no fixture/pre-run result used as full scientific production qualification.
+
 ## 2026-10-09 - Original A1 veto failure; separate diagnostic approved/prepared
 
 - 08.61 commonexit1 observed10:22:12UTC;60images/receipts preserved, member60

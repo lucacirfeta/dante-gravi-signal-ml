@@ -1,5 +1,29 @@
 # 08.62 — Observed preparation evidence and terminal requirements
 
+Terminal actualrun0/standaloneverify0 from verified_stage_receipt.json,
+EXECUTED_AND_VERIFIED attempt2647d2a0fa3743ac9920bcd27eeb952f and runkey
+f08071be1eb5435ca1ba6dc0804c31f123b78c361813c10822c76651cd0fc750.
+Supervisor commonWORKER_EXIT_CODE0 at17:08:04UTC; postrun267passed/11warnings/
+109.03s, POSTRUN_TESTS_EXIT_CODE0 and complete marker17:09:54UTC. Diagnostic
+run/verify stderrSHA both emptyfile. 1294NPY+1294receipts,2592totalfiles
+(summary/verification/two progress), zero failure/partial/tmp/lock. No active
+controller/pool/test/supervisor. All boundaries including referencefalse.
+7H1+16L1 veto rejects, exact full replay includes originalboolean disposition.
+Summaryseal2e5587707d0b8f60d2617fc762b6206da940c904e14e00518a77107ba9956275;
+verificationseal387597ffc507591627062301d2686c981993479c746e809888c28ef0febf7a36.
+SummarySHA0b4e8ed87de8bbdfee1a59173c123b574e960ee4a23bbccc7b1345fbd977b961;
+verificationSHA629dcfbe5eff40204fb0bc969a6ea05a539f34c586fc2218703e8543089e8407;
+commonreceiptSHA89c7ca21b1ebeb91bc4e69053223e0f55299b94c37ecb8fbb5d2dcfd9ba980d7.
+Canonical SHA of ordered1294receipt-fileSHA list:
+276a86c0b7e9d51cd477e11ffea8f98ab775c8821288c00721947eeaa825bb3f.
+Real metadata audit actualOS0 validates all receipt identities/seals/booleans,
+run/verify/commonreceipt/fourlogs/source/input/runtime exact. Audit launched
+with recorded OMP/OPENBLAS/MKL=1, not unrecorded unset environment. No waiver.
+Author next approves distinct1271 population640H1+631L1 in08.63; this does not
+change08.62 diagnostic status into a verified production reference.
+
+Historical PRE-RUN evidence follows:
+
 Final actual WSL OS0:267passed,11GWpy/matplotlib upstreamwarnings,108.46s:
 python -B -m pytest -q tests/test_dante_a1_veto_diagnostic.py
 tests/test_dante_a1_reference_preprocessing.py tests/test_dante_a1_reference_method.py

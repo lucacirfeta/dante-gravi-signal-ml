@@ -1,4 +1,14 @@
 ## Current Position
+- **08.62 COMPLETE/VERIFIED; author approves NEW1271 reference in08.63**:
+  Diagnostic actualrun0/standaloneverify0/common0, all1294NPY+receipts,
+  7H1+16L1 veto rejects;267postrunPASS/11warnings/109.03s/OS0. No active
+  controller/test/supervisor, zero failure/partial/tmp/lock; parent/source/
+  receipt/logs/runtime audited with exact recorded threadenvironment.
+  Original08.61 FAILED staysimmutable. Author procedi explicitly approves
+  exclusion of23 without replacement, new1271population640H1+631L1, declared
+  difference from historicalA1. Next fresh original-veto preprocessing of
+  selected bound identities; no old/diagnostic image promotion. No O4b launch.
+  Historical08.62 preparation record follows:
 - **08.62 separate nonblocking veto diagnostic PREPARED, not reference**:
   Author ok approves all1294 fixed identities with original veto recorded but
   nonblocking ONLY in a separate diagnostic arm. Original08.61 remainsFAILED;
