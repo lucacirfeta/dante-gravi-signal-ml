@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "scope": "ISOLATED_APPROVED_SELECTED_NATIVE_A1_INDEX_ONLY",
+  "boundary": {
+    "default_promotion": false,
+    "calibration_or_scoring": false,
+    "o4b": false,
+    "virgo": false,
+    "historical_population_identical": false
+  },
+  "automatic_resume": false,
+  "encoder_batch_source": "official_build_native_index_default",
+  "encoder_batch_size": 8,
+  "parent_summary": {
+    "path": "/home/atafe/dante_bench/a1_selected_reference_20261009/preprocessing_v1/a1_selected_reference_v1/summary.json",
+    "sha256": "a8096793d3af8e57ff8f56d739b53a22db68ddbe9ae91c3c0f5a642b19a44d8f"
+  },
+  "parent_verification": {
+    "path": "/home/atafe/dante_bench/a1_selected_reference_20261009/preprocessing_v1/a1_selected_reference_v1/verification.json",
+    "sha256": "5f25d4784a1db60578d9eaeb25b672b7dc9e8b196d8205993848a36ba023f682"
+  },
+  "parent_manifest": {
+    "path": "/home/atafe/dante_bench/a1_selected_reference_20261009/preprocessing_v1/a1_selected_reference_v1/population_manifest.json",
+    "sha256": "b8fcff7b7e0a3b7344c0920658b0e7146b487a29a2e7b4b6fd3961abb7ba9ad3"
+  },
+  "parent_executed_receipt": {
+    "path": "/home/atafe/dante_bench/a1_selected_reference_20261009/workflow_v1/workflow_c6cd4109f11eb076f097aca638bf906d63094e9b485a338b2d1b731810c10679/attempts/reference_preprocess/0bab2a883bb04e189e37e92a03b0d4c6/verified_stage_receipt.json",
+    "sha256": "313d94594ed151f096581113f2533652e6c0b1ab6b8b06b293f122cce7141ec1"
+  },
+  "parent_run_key": "c6cd4109f11eb076f097aca638bf906d63094e9b485a338b2d1b731810c10679",
+  "parent_attempt_id": "0bab2a883bb04e189e37e92a03b0d4c6",
+  "parent_receipts_sha256": "825ed007bc17aa61ab42a2dc7599615100ad9c1840e3340682f641a3f0a00c34",
+  "sources": {
+    "official_index": {
+      "sha256": "71b752c1ca57d409d470a90b5dea0d89c7f9947ef0e9e77dab41452f63b86191",
+      "path": "src/dante_light/o4a_corrected_native_index.py"
+    },
+    "encoder": {
+      "sha256": "db579c866c2aa351ca6495c6717c2d775dac6a00aa1729c1e18db12ed8e9115f",
+      "path": "src/core/encoder.py"
+    },
+    "model_loader": {
+      "sha256": "16cc4dd386412aac0d2c87ddec4332d607d73542f8d9ce9f5c9c83fa52da9c40",
+      "path": "src/core/model_loader.py"
+    },
+    "artifact_helper": {
+      "sha256": "ca2593e081997a6db79c891cbb4522d9dfc29204004a6f60e3f216e6060bc02e",
+      "path": "src/core/artifact_manifest.py"
+    },
+    "artifact_manifest": {
+      "sha256": "8352154f097b10aa167119b85e94a259a2170c0b68b46dcc6a9127b44cceb1fe",
+      "path": "config/reference_artifacts.json"
+    },
+    "runtime_helper": {
+      "sha256": "35f1ce6a785ab6e56bedd16324962c6eeca057a07eb4215bb40f4cf9138aacaf",
+      "path": "src/dante_light/o4a_corrected_runtime.py"
+    },
+    "runtime_parent": {
+      "sha256": "a28adee4850a288ab5e532bb1ba48d5efe5fc3a50493320934c793f1190f6cb2",
+      "path": "config/dante_o4a_corrected_runtime_v1.json"
+    },
+    "runtime_qualification": {
+      "sha256": "1fe5e15089baf13ff3ce26e051ae0883b44685f2fb8d5e98f3f31a9e0ac53dfb",
+      "path": "src/dante_workflow/scoring_replay.py"
+    }
+  },
+  "official_primitive_parent": {
+    "commit": "ea23357f4a6500768f449ffae3dcf90ec4de4700",
+    "path": "src/dante_light/o4a_corrected_native_index.py",
+    "sha256": "6875065fde8ee219f43d822ccf432ad8138243a45994666b0662e175a6214d33"
+  },
+  "digest": "a0b3b1bf0c32bc1a45d0304c8e66785b365e560b01555e9bc49a8a0e3427d3da"
+}

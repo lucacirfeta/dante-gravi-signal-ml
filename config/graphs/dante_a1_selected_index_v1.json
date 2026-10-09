@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "profile_id": "a1-selected-index-v1",
+  "observing_run": "O4a",
+  "detectors": [
+    "H1",
+    "L1"
+  ],
+  "adapter": "a1_selected_index",
+  "stages": [
+    {
+      "name": "REFERENCE_INDEX",
+      "dependencies": [],
+      "config_refs": [
+        "index_job",
+        "index_worker",
+        "index_cli",
+        "preprocessing_parent"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root",
+        "external:executed_selected_preprocessing_receipt"
+      ],
+      "expected_outputs": [
+        "isolated_selected_native_reference_index_and_full_encoder_receipts"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_selected_index.py",
+        "--stage",
+        "verify"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "contract_digest": "1772bb26c09372b07262713c8e835c0f9b01b78bda8305998aba3c0d84389bd6"
+}

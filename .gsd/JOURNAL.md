@@ -1,5 +1,32 @@
 # DANTE v6 execution journal
 
+## 2026-10-09 - 08.64 official selected INDEX prepared, no numeric result yet
+
+- Before any scientific launch, role corrected toREFERENCE_INDEX: legacy
+  INDEX requires its legacy COHORT/index_window_manifest, which must not be
+  adopted as this1271manifest. Controller/legacy gates unchanged; new worker
+  enforces exact executed08.63parent/manifest. Common executed-receipt fixture
+  PASS. Final17newPASS/3.82s/OS0; final scopedWSL306PASS/11warnings/110.80s/OS0,
+  same-runtime parent/lineage metadata preflightOS0. Earlier305suite retained
+  as separate preparation evidence, not final current or postrun proof.
+
+- New isolated opt-in INDEX job/profile/worker/launcher,1271verified images in
+  original selected order, unchanged official encoder/KMeans/parameter parents.
+  Exact current-source SHA plus historical function lineage, offline pinned
+  model/weights; observed driver617.14-only metadata qualification, not old
+  numerical equivalence. Fresh full same-runtime encoder replay planned.
+- Final scopedWSL305PASS/11warnings/111.57s/OS0,Ruff5file/parserPASS; real
+  all-image/model/parent/lineage preflightOS0,1739999tokens expected. Not postrun.
+- Additional old whole-checkout test304PASS/1FAIL/115.65s/OS1: provenance
+  attributes allowlist omits later workflow EOL rules. Readonly diagnosis
+  proves additions only and unchanged official primitive ASTs. Original
+  reconciliation stays blocked/unmodified; no guard waiver/source normalization.
+  An initial whole-fileLF assumption failed; exact historical function proof
+  then established proper relation. This limitation is explicitly documented.
+- Executor keeps new population binding within author approval; Empirical
+  Validation separates preparation from real index qualification. Freeze
+  before one common run/verifier/postrun; no calibration/default/O4b promotion.
+
 ## 2026-10-09 - 08.63 fresh selected preprocessing VERIFIED
 
 - Executed new common receipt run0/standaloneverify0, common0 observed

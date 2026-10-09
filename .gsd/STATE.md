@@ -1,4 +1,17 @@
 ## Current Position
+- **08.64 selected official encoder/index PREPARED/TESTED, not numericPASS**:
+  Exact1271verified preprocessing parent and population binding; official
+  DINO/transform/MiniBatchKMeans parameters inherited from approved M1 parents.
+  Current byte pins plus exact historical primitive AST lineage; offline
+  model/image/runtime preflightOS0, driver617.14-only metadata qualification.
+  Final roleREFERENCE_INDEX/commonreceiptfixturePASS,17newtestsPASS; final
+  WSL306scopedpre-runPASS/11warnings/110.80s/OS0,Ruff5file/parserPASS. Separate
+  legacy whole-checkout test304PASS/1FAIL: old attributes allowlist excludes
+  later workflow EOL additions; explained/no historical rule removal, NOT
+  repaired or waived. No full old-cohort contract qualification claim.
+  Fresh ext4 index_v1 + index_workflow_v1, logsE:index_v1. Freeze before one
+  common REFERENCE_INDEX run/full exact token verifier/306postrun. No duplicate/retry,
+  source/config/HEAD edit while active, calibration/default/V1/O4b promotion.
 - **08.63 COMPLETE / VERIFIED preprocessing only**:
   Actual fresh run0/standalone verify0/common0;1271images+receipts640H1+631L1,
   exact population manifest, no failure/partial/tmp/lock or active controller.

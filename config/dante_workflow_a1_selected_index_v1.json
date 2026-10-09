@@ -1,0 +1,67 @@
+{
+  "schema_version": 2,
+  "workflow_id": "dante-a1-selected-native-index-v1",
+  "adapter": "a1_selected_index",
+  "graph_profile": {
+    "path": "config/graphs/dante_a1_selected_index_v1.json",
+    "sha256": "d3c79319acb9b82ab593a0f1ebd3e58bbeb6274456b2d4223bd0bfa250f1c320"
+  },
+  "scientific_configs": {
+    "index_job": {
+      "path": "config/dante_a1_selected_index_v1.json",
+      "sha256": "003e0c9c69d2f5eb40d641f64b4671375de930822c3b885242a7a5ada21a4985"
+    },
+    "index_worker": {
+      "path": "src/dante_workflow/a1_selected_index.py",
+      "sha256": "912c2fa318ee93624b191865d955fa3de2372c07b0795204bc291f73a83f818c"
+    },
+    "index_cli": {
+      "path": "scripts/run_dante_a1_selected_index.py",
+      "sha256": "09579d6c0a0773db95ce4357675539fb26783ee5c1107601f5e1b2e61426b661"
+    },
+    "preprocessing_parent": {
+      "path": "config/dante_workflow_a1_selected_reference_v1.json",
+      "sha256": "d2c88d92cb8fe1b4a9009682786f5b397c841f5d828dee476415c575fc9b5b1a"
+    }
+  },
+  "stages": [
+    {
+      "name": "REFERENCE_INDEX",
+      "dependencies": [],
+      "config_refs": [
+        "index_job",
+        "index_worker",
+        "index_cli",
+        "preprocessing_parent"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root",
+        "external:executed_selected_preprocessing_receipt"
+      ],
+      "expected_outputs": [
+        "isolated_selected_native_reference_index_and_full_encoder_receipts"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_selected_index.py",
+        "--stage",
+        "verify"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "policies": {
+    "scientific_configs_read_only": true,
+    "new_run_on_contract_change": true,
+    "resume_requires_identical_contract": true,
+    "preserve_historical_runs": true,
+    "hide_outcomes_until_verified": true,
+    "verified_reports_only": true,
+    "ui_worker_independent": true,
+    "no_discovery_or_realtime_claim": true
+  },
+  "contract_digest": "43827498ce726f3808f27c77aaf11bc9a568c050c813da6e57c05bffc7e9c021"
+}
