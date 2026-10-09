@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "scope": "AUTHOR_APPROVED_NONBLOCKING_VETO_DIAGNOSTIC_ONLY",
+  "approval": "author_ok_20261009_separate_all1294_nonblocking_veto_no_reference_promotion",
+  "failed_reference_receipt": {
+    "path": "/home/atafe/dante_bench/a1_reference_20261009/preprocessing_v1/a1_reference_preprocessing_v1/failure.json",
+    "sha256": "57b79e293c704fc7fe7cb148493af9593e9a7e72c8508ad29f04dbcb14f40066"
+  },
+  "veto_policy": "record_original_boolean_no_gate_no_reselection",
+  "measurement_rule": "all1294 fixed admitted native contexts; SAME frozen whitening/crop/veto/Q/RGB primitives; exact full local image/hash/veto replay; no reference qualification",
+  "operational": {
+    "workers": 4
+  },
+  "boundary": {
+    "reference_verified": false,
+    "encoder_or_index": false,
+    "scoring_or_calibration": false,
+    "default_promotion": false,
+    "o4b": false,
+    "virgo": false
+  },
+  "digest": "8f064a1a273fab8771214910f9b22632c81a88eec1238a49929af36333d973cd"
+}

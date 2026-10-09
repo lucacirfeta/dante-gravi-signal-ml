@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "workflow_id": "dante-a1-native-veto-diagnostic-v1",
+  "adapter": "a1_veto_diagnostic",
+  "graph_profile": {
+    "path": "config/graphs/dante_a1_veto_diagnostic_v1.json",
+    "sha256": "947d82d323b08d1e30bf9e81f41acba3f438baf7ea658a20cdd5822d45d7942e"
+  },
+  "scientific_configs": {
+    "diagnostic_job": {
+      "path": "config/dante_a1_veto_diagnostic_v1.json",
+      "sha256": "4bbd280aa9f48b8f1e4076261b834a57177fd67cf93efde21197a8a42762ccb0"
+    },
+    "diagnostic_worker": {
+      "path": "src/dante_workflow/a1_veto_diagnostic.py",
+      "sha256": "9e82fcfcb05e7884235db72e2d50617c08ecb8d7afff17be22aa4a9a2b6a5f1e"
+    },
+    "diagnostic_cli": {
+      "path": "scripts/run_dante_a1_veto_diagnostic.py",
+      "sha256": "554390872a8aefb7d52e4080d229955665bc6dba65436c89fea1f1ef8c5dca9a"
+    },
+    "reference_parent": {
+      "path": "config/dante_workflow_a1_reference_preprocessing_v1.json",
+      "sha256": "a6bc0233afa9a568fbca1d5ec1b918e8482344c67b0ab9110801f690ad5be9cb"
+    }
+  },
+  "stages": [
+    {
+      "name": "VETO_DIAGNOSTIC",
+      "dependencies": [],
+      "config_refs": [
+        "diagnostic_job",
+        "diagnostic_worker",
+        "diagnostic_cli",
+        "reference_parent"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root",
+        "external:verified_native_input_receipt",
+        "external:immutable_failed_reference"
+      ],
+      "expected_outputs": [
+        "diagnostic_images_and_veto_dispositions_not_reference"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_veto_diagnostic.py",
+        "--stage",
+        "verify"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "policies": {
+    "scientific_configs_read_only": true,
+    "new_run_on_contract_change": true,
+    "resume_requires_identical_contract": true,
+    "preserve_historical_runs": true,
+    "hide_outcomes_until_verified": true,
+    "verified_reports_only": true,
+    "ui_worker_independent": true,
+    "no_discovery_or_realtime_claim": true
+  },
+  "contract_digest": "1996f4ddedd767c892c745360e97af0e11e66c06ee4c698d2fa3ea6f7d2d04b7"
+}

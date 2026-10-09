@@ -1,5 +1,23 @@
 # 08.61 — Evidence and launch conditions
 
+Terminal gate FAILED: actual commonexit1 recorded in durable supervisor log,
+2026-10-09T10:22:12.3919410Z. Runkey38bd862068298c61b6e92a9c905cc4bb3c3abb98d512c32850838e2a73f2d868,
+attempt9a4c501042404d4384107634505252dd. Failure.json sealedstatus
+FAILED_A1_NATIVE_REFERENCE_PREPROCESSING/reference_verified=false/no_reselection=true,
+last_completed59, failingmember60/H1/1375236480.0. 60NPY+60receipts retained;
+no controller/lock at audit. No standalone verifier or postrun execution;
+commonexit1 is not a scientific verifier exit. FailureSHA57b79e293c704fc7fe7cb148493af9593e9a7e72c8508ad29f04dbcb14f40066.
+
+Same retained native input diagnosis actualOS0: exact file/valueSHA, finite
+float64/full16384Hz context and four-second padding; direct official veto=True
+and original process_member raises same rejection. Accepted historical ledger
+identity exact. This rules against a wrapper-only rejection for this input,
+not a physical cause or isolated4k-versus16k effect (4k raw not rerun).
+Original method/worker/config unchanged; failed outputs not touched. Separate
+author-approved08.62 diagnostic is not a retry or reference gate waiver.
+
+Historical PRE-RUN evidence follows:
+
 Observed final WSL command:
 python -B -m pytest -q tests/test_dante_a1_reference_preprocessing.py
 tests/test_dante_a1_reference_method.py tests/test_dante_a1_selective_inputs.py

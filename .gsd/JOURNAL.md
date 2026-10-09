@@ -1,5 +1,23 @@
 # DANTE v6 execution journal
 
+## 2026-10-09 - Original A1 veto failure; separate diagnostic approved/prepared
+
+- 08.61 commonexit1 observed10:22:12UTC;60images/receipts preserved, member60
+  H1 GPS1375236480 native veto rejected. No standaloneverifier/postrun/PASS.
+- Readonly diagnosis OS0: exact native input SHA/finite/padding; direct frozen
+  veto=True, original wrapper same rejection, historical accepted identity
+  exact. Old4k raw not rerun; no physical/sample-rate causal interpretation.
+- Author ok approves08.62 separate fixed1294 diagnostic with original veto
+  nonblocking and recorded per member. Original veto-fail reference unchanged;
+  no reselection, threshold change, encoder/index/calibration/scoring/O4b.
+- New common opt-in diagnostic worker/adapter/job/graph/launcher/tests; all
+  local replay exact scientific image/receipt/disposition, no new fetch.
+  Final WSL267pre-runPASS/11warnings/108.46s/OS0, Ruff5filePASS/parserPASS;
+  real administrative pin preflightOS0. Not full real diagnostic/postrun PASS.
+- Debugger separated wrapper/input hypotheses from physical interpretation;
+  Empirical Validation/Executor require observed tests, freeze before execution,
+  isolated output and explicit no-reference boundary. Old monitorsPAUSED.
+
 ## 2026-10-09 - Approved official A1 preprocessing increment prepared
 
 - New opt-in common REFERENCE_PREPROCESS adapter/worker/job, official frozen

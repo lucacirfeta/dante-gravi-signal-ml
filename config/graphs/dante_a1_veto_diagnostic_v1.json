@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "profile_id": "a1-veto-diagnostic-v1",
+  "observing_run": "O4a",
+  "detectors": [
+    "H1",
+    "L1"
+  ],
+  "adapter": "a1_veto_diagnostic",
+  "stages": [
+    {
+      "name": "VETO_DIAGNOSTIC",
+      "dependencies": [],
+      "config_refs": [
+        "diagnostic_job",
+        "diagnostic_worker",
+        "diagnostic_cli",
+        "reference_parent"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root",
+        "external:verified_native_input_receipt",
+        "external:immutable_failed_reference"
+      ],
+      "expected_outputs": [
+        "diagnostic_images_and_veto_dispositions_not_reference"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_veto_diagnostic.py",
+        "--stage",
+        "verify"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "contract_digest": "cefad3ae89647c6e952d2a71ee6eb16b318926176e6ff2c40fe2a10ec8aa6238"
+}

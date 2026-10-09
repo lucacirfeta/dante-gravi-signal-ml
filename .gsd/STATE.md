@@ -1,4 +1,32 @@
 ## Current Position
+- **08.62 separate nonblocking veto diagnostic PREPARED, not reference**:
+  Author ok approves all1294 fixed identities with original veto recorded but
+  nonblocking ONLY in a separate diagnostic arm. Original08.61 remainsFAILED;
+  no threshold/reselection/method change or reference/index/O4b promotion.
+  Direct frozen native veto=True and original wrapper rejection reproduced
+  on member60 with exact retained input/hash/finite geometry/padding. Historical
+  accepted identity matches; old4k raw not replayed, physical cause unknown.
+  New common VETO_DIAGNOSTIC opt-in worker/adapter/job/graph, four spawnedCPU
+  workers and full exact local replay of ALL images/receipts/dispositions.
+  WSL267pre-runPASS/11upstreamwarnings/108.46s/actualOS0, Ruff5filePASS;
+  launcher parserPASS and administrative parent/source preflightOS0. Not real
+  scientific PASS or post-run evidence. Freeze before ONE isolated launch.
+  Logs E:/dante_cache/dante_workflow/a1_veto_diagnostic_20261009/diagnostic_v1;
+  ext4 cache /home/atafe/dante_bench/a1_veto_diagnostic_20261009/diagnostic_v1;
+  common ledger /home/atafe/dante_bench/a1_veto_diagnostic_20261009/workflow_v1.
+  Supervisor automatically runs one standalone verifier and267postrun suite
+  only after actualrun/commonVERIFIED exits. Do not duplicate or edit frozen
+  sources/config/HEAD while active. All old monitors remainPAUSED. Even PASS
+  is diagnostic-only; next checkpoint interprets veto counts, not promotion.
+- **08.61 terminal FAILED inherited native veto, no qualified reference**:
+  Freeze762710fd8df3a66d2d0469ef68f72df70f2ad54a; commonexit1 observed
+  2026-10-09T10:22:12.3919410Z, attempt9a4c501042404d4384107634505252dd.
+  60images+60receipts retained; member60 H1 GPS1375236480 rejected. No verifier
+  launched, no postrun suite/PASS. No active old controller/lock at audit.
+  FailureSHA57b79e293c704fc7fe7cb148493af9593e9a7e72c8508ad29f04dbcb14f40066;
+  preserve original attempt/output; no resume/retry/reselection. Separate08.62
+  author authorization does NOT relax the original reference acceptance gate.
+  Historical preparation record follows:
 - **08.61 official native A1 preprocessing prepared for isolated launch**:
   Author procedi after08.60. New common REFERENCE_PREPROCESS adapter/worker,
   same frozen M1/R1/veto-fail, all1294 identities; no new selection/download.

@@ -1,4 +1,23 @@
-# 08.61 — Native A1 preprocessing worker implemented; real gate pending
+# 08.61 — Native A1 reference preprocessing FAILED inherited veto
+
+Terminal observed: common WORKER_EXIT_CODE=1 at2026-10-09T10:22:12.3919410Z;
+freeze762710fd8df3a66d2d0469ef68f72df70f2ad54a;
+runkey38bd862068298c61b6e92a9c905cc4bb3c3abb98d512c32850838e2a73f2d868;
+attempt9a4c501042404d4384107634505252dd. 60 complete images/receipts (0..59)
+preserved. Member60 H1 GPS1375236480: native veto changed disposition; whole
+reference stopped exactly as authorized. No standalone verifier or postrun
+suite launched, no reference PASS. No old controller/pool/lock at audit.
+FailureSHA57b79e293c704fc7fe7cb148493af9593e9a7e72c8508ad29f04dbcb14f40066,
+seal f66a10ccf8ce424d41929439f80084250272632a23b04fe9d6a34a8fae76a641.
+
+Readonly diagnosis actualOS0: direct frozen veto=True, wrapper rejects same
+member; exact input hashes, finite full context and clean padding pass. The
+historical accepted ledger identity matches. Historical4k raw was not rerun;
+no physical explanation or isolated sample-rate causal claim. Author ok now
+permits separate08.62 all1294 nonblocking-veto diagnostic, never promotion of
+this failed reference or a change to its original veto-fail contract.
+
+Historical preparation evidence below is PRE-RUN, not terminal PASS:
 
 Author `procedi` after 08.60 closure. New opt-in common CLI adapter routes ONLY
 REFERENCE_PREPROCESS to the official approved a1_reference_method primitive.
