@@ -1,4 +1,19 @@
 ## Current Position
+- **08.63 authorapproved1271 fresh preprocessing PREPARED/TESTED**:
+  New640H1+631L1 reference, exclude23original-veto rejects/no replacements;
+  explicitly NOT identical historicalA1population. Verified diagnostic remains
+  diagnostic, failed08.61 untouched. New selected job/profile/worker/manifest
+  uses original blocking-veto process_member with fresh verified native inputs.
+  18newfixturePASS/1.43s/OS0; Ruff5filePASS/parserPASS; actualmetadata preflight
+  all1271/membership/parents/source/diaglogs/receiptOS0, no science execution.
+  WSL285pre-runPASS/11upstreamwarnings/110.07s/actualOS0. Freeze before one fresh
+  ext4 run and exact verifier;285postrun suite automatic only after verifiedOS0.
+  Cache a1_selected_reference_20261009/preprocessing_v1, commonledger workflow_v1,
+  logs E:/dante_cache/dante_workflow/a1_selected_reference_20261009/preprocessing_v1.
+  No further skip/reselection/retry/threshold/method changes; original veto now
+  rejects any selected member => fail whole new arm. No full indexed reference,
+  calibration/evaluation choice, defaultpromotion/V1/O4b launch. After success
+  continue inherited technical encoder/index preparation; ask new sciencechoice.
 - **08.62 COMPLETE/VERIFIED; author approves NEW1271 reference in08.63**:
   Diagnostic actualrun0/standaloneverify0/common0, all1294NPY+receipts,
   7H1+16L1 veto rejects;267postrunPASS/11warnings/109.03s/OS0. No active

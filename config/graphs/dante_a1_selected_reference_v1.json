@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "profile_id": "a1-selected-reference-v1",
+  "observing_run": "O4a",
+  "detectors": [
+    "H1",
+    "L1"
+  ],
+  "adapter": "a1_selected_reference",
+  "stages": [
+    {
+      "name": "REFERENCE_PREPROCESS",
+      "dependencies": [],
+      "config_refs": [
+        "selection_job",
+        "selected_worker",
+        "selected_cli",
+        "diagnostic_parent"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root",
+        "external:verified_native_input_receipt",
+        "external:verified_veto_diagnostic_receipt"
+      ],
+      "expected_outputs": [
+        "fresh_selected_native_images_and_population_manifest_only"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_selected_reference.py",
+        "--stage",
+        "verify"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "contract_digest": "cd48a3d17dd73e29400fb72775fc1965f89ff4ecc6ccb795e66672d44a22b9a4"
+}

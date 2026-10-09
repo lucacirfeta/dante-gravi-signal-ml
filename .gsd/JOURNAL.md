@@ -1,5 +1,21 @@
 # DANTE v6 execution journal
 
+## 2026-10-09 - New reduced reference1271 approved; fresh worker prepared
+
+- Author procedi approves23exclusions/no replacements,640H1+631L1 and declared
+  historicalA1population difference. Metadata-only executed diagnostic parent
+  auditOS0, receipts/identities/seals/counts frozen. No old/diagimage promotion.
+- New common selected REFERENCE_PREPROCESS adapter/worker/job/profile, original
+  blocking-veto scientific processor unchanged. Fresh ext4 outputs/manifest,
+  source-index gaps retained; exact all-member local standalone replay planned.
+- 18newtestsPASS/1.43s/OS0, Ruff5file/parserPASS; real administrativeprepareOS0,
+  selected1271counts/23exclusions and parent/source/commonlogs exact. Finalfull
+  WSL285pre-runPASS/11upstreamwarnings/110.07s/OS0; no realselectedrun/verify/
+  postrun or full indexedreferencePASS yet.
+- Executor bounded changed population to explicit authorization; Empirical
+  Validation separates verified diagnostic/input proof from new reference
+  measurement, pending freeze/actual execution. Local commits, no push/O4b.
+
 ## 2026-10-09 - 08.62 diagnostic VERIFIED; distinct1271 reference approved
 
 - Actualrun0/verifier0/common0, all1294NPY/receipts, exact full replay;23veto

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "population_id": "dante-a1-native-veto-selected-v1",
+  "scope": "AUTHOR_APPROVED_REDUCED_A1_FRESH_PREPROCESSING_ONLY",
+  "approval": "author_procedi_20261009_new1271_no_replacements_declared_A1_difference",
+  "selection_rule": "exclude_verified_native_veto_true_no_replacements_original_order",
+  "diagnostic_summary": {
+    "path": "/home/atafe/dante_bench/a1_veto_diagnostic_20261009/diagnostic_v1/a1_veto_diagnostic_v1/summary.json",
+    "sha256": "0b4e8ed87de8bbdfee1a59173c123b574e960ee4a23bbccc7b1345fbd977b961"
+  },
+  "diagnostic_verification": {
+    "path": "/home/atafe/dante_bench/a1_veto_diagnostic_20261009/diagnostic_v1/a1_veto_diagnostic_v1/verification.json",
+    "sha256": "629dcfbe5eff40204fb0bc969a6ea05a539f34c586fc2218703e8543089e8407"
+  },
+  "verified_diagnostic_receipt": {
+    "path": "/home/atafe/dante_bench/a1_veto_diagnostic_20261009/workflow_v1/workflow_f08071be1eb5435ca1ba6dc0804c31f123b78c361813c10822c76651cd0fc750/attempts/veto_diagnostic/2647d2a0fa3743ac9920bcd27eeb952f/verified_stage_receipt.json",
+    "sha256": "89c7ca21b1ebeb91bc4e69053223e0f55299b94c37ecb8fbb5d2dcfd9ba980d7"
+  },
+  "diagnostic_run_key": "f08071be1eb5435ca1ba6dc0804c31f123b78c361813c10822c76651cd0fc750",
+  "diagnostic_attempt_id": "2647d2a0fa3743ac9920bcd27eeb952f",
+  "diagnostic_receipts_sha256": "276a86c0b7e9d51cd477e11ffea8f98ab775c8821288c00721947eeaa825bb3f",
+  "excluded_original_indices": [
+    60,
+    83,
+    142,
+    295,
+    363,
+    571,
+    585,
+    652,
+    687,
+    746,
+    819,
+    841,
+    842,
+    858,
+    1143,
+    1158,
+    1163,
+    1181,
+    1203,
+    1206,
+    1225,
+    1252,
+    1258
+  ],
+  "selected_total": 1271,
+  "selected_counts_by_detector": {
+    "H1": 640,
+    "L1": 631
+  },
+  "measurement_rule": "fresh original blocking-veto native preprocessing, no diagnostic image reuse, full exact local image and receipt replay, new population explicitly not historical A1",
+  "operational": {
+    "workers": 4
+  },
+  "boundary": {
+    "encoder_or_index": false,
+    "scoring_or_calibration": false,
+    "default_promotion": false,
+    "o4b": false,
+    "virgo": false
+  },
+  "digest": "a9c59a2d3706909a64fe0b1796316c527a44ba41efa3246aedd0b66f61a486a5"
+}

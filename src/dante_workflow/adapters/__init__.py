@@ -6,6 +6,7 @@ from .a1_inputs import A1InputsAdapter
 from .a1_selective_inputs import A1SelectiveInputsAdapter
 from .a1_reference_preprocessing import A1ReferencePreprocessingAdapter
 from .a1_veto_diagnostic import A1VetoDiagnosticAdapter
+from .a1_selected_reference import A1SelectedReferenceAdapter
 from ..schema import WorkflowSpec
 
 
@@ -26,6 +27,8 @@ def build_adapter(
         )
     if spec.adapter == "a1_veto_diagnostic":
         return A1VetoDiagnosticAdapter(spec, python_executable=python_executable)
+    if spec.adapter == "a1_selected_reference":
+        return A1SelectedReferenceAdapter(spec, python_executable=python_executable)
     raise AdapterError(f"unsupported workflow adapter: {spec.adapter!r}")
 
 

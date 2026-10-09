@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "workflow_id": "dante-a1-selected-native-reference-v1",
+  "adapter": "a1_selected_reference",
+  "graph_profile": {
+    "path": "config/graphs/dante_a1_selected_reference_v1.json",
+    "sha256": "3b4552807e4f796a93343ddce10299e1eafe7e2b5f360b1b95064117f5474d97"
+  },
+  "scientific_configs": {
+    "selection_job": {
+      "path": "config/dante_a1_selected_reference_v1.json",
+      "sha256": "619328477f016a147c10e05d28eda4c0f2349f3b8a62573c3c8b33870edb7a24"
+    },
+    "selected_worker": {
+      "path": "src/dante_workflow/a1_selected_reference.py",
+      "sha256": "7a0a51f0397433e76c266e04d22ac61182761695eb252ade5ee81dcd78ac46d1"
+    },
+    "selected_cli": {
+      "path": "scripts/run_dante_a1_selected_reference.py",
+      "sha256": "70ecc08b5860aefce8b8cf7191d44fd9db642688a725347660e80a14e766e104"
+    },
+    "diagnostic_parent": {
+      "path": "config/dante_workflow_a1_veto_diagnostic_v1.json",
+      "sha256": "fcf667249a05a43f6c592f2f7e87ccd9dcb6ceb10f467df0fb83159db4c1a7db"
+    }
+  },
+  "stages": [
+    {
+      "name": "REFERENCE_PREPROCESS",
+      "dependencies": [],
+      "config_refs": [
+        "selection_job",
+        "selected_worker",
+        "selected_cli",
+        "diagnostic_parent"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root",
+        "external:verified_native_input_receipt",
+        "external:verified_veto_diagnostic_receipt"
+      ],
+      "expected_outputs": [
+        "fresh_selected_native_images_and_population_manifest_only"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_selected_reference.py",
+        "--stage",
+        "verify"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "policies": {
+    "scientific_configs_read_only": true,
+    "new_run_on_contract_change": true,
+    "resume_requires_identical_contract": true,
+    "preserve_historical_runs": true,
+    "hide_outcomes_until_verified": true,
+    "verified_reports_only": true,
+    "ui_worker_independent": true,
+    "no_discovery_or_realtime_claim": true
+  },
+  "contract_digest": "16314e6ac2a7d2d3d909a59ed3b7f4464da049966d60a954d1b0e3910596264e"
+}
