@@ -1,5 +1,30 @@
 # DANTE v6 execution journal
 
+## 2026-10-10 - 08.64 selected native reference VERIFIED; author checkpoint
+
+- Single launch freeze2dd4fee, supervisor30564 at21:06:17UTC9October;
+  plan0/runkeyc2a70d66261c8d5981f9b39b5fd520398e16c9e1e1a3578d3ee95cb17afcadef.
+  Executed attempt6e8ec3fac5f343a195b67b9e7eac7dd6: run0/verify0/common0,
+  PASS_BUILT/PASS_VERIFIED_A1_SELECTED_NATIVE_INDEX_ONLY. Fresh official
+  encoder/fit,1271receipts640H1+631L1/1739999tokens, exact full token replay.
+- 306POSTrunPASS/11warnings/111.39s/OS0; completion21:10:41UTC9October,
+  observed durable exits. No repeated acquisition/Q-transform/run/verifier/test.
+- Terminal readonly auditOS0 validates current pins/lineage, external parent,
+  manifests/origins/order, receipts/logSHA/payloads, full tokenfile/index hashes,
+  inherited NPZ gates; zero failure/partial/tmp/lock/active scientific processes.
+  Initial administrative audit assertion used WSL Git's unset autocrlf against
+  the Windows checkout and failed before artifact audit. Native Windows Git
+  confirms tracked clean with autocrlf=true; exact raw pins remain unchanged.
+  No file normalization/config change/guard waiver; corrected readonly auditPASS.
+- Executor/Empirical Validation close only observed scope. Reference verified,
+  not independent clustering refit/historical numeric equivalence/default/
+  calibration/evaluation/V1/O4b. Old legacy attributes gate1FAIL remains retained.
+- Next method checkpoint explicitly requires author: scoring/endpoint/statistic/
+  null approval and new evaluation identities/context firewall. Existing10000
+  calibration identities do not imply automatic statistical-rule adoption.
+  OpenAI Docs guided existing monitor pause; PAUSED verified, no process signals.
+  Caveman Commit used for concise local documentation commit, no push.
+
 ## 2026-10-09 - 08.64 official selected INDEX prepared, no numeric result yet
 
 - Before any scientific launch, role corrected toREFERENCE_INDEX: legacy

@@ -1,5 +1,21 @@
 # Isolated native selected A1 index
 
+## Verified terminal result
+
+Sourcefreeze2dd4fee, single common REFERENCE_INDEX run/verifier actualOS0;
+1271encoder receipts640H1+631L1,1739999tokens and full exact fresh token replay.
+Inherited stored index gates passed; independent clustering refit was NOT run.
+306postrunPASS/11warnings/111.39s/OS0, completed9October21:10:41UTC.
+Terminal parent/source/model/runtime/manifest/log/hash/inventory auditOS0,
+zero failure/incomplete/lock or active scientific processes. New isolated index
+SHA370d69a98af5e8ea0699b8ac521cb5a2ba2932d05d47d8b9508df5f8f5e636fe.
+The reference-only technical increment is complete, not full A1 end-to-end.
+MonitorPAUSED at author checkpoint: calibration/scoring/endpoint/statistical/
+null protocol and score-blind evaluation identities/context firewall remain
+unapproved for this reference.10000historical calibration identities already
+approved do not automatically adopt validation rules or establish generalFPR.
+No default promotion/O4b/Virgo execution; separate legacy limitation unchanged.
+
 The author-approved reference has1271windows (640H1+631L1), not the historical
 1294-window population. The23 original native-veto exclusions are explicit;
 there is no replacement, new veto threshold or promotion of diagnostic images.

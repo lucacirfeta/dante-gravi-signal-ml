@@ -1,4 +1,17 @@
 ## Current Position
+- **08.64 COMPLETE / VERIFIED isolated selected native reference**:
+  Freeze2dd4fee, common REFERENCE_INDEX executed run0/verify0/common0;
+  1271encoder receipts640H1+631L1,1739999normalized tokens, full fresh exact
+  same-runtime replay; inherited stored index gates, NOT independent refit.
+  306POSTrunPASS/11warnings/111.39s/actualOS0, complete21:10:41UTC9October.
+  Terminal source/parent/log/manifest/hash/inventory auditOS0; zero incomplete
+  or active scientific processes. New indexSHA370d69a98af5e8ea0699b8ac521cb5a2ba2932d05d47d8b9508df5f8f5e636fe.
+  Monitor reference-a1-nativa-completamento-tecnico PAUSED verified.
+  Authorized reference-only technical scope concluded. Await author protocol
+  for calibration/scoring/endpoint/statistics/nulls and score-blind evaluation
+  membership/context firewall; existing10000calibration identities approved,
+  statistical rules NOT automatically adopted. No default/V1/O4b promotion.
+  Historical preparation and separate legacy reconciliation limitation follow:
 - **08.64 selected official encoder/index PREPARED/TESTED, not numericPASS**:
   Exact1271verified preprocessing parent and population binding; official
   DINO/transform/MiniBatchKMeans parameters inherited from approved M1 parents.

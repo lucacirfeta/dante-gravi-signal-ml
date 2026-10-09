@@ -1,4 +1,28 @@
-# 08.64 — Selected native encoder/index prepared, not a numeric PASS
+# 08.64 — Selected native encoder/index COMPLETE / VERIFIED
+
+Single source freeze2dd4fee80e2627514a8d7cc5f43ba67137dde4d8, launch
+21:06:17UTC9October/supervisor30564. PlanOS0; runkey
+c2a70d66261c8d5981f9b39b5fd520398e16c9e1e1a3578d3ee95cb17afcadef,
+executed attempt6e8ec3fac5f343a195b67b9e7eac7dd6 REFERENCE_INDEX run0/verify0.
+PASS_BUILT_A1_SELECTED_NATIVE_INDEX_ONLY and
+PASS_VERIFIED_A1_SELECTED_NATIVE_INDEX_ONLY, commonOS0 at21:08:48UTC.
+1271encoder receipts640H1+631L1,1739999normalized float32 tokens; standalone
+full same-runtime exact re-encoding, inherited stored index schema/hash/finite/
+norm gates. No independent clustering refit claim. NPZ1216x384centroids and
+50000x384rawsample, tokenfile2672638464bytes retained onext4.
+306POSTrunPASS/11upstreamwarnings/111.39s/actualOS0; complete21:10:41UTC.
+Terminal readonly parent/source/lineage/manifest/identity/log/hash/inventory
+auditOS0, no failure/partial/tmp/lock or active scientific processes. No reruns.
+IndexSHA370d69a98af5e8ea0699b8ac521cb5a2ba2932d05d47d8b9508df5f8f5e636fe.
+
+Reference-only scope is concluded; monitorPAUSED verified. Method/allocation
+contracts leave scoring/endpoint/statistical/null and score-blind evaluation
+members/context firewall pending.10000historical calibration identities are
+already approved, but do not adopt statistical rules or general-populationFPR
+automatically. No calibration/evaluation/scoring/default/V1/O4b launch.
+Explained legacy whole-checkout attributes limitation remains unchanged1FAIL.
+
+## Historical preparation evidence (not post-run)
 
 Final common role REFERENCE_INDEX, not legacy INDEX/COHORT adoption. Common
 end-to-end executed-receipt fixturePASS;17newtestsPASS/3.82s/OS0. Final scoped

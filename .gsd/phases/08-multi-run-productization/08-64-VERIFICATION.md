@@ -1,5 +1,56 @@
 # 08.64 — Observed preparation and required terminal proof
 
+## Terminal evidence observed10October2026
+
+Freeze2dd4fee80e2627514a8d7cc5f43ba67137dde4d8; single supervisor30564,
+PLAN_EXIT_CODE=0/RUN_KEY=c2a70d66261c8d5981f9b39b5fd520398e16c9e1e1a3578d3ee95cb17afcadef.
+New executed REFERENCE_INDEX attempt6e8ec3fac5f343a195b67b9e7eac7dd6 receipt:
+run_command_executed=true/execution_mode=EXECUTED_AND_VERIFIED,
+run_exit_status=0/verify_exit_status=0; WORKER_EXIT_CODE=0 observed21:08:48UTC.
+Standalone run/verify stdout equal sealed summary/verification, all four log
+origin hashes match receipt. PASS_BUILT_A1_SELECTED_NATIVE_INDEX_ONLY and
+PASS_VERIFIED_A1_SELECTED_NATIVE_INDEX_ONLY. ReceiptSHA
+261c17ee20798471d84adcf29bef47b536253c8e96afa07af26b5e1f21b01acb.
+
+1271encoder receipts640H1+631L1/original selected order and identities,
+manifestseal581feb5eaab4f7da62bf87f64244cfbb31b422ede207da40e0675d8dc4eeee04;
+manifestSHAb8fcff7b7e0a3b7344c0920658b0e7146b487a29a2e7b4b6fd3961abb7ba9ad3.
+1739999float32tokens/2672638464bytes; full fresh exact same-batch token replay.
+Index1216x384centroids/rawsample50000x384; inherited stored-index gates,
+NOT independent clustering refit. Runtime/model/source/parameter/parent pins
+coherent; driver-only qualification unchanged, no historical numeric proof.
+
+SummarySHA149e4f3a4b6b5f2d36a361b9d9b631dbe8aa8b10afe434af1c997003d627f7c0,
+seal48a0150cec22476120a5ae99b967a3d53f9e50899a076f581b3d7bf281cb965c.
+VerificationSHAf4f40daee68c3d69404472e19c6ff69143f829ffb5ccfec3b54b48b55c632de1,
+seal79f1f5e66fea59da469b9dce81caaaa3f493fb0bcda7e717be20923a705b9c48.
+IndexSHA370d69a98af5e8ea0699b8ac521cb5a2ba2932d05d47d8b9508df5f8f5e636fe;
+tokensSHA266b8c6356c673d1c32b65185ad388cdc33cf730b4d6ba609c22e93aec61494b.
+Encoderproofsdigest9f774ea73d0ecfe5581f74c9723c0a0f42cea030b63303d241780e9b5a72054d.
+
+POSTRUN_TESTS_EXIT_CODE=0 and306passed/11warnings/111.39s actually observed;
+stderr empty. Completion21:10:41UTC9October. No pre-run reuse or repeated suite.
+Readonly terminal auditOS0: prepare/current raw pins/historical AST, parent
+receipts, exact inventory/full index/token hashes,1271image origins/proof seals/
+ordered proof digest, labels/meta/schema/normalization/centroid/rawsample hashes,
+progress1271/1271 bothstages; zero failure/incomplete/lock/active processes.
+Ext4free813545291776B/Efree572622606336B at audit. Initial administrative
+WSL git-diff assertion failed because that Git has unset autocrlf, unlike
+native Windows Git autocrlf=true. Windows tracked checkout clean and rawsource
+pins exact; no normalization/config change/waiver. Corrected readonly auditPASS.
+
+Method decision document and allocation contract inspected after completion:
+reference-only authority does not choose scoring/endpoint/statistic/null or new
+evaluation population/firewall. Monitor reference-a1-nativa-completamento-tecnico
+PAUSED verified; no background scientific processes or signals, no O4b/default/
+calibration/scoring/V1. Previous legacy whole-checkout limitation retained below.
+
+Documentation-only closure checks observedOS0:20file/content checksPASS,
+exact six documentation paths/diff checkPASS. No source/config/test mutation;
+no scientific suite repeated for this documentation increment.
+
+## Historical preparation evidence
+
 Parent08.63:1271fresh images/receipts640H1+631L1, executed run0/verify0/common0,
 285postrunPASS/109.60s/OS0; closed localdocs234d47b. No repeated parent stage/test.
 Manifestseal581feb5eaab4f7da62bf87f64244cfbb31b422ede207da40e0675d8dc4eeee04.
