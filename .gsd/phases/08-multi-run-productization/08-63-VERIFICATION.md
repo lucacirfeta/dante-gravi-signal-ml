@@ -1,5 +1,33 @@
 # 08.63 — Selected-reference evidence, not full reference qualification
 
+## Terminal evidence observed 2026-10-09
+
+- Freeze b47aaa9c7cd031f26034fad1b97ea05d92f95fa7.
+- Runkey c6cd4109f11eb076f097aca638bf906d63094e9b485a338b2d1b731810c10679;
+  attempt0bab2a883bb04e189e37e92a03b0d4c6. Executed common receipt actual
+  run_exit_status=0,verify_exit_status=0; commonOS0 recorded19:55:28.4499885UTC.
+- ReceiptSHA313d94594ed151f096581113f2533652e6c0b1ab6b8b06b293f122cce7141ec1.
+- SummarySHAa8096793d3af8e57ff8f56d739b53a22db68ddbe9ae91c3c0f5a642b19a44d8f;
+  seal4da038bb9099314298b77c0b140c4724b383eb69c9b00d895fa5c1518ab6b81d.
+- VerificationSHA5f25d4784a1db60578d9eaeb25b672b7dc9e8b196d8205993848a36ba023f682;
+  seal07c87a38bc355cdfe7bbab018a1c8559954c1a5bc8cadd819fb67b5ed59ebdeb.
+- ManifestSHAb8fcff7b7e0a3b7344c0920658b0e7146b487a29a2e7b4b6fd3961abb7ba9ad3;
+  seal581feb5eaab4f7da62bf87f64244cfbb31b422ede207da40e0675d8dc4eeee04.
+- Ordered1271receipt-fileSHA list digest
+  825ed007bc17aa61ab42a2dc7599615100ad9c1840e3340682f641a3f0a00c34.
+- All1271fresh image/receipt pairs,640H1+631L1, original index gaps retained;
+  full exact replay, no failure/partial/tmp/lock. Source/parent/runtime and
+  every sealed scientific identity/origin were checked in terminal readonly
+  WSL audit actualOS0. No active supervisor/controller/test at this audit.
+- Durable worker.supervisor.stdout.log: POSTRUN_TESTS_EXIT_CODE=0 at
+  19:57:19.2294770UTC;285passed/11warnings/109.60s in postrun_tests.stdout.log.
+  Completion recorded19:57:19.282UTC. Same targeted suite listed below.
+- PASS_COMPLETE_A1_SELECTED_NATIVE_PREPROCESSING_ONLY and
+  PASS_VERIFIED_A1_SELECTED_NATIVE_PREPROCESSING_ONLY observed, not inferred.
+  No full indexed reference claim; all downstream boundaries remain false.
+
+## Historical preparation evidence
+
 18new fixturesPASS/1.43s/actualOS0. Ruff5file lint/formatPASS, launcherparserPASS.
 Full WSL285pre-runpassed/11upstreamwarnings/110.07s/actualOS0. Observed command:
 python -B -m pytest -q tests/test_dante_a1_selected_reference.py

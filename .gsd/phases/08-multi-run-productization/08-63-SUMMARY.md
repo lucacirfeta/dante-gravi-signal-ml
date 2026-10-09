@@ -1,4 +1,18 @@
-# 08.63 — Approved1271 native reference preprocessing prepared
+# 08.63 — Approved1271 native reference preprocessing VERIFIED
+
+Fresh run and standalone verifier both actualOS0 in executed common receipt,
+commonOS0 observed19:55:28UTC. PASS_COMPLETE_A1_SELECTED_NATIVE_PREPROCESSING_ONLY
+and PASS_VERIFIED_A1_SELECTED_NATIVE_PREPROCESSING_ONLY, exactly1271fresh images
+and1271receipts640H1+631L1. Full exact local same-primitive replay; unchanged
+selection/parents/source/runtime, populationmanifest coherent, zero incomplete,
+failure or controller.lock. No active supervisor/controller/test at audit.
+285postrunPASS/11upstreamwarnings/109.60s/actualOS0, complete19:57:19UTC9October.
+No rerun of already completed stages/tests. Terminal audit independently checks
+executed receipt/fourlogSHAs/payloads/seals/inventory/all identity originsOS0.
+Preprocessing reference_verified=false is intentional: encoder/index remains
+pending; no full reference, calibration, default promotion or O4b qualification.
+
+Historical preparation evidence follows, not substituted for post-run evidence:
 
 Author procedi explicitly approves excluding23 verified native-veto rejects,
 no replacements, new1271population640H1+631L1; declared historicalA1 difference.

@@ -1,4 +1,13 @@
 ## Current Position
+- **08.63 COMPLETE / VERIFIED preprocessing only**:
+  Actual fresh run0/standalone verify0/common0;1271images+receipts640H1+631L1,
+  exact population manifest, no failure/partial/tmp/lock or active controller.
+  Full exact same-primitive local replay;285postrunPASS/11warnings/109.60s/OS0.
+  Completion19:57:19UTC9October, freezeb47aaa9. Parent/source/runtime/log/receipt
+  terminal auditOS0. Original08.61FAILED and08.62diagnostic remain unchanged.
+  reference_verified=false: encoder/index still pending. Continue inherited
+  technical encoder/index with explicit1271 binding; no O4b/default promotion.
+  Historical preparation record follows:
 - **08.63 authorapproved1271 fresh preprocessing PREPARED/TESTED**:
   New640H1+631L1 reference, exclude23original-veto rejects/no replacements;
   explicitly NOT identical historicalA1population. Verified diagnostic remains

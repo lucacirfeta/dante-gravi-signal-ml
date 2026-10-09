@@ -1,5 +1,17 @@
 # DANTE v6 execution journal
 
+## 2026-10-09 - 08.63 fresh selected preprocessing VERIFIED
+
+- Executed new common receipt run0/standaloneverify0, common0 observed
+  19:55:28UTC;1271images+receipts640H1+631L1, exact full replay and manifest.
+- 285postrunPASS/11upstreamwarnings/109.60s/actualOS0; completed19:57:19UTC.
+  Terminal source/parent/runtime/log/seal/identity/inventory auditOS0;
+  no incomplete/failure/lock or active controller/test. No stage/test rerun.
+- Empirical Validation distinguishes actual terminal proof from preparation.
+  reference_verified=false deliberately means preprocessing only; inherited
+  encoder/index technical continuation next, no promotion/calibration/O4b.
+  Original08.61FAILED and08.62diagnostic unchanged; local docs commit only.
+
 ## 2026-10-09 - New reduced reference1271 approved; fresh worker prepared
 
 - Author procedi approves23exclusions/no replacements,640H1+631L1 and declared
