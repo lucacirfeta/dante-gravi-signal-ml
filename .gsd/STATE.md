@@ -1,4 +1,11 @@
 ## Current Position
+- **08.60 authorized verifier-only adoption PREPARED, not yet launched**:
+  Latest author grants autonomous completion of selective1294inputs with quota
+  conservation. Separate common adopt-verified ledger, no acquisition command;
+  preserve08.59FAIL/contextdata. Same frozen source/config/criterion.
+  Routing/fail-closed fixtures3PASS/1.76s/OS0. Supervisor automatically runs
+  scoped211post-run tests after verifier/commonOS0 only. Plan08-60; E launcher
+  a1_selective_20261009/launch_verify_retry_v1.ps1. No numeric/reference/O4bPASS.
 - **08.59 acquisition COMPLETE; standalone replay FAILED (remote HTTP503)**:
   Terminal observed on 2026-10-09: commonCLI1 at2026-10-08T21:02:56UTC;
   ledger ATTEMPT_FINISHED exit1/verifierFAIL, phaseverify. All1294NPY and
