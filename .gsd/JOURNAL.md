@@ -1,5 +1,41 @@
 # DANTE v6 execution journal
 
+## 2026-10-09 - Selective A1 inputs VERIFIED, autonomous input scope complete
+
+- Actual standaloneverifier0/commonadoption0, newattemptc25eb807f0244b64b345420affd5eafa;
+  PASS_VERIFIED_A1_SELECTIVE_CONTEXT_REPLAY_ONLY all1294 (647H1+647L1).
+  ReceiptADOPTED_VERIFIED_EXISTING/run_exit_statusnull/verify_exit_status0;
+  receiptSHA4bd312c101219f3c2ef0b7e6f5b355e8e5d027ace83c6b69929b1de87f0a36c9.
+- DurableVERIFY0 at08:18:12UTC9Oct; POSTRUN_TESTS0 at08:19:58UTC;
+  211passed/11upstreamwarnings/103.93s; complete marker08:19:59UTC.
+  No duplicated suite. RecoveredHTTP502request retries remain in verifierstderr.
+- ReadonlyauditOS0/PASS receiptSHA+4logs+1294NPY+1294receipts+summarySHA+
+  parent+7sourcepins+7configrefs+historicalFAIL. No active processes/incompletefiles.
+  FrozenHEADa6ee3be and scientific sources unchanged at terminal audit.
+- Completionheartbeat PAUSED via tool/diskverified; both oldmonitorsPAUSED.
+  Only08.60SUMMARY/VERIFICATION,STATE/JOURNAL documentation changed for closure,
+  localcommit only; untracked output/publicsmoke preserved, no push.
+- Gate certifies selective native inputs only; wholefileMD5/referencequalification
+  remainfalse. Scientific referencefit/calibration/heldout evaluation/A2/O4b
+  not executed. Historical08.59FAIL and interrupted/fullraw/v1failure untouched.
+
+## 2026-10-09 - Authorized separate A1 verifier adoption launched
+
+- Author autonomous completion with Codex quota conservation. Scope remains
+  verified1294selectiveinputs; no referencefit/score/O4b/defaultpromotion.
+- Commonadopt routing/fail-closed3PASS/1.76s/OS0; source7pinsPASS/parserPASS.
+  Docsfreezea6ee3bef2644084167a97d039bf6a340c0efdc7f; no science/config edit.
+  New readonly verifier attempt, failed08.59ledger/logs/data remain untouched.
+- HiddenWindows23092 launched06:10:47UTC; actualPLAN0 at06:11:18UTC.
+  Runkey4e1401e40e209c99eb4ee09de9e8c014ba2a552fb93dd6b3088a65034183db8c;
+  WSL14676/common2450/verifier2457/fourreaders observed. No terminal exit/PASS.
+  Supervisor runs scopedpostrun211tests only after verifiedadoptionOS0.
+  Logs E:/dante_cache/dante_workflow/a1_selective_20261009/verify_retry_v1.
+- One silent2hour completionheartbeat ACTIVE, oldmonitorsPAUSED. Initial
+  usage remaining64%short/51%weekly; reserveguards15%short/20%weekly.
+  Background execution avoids inference waitingloop. Final docs/localcommit
+  wait for actual numericalPASS/exits/postrun suite, never inferred at launch.
+
 ## 2026-10-09 - A1 v2 acquired; fresh verifier failed on upstream HTTP503
 
 - Author proceed next: checked terminal evidence before any new stage.

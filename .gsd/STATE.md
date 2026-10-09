@@ -1,11 +1,31 @@
 ## Current Position
-- **08.60 authorized verifier-only adoption PREPARED, not yet launched**:
+- **08.60 selective A1 inputs COMPLETE/VERIFIED, no reference/O4b**:
+  Actual verifierOS0/commonadoptionOS0; PASS_VERIFIED_A1_SELECTIVE_CONTEXT_REPLAY_ONLY
+  all1294contexts (647H1+647L1), new attemptc25eb807f0244b64b345420affd5eafa.
+  Verifiedstage receiptSHA4bd312c101219f3c2ef0b7e6f5b355e8e5d027ace83c6b69929b1de87f0a36c9;
+  ADOPTED_VERIFIED_EXISTING/run_exit_statusnull, no second acquisition.
+  VERIFY_EXIT_CODE0 at08:18:12UTC; POSTRUN_TESTS_EXIT_CODE0 at08:19:58UTC;
+  211postrunPASS/11upstreamwarnings/103.93s, complete marker08:19:59UTC9Oct.
+  Terminal auditPASS receipt/logSHA/cardinality/summary/parent/7sourcepins/7configrefs;
+  no active controllers/test/launcher, zero partial/tmp/lock/failure in contexts.
+  Historical08.59FAIL unchanged; retries recoveredHTTP502 under unchanged policy.
+  completamento-input-a1-verificati PAUSED verified; old monitors remainPAUSED.
+  Next checkpoint: scientific A1 reference extraction/indexfit and separate
+  calibration/heldout evaluation; NOT performed or qualified by input replay.
+  Historical preparation/launch record follows:
   Latest author grants autonomous completion of selective1294inputs with quota
   conservation. Separate common adopt-verified ledger, no acquisition command;
   preserve08.59FAIL/contextdata. Same frozen source/config/criterion.
   Routing/fail-closed fixtures3PASS/1.76s/OS0. Supervisor automatically runs
   scoped211post-run tests after verifier/commonOS0 only. Plan08-60; E launcher
   a1_selective_20261009/launch_verify_retry_v1.ps1. No numeric/reference/O4bPASS.
+  Freeze a6ee3bef2644084167a97d039bf6a340c0efdc7f; launch06:10:47UTC9Oct,
+  Windows23092/WSL14676/common2450/verifier2457/readers2459,2462,2463,2464.
+  PlanOS0; runkey4e1401e40e209c99eb4ee09de9e8c014ba2a552fb93dd6b3088a65034183db8c.
+  New ledger a1_selective_20261009/verify_retry_v1; no acquisition invocation.
+  Logs E:/dante_cache/dante_workflow/a1_selective_20261009/verify_retry_v1.
+  During execution one sparse2hour heartbeat was active, silent healthy;
+  nowPAUSED after completion. No duplicate stages.
 - **08.59 acquisition COMPLETE; standalone replay FAILED (remote HTTP503)**:
   Terminal observed on 2026-10-09: commonCLI1 at2026-10-08T21:02:56UTC;
   ledger ATTEMPT_FINISHED exit1/verifierFAIL, phaseverify. All1294NPY and
