@@ -1,11 +1,29 @@
 ## Current Position
-- **08.59 selective transport v2 TESTED, real replay pending**:
+- **08.59 acquisition COMPLETE; standalone replay FAILED (remote HTTP503)**:
+  Terminal observed on 2026-10-09: commonCLI1 at2026-10-08T21:02:56UTC;
+  ledger ATTEMPT_FINISHED exit1/verifierFAIL, phaseverify. All1294NPY and
+  1294receipts retained, zero partial/tmp/lock; no active controller/pool/launcher.
+  Summary A1_SELECTIVE_CONTEXTS_COMPLETE_NOT_YET_VERIFIED; no verifierPASS.
+  Fresh verifier exhausted4same-range attempts after timeout/HTTP503 fromGWOSC;
+  no numerical/provenance mismatch was reported before this transport failure.
+  AcquisitionOS0 follows the frozen controller dispatch gate, not a separate
+  durable runexit marker. Failed attempt/logs/contexts remain unchanged.
+  No source/config change, retry/resume, new stage/test/download or O4b launch.
+  Next: author authorize a separate read-only verification attempt on retained
+  inputs, preserving this FAIL and requiring full exact replay; no reacquisition
+  or weaker criterion implied. Until then INPUT_ACQUIRE remains FAILED/unadmitted.
+  Historical launch/pre-run record follows:
   Latest author requests proceed until final verified selective inputs. Safe
   serialized HTTP errors and bounded same-range transient request retries;
   no stage resume/retry, scientific change, integrity/TLS bypass or O4b.
   New v2 profile/config/output; v1 failure/contracts and E originals preserved.
   WSL211PASS/11warnings/78.75s/OS0; Ruff3filelint/formatPASS. Same native reader,
-  method/catalogue/population. Freeze and fresh common CLI plan/run next.
+  method/catalogue/population. Source freeze bb42fc0c446dc4f107720e43e6e43093eb7333e8;
+  fresh planOS0/runkey82416fe607fdbbf3acad3df4131899b7f2ba0831b01d57525c2784d3bd14f956.
+  Launch17:20:15UTC: Windows23156/WSL32296/common442. Logs on E under
+  a1_selective_20261008/acquire_v2_82416fe6; Linux v2 contexts. No terminal
+  run/verifier exit yet. Never duplicate stage, edit frozen sources/config/HEAD,
+  resume failed v1, delete raws, restart monitor or launch O4b.
 - **08.58 selective A1 acquisition FAILED, not verified**:
   Author procedi authorizes one new common CLI INPUT_ACQUIRE plus its automatic
   standalone full-context exact fresh replay verifier. Freeze b66d272; fresh

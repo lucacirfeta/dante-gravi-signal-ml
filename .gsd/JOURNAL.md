@@ -1,5 +1,22 @@
 # DANTE v6 execution journal
 
+## 2026-10-09 - A1 v2 acquired; fresh verifier failed on upstream HTTP503
+
+- Author proceed next: checked terminal evidence before any new stage.
+  CommonCLI1 observed at2026-10-08T21:02:56UTC; ledger verifierFAIL/exit1,
+  common stdout phaseverify FAILED. No active controller/pool/launcher.
+- All1294NPY+1294receipts remain complete, zero partial/tmp/lock; unchanged
+  summary status A1_SELECTIVE_CONTEXTS_COMPLETE_NOT_YET_VERIFIED, no PASS.
+  Verifier exhausted4same-range attempts after timeout and HTTP503 fromGWOSC;
+  no numerical/provenance mismatch reported. Source pin unchanged.
+- Preserve failed attempt38b5074a8d6f4e259288f220ed9baf29/logs/data exactly.
+  AcquisitionOS0 inferred from inspected frozen controller dispatch, not an
+  independent runexit log. Only administrative checkpoint docs changed;
+  no post-run tests claimed, retry/resume/download/new science or O4b executed.
+- Next requires approval for separate read-only full exact verifier attempt
+  on retained inputs, with failed evidence preserved; no reacquisition or
+  weakening of the replay criterion. Both automations remain suspended.
+
 ## 2026-10-08 - v2 transient transport correction tested before launch
 
 - Latest author: procedi fino ad ottenere il risultato finale. Scope remains
@@ -13,6 +30,12 @@
   wholefile bytecount; finalsuite green, no science/data validation relaxation.
 - Rawmethod/reader/legacyworker/v1contracts SHA unchanged. 08.59PLAN/SUMMARY/
   VERIFICATION records preparation; full actual acquire/verifier not yet PASS.
+- Freeze bb42fc0c446dc4f107720e43e6e43093eb7333e8 after green suite. An empty
+  stale exact .git/index.lock removed only after Windows/Linux Git processaudit,
+  no scientific lock removed. Fresh planOS0/runkey82416fe607fdbbf3acad3df4131899b7f2ba0831b01d57525c2784d3bd14f956.
+  New v2 namespace/capacity/no duplicates checked; CIMlaunch0 at17:20:15UTC,
+  Windows23156/WSL32296/common442 observed. Logs acquire_v2_82416fe6 on E.
+  Actualrun/verify exit pending, no PASS or scientific stage/defaultpromotion.
 
 ## 2026-10-08 - Selective A1 common CLI FAILED, not verified
 
