@@ -1,4 +1,13 @@
 ## Current Position
+- **08.65 calibration contract DRAFT prepared; C1/C2 awaiting author**:
+  Preparation-only `procedi`10October. Proposed existing Top-k MIL/p99/
+  non-overlapping17-row bootstrap/294complete blocks+2tail/pointwiseCI for
+  new1271native reference and approved10000calibration identities. Explicit
+  conditional candidate-guarded background, not generalFPR/null equivalence.
+  Metadata ledger/order/block/context checksOS0; zero reference overlaps,
+  no strain/score/model. Current scorer pin differs from old protocol; future
+  technical qualification required, no historical-source waiver. No active
+  config/stage/monitor restart; evaluation/O4b/V1 remain unapproved.
 - **08.64 COMPLETE / VERIFIED isolated selected native reference**:
   Freeze2dd4fee, common REFERENCE_INDEX executed run0/verify0/common0;
   1271encoder receipts640H1+631L1,1739999normalized tokens, full fresh exact

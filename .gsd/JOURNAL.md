@@ -1,5 +1,26 @@
 # DANTE v6 execution journal
 
+## 2026-10-10 - 08.65 calibration proposal, no execution authority
+
+- Final document-proposal32checksPASS/actualOS0; six current source/config pins
+  unchanged, monitorPAUSED verified/diff checkPASS. Caveman Commit for local
+  documentation commit only. No scientific suite duplicated.
+- Author approves preparation after08.64checkpoint, not statistical adoption
+  or run. Planner/Statistics Auditor prepare explicit C1/C2 draft from configs.
+  p99point uses5000per detector; non-overlapping bootstrap294x17/4998+2tail,
+  B1000000/seed42/chunk500/pointwiseCI2.5..97.5; no pooled/significance claim.
+- Readonly metadataOS0: approved10000ledgerSHA, unique detector+GPS, no outcome
+  fields, increasing GPS, global calibration_index0..4999/5000..9999, complete
+  block geometry; complete padded reference overlap0including cross-detector.
+  No16k coverage/DQ/physical validity or statistical independence inferred.
+- Current scorer6367d7df differs from historical30ab4b53 pin; future numeric/
+  primitive qualification and explicit binding required, no waiver/normalization.
+  Bootstrap source832e141e unchanged; NumPy2.4 official percentile docs fetched.
+- Conditional candidate-guarded calibration not generalFPR; endpoint/evaluation
+  membership and confirmatory multiplicity remain explicit checkpoints. No
+  new config/science stage/acquisition/model/score/bootstrap or monitor restart.
+  Preservation/no push/O4b/V1 boundaries unchanged; local documentary increment.
+
 ## 2026-10-10 - 08.64 selected native reference VERIFIED; author checkpoint
 
 - Single launch freeze2dd4fee, supervisor30564 at21:06:17UTC9October;
