@@ -1,5 +1,14 @@
 ## Current Position
 - **08.66 C1 APPROVED / implementation in progress**:
+  Increment2 selective input job/common profile/supervisor PREPARED:344pre-run
+  WSLPASS/11warnings/98.41s/OS0,15newinputfixturesPASS/Ruff4files/parserPASS;
+  all10000 metadata binding/reference1271/firewallOS0. Fresh ext4
+  a1_calibration_20261010/inputs_v1, ledger input_workflow_v1, E logs inputs_v1.
+  One plan/run/full exact verifier/344postrun, no duplicate/resume/retry. Actual
+  launch and exits belong to durable supervisor/common logs, not this prelaunch
+  record. No HEAD/source/config edits while stages/tests active. After input
+  gate/postrun continue approved native preprocessing/scorer/bootstrap technical
+  increment without new populations/tolerances/statistics or O4b launch.
   Author10October `procedi` answering `Approvi C1?`: isolated native calibration
   with new verified1271reference and all10000existing identities/order/blocks;
   explicit adoption of C1 Top-k/p99/non-overlapping17-row bootstrap rules.

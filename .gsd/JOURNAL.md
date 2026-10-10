@@ -2,6 +2,14 @@
 
 ## 2026-10-10 - 08.66 explicit C1 approval; isolated implementation
 
+- Increment2 selective C1inputs:15newfixturesPASS/3.82s/OS0;344scoped pre-run
+  WSLPASS/11warnings/98.41s/actualOS0, Ruff4files/parserPASS. Actualmetadata
+  prepareall10000/reference1271/blocks/firewall/pinsOS0, no new strain/score.
+  New opt-in adapter only, old reference contracts/primitives/registry unchanged.
+  Single frozen supervisor prepares catalogue before any GET, common acquire +
+  full fresh exactfloat64 verifier +344postrun. All terminal exits observed
+  only from durable logs/common receipts. No resume/skip/reselection/wholeframes.
+
 - Increment1 observed23newfixturePASS/4.52s;120scoped WSL regressionPASS/
   11upstream warnings/25.13s/actualOS0; Ruffcheck/format2filesPASS. Real readonly
   C1metadata bindingOS0:10000calibration/1271reference/allblockrows/context

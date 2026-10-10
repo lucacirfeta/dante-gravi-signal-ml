@@ -8,6 +8,7 @@ from .a1_reference_preprocessing import A1ReferencePreprocessingAdapter
 from .a1_veto_diagnostic import A1VetoDiagnosticAdapter
 from .a1_selected_reference import A1SelectedReferenceAdapter
 from .a1_selected_index import A1SelectedIndexAdapter
+from .a1_calibration_inputs import A1CalibrationInputsAdapter
 from ..schema import WorkflowSpec
 
 
@@ -32,6 +33,8 @@ def build_adapter(
         return A1SelectedReferenceAdapter(spec, python_executable=python_executable)
     if spec.adapter == "a1_selected_index":
         return A1SelectedIndexAdapter(spec, python_executable=python_executable)
+    if spec.adapter == "a1_calibration_inputs":
+        return A1CalibrationInputsAdapter(spec, python_executable=python_executable)
     raise AdapterError(f"unsupported workflow adapter: {spec.adapter!r}")
 
 

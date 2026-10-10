@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scope": "ISOLATED_C1_CALIBRATION_NATIVE_INPUTS_ONLY",
+  "automatic_resume": false,
+  "catalogue_subdirectory": "a1_calibration_inputs_v1/catalogue",
+  "contexts_subdirectory": "a1_calibration_inputs_v1/contexts",
+  "parents": {
+    "method": {
+      "path": "config/dante_a1_calibration_method_v1.json",
+      "sha256": "52a3e10fa509f4c84470eb84f25442cc40ca84d776a5a07a05b4d8e6d00dac43"
+    },
+    "transport": {
+      "path": "config/dante_a1_selective_transport_v2.json",
+      "sha256": "4fac46ac692e37db6c028c841bf6059f5742262feacd7f5ad5928b3077061c8c"
+    }
+  },
+  "digest": "87a3e73d3eb43f2dd63c9dd74febd60aca9fbe2599646e8c86bcce749862d033"
+}
