@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "scope": "APPROVED_ISOLATED_A1_NATIVE_CALIBRATION_C1_ONLY",
+  "approval": "author_C1_procedi_2026_10_10",
+  "release": "O4a_16KHZ_R1",
+  "boundary": {
+    "evaluation": false,
+    "o4b": false,
+    "virgo": false,
+    "default_promotion": false,
+    "general_fpr_claim": false,
+    "automatic_resume": false
+  },
+  "input_policy": "fixed_all_identities_full_padded_DATA_no_reselection",
+  "veto_policy": "original_veto_stops_entire_calibration",
+  "historical_use": "identities_order_blocks_firewalls_only",
+  "statistics": "inherit_C1_parent_exact_no_override",
+  "parents": {
+    "reference_method": {
+      "path": "config/dante_a1_reference_method_v1.json",
+      "sha256": "ff100d8b89d33a8573e4b24ad36d19cee56f4d078e6427cc7a7106dd09b12131"
+    },
+    "calibration": {
+      "path": "config/dante_o4a_corrected_native_calibration_v2.json",
+      "sha256": "f5dd04747b04b1224d1f0158cacc7d1c75040b90d8a97db974a55e5a75200584"
+    },
+    "descriptor": {
+      "path": "artifacts/dante_light/o4a_v1_parity/corrected_native_calibration_v2.json",
+      "sha256": "a97aacc920f4c95db5a9ad761558aa8a69412d9a0fa1d24254a6923c8083658f"
+    },
+    "selected_index_job": {
+      "path": "config/dante_a1_selected_index_v1.json",
+      "sha256": "003e0c9c69d2f5eb40d641f64b4671375de930822c3b885242a7a5ada21a4985"
+    },
+    "scorer": {
+      "path": "src/core/patch_scorer.py",
+      "sha256": "6367d7dfff43d2225d41ea9723b18fd8dbab3e4bce4dfefc1d52f902e9ef6363"
+    },
+    "bootstrap": {
+      "path": "src/pipeline_v2_production/background_calibration.py",
+      "sha256": "832e141e78a6c084fe7bdc5d444853657799b31890871ac533463370e34e1d24"
+    }
+  },
+  "reference": {
+    "summary": {
+      "path": "/home/atafe/dante_bench/a1_selected_reference_20261009/index_v1/a1_selected_index_v1/summary.json",
+      "sha256": "149e4f3a4b6b5f2d36a361b9d9b631dbe8aa8b10afe434af1c997003d627f7c0"
+    },
+    "verification": {
+      "path": "/home/atafe/dante_bench/a1_selected_reference_20261009/index_v1/a1_selected_index_v1/verification.json",
+      "sha256": "f4f40daee68c3d69404472e19c6ff69143f829ffb5ccfec3b54b48b55c632de1"
+    },
+    "manifest": {
+      "path": "/home/atafe/dante_bench/a1_selected_reference_20261009/index_v1/a1_selected_index_v1/population_manifest.json",
+      "sha256": "b8fcff7b7e0a3b7344c0920658b0e7146b487a29a2e7b4b6fd3961abb7ba9ad3"
+    },
+    "index": {
+      "path": "/home/atafe/dante_bench/a1_selected_reference_20261009/index_v1/a1_selected_index_v1/index.npz",
+      "sha256": "370d69a98af5e8ea0699b8ac521cb5a2ba2932d05d47d8b9508df5f8f5e636fe"
+    },
+    "executed_receipt": {
+      "path": "/home/atafe/dante_bench/a1_selected_reference_20261009/index_workflow_v1/workflow_c2a70d66261c8d5981f9b39b5fd520398e16c9e1e1a3578d3ee95cb17afcadef/attempts/reference_index/6e8ec3fac5f343a195b67b9e7eac7dd6/verified_stage_receipt.json",
+      "sha256": "261c17ee20798471d84adcf29bef47b536253c8e96afa07af26b5e1f21b01acb"
+    }
+  },
+  "reference_run_key": "c2a70d66261c8d5981f9b39b5fd520398e16c9e1e1a3578d3ee95cb17afcadef",
+  "reference_attempt_id": "6e8ec3fac5f343a195b67b9e7eac7dd6",
+  "digest": "2f20233fb9a31e17ff3b196add3ee07f9ded049939219cbf0097082e3236d2bd"
+}

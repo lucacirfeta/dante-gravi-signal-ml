@@ -1,4 +1,11 @@
 ## Current Position
+- **08.66 C1 APPROVED / implementation in progress**:
+  Author10October `procedi` answering `Approvi C1?`: isolated native calibration
+  with new verified1271reference and all10000existing identities/order/blocks;
+  explicit adoption of C1 Top-k/p99/non-overlapping17-row bootstrap rules.
+  Fail whole arm on native veto/admission failure; no skip/reselection.
+  Contracts/workers/tests/freeze precede any acquisition/scoring. No real new
+  PASS yet. Evaluation/O4b/V1/default promotion remain unapproved.
 - **08.65 calibration contract DRAFT prepared; C1/C2 awaiting author**:
   Preparation-only `procedi`10October. Proposed existing Top-k MIL/p99/
   non-overlapping17-row bootstrap/294complete blocks+2tail/pointwiseCI for

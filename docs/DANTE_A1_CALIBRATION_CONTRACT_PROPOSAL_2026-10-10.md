@@ -1,11 +1,16 @@
 # A1 — proposta di contratto calibrazione nativa
 
-Stato: **DRAFT / AUTHOR DECISION REQUIRED / NON EXECUTABLE**.
+Stato attuale: **C1 APPROVATA dall'autore il10ottobre2026**: `procedi`
+in risposta a `Approvi C1?`. Implementazione e qualificazione isolate, poi
+calibrazione nativa con tutte le10000identità e regole C1 qui definite.
+Evaluation/O4b/V1/promozione restano esclusi. Nessun PASS scientifico nuovo.
+
+Stato storico della preparazione08.65: **DRAFT / NON EXECUTABLE**.
 Il `procedi` del10ottobre autorizza questa preparazione, non acquisizione,
 scoring, bootstrap di produzione, nuovi membri o promozione. Nessun config
 attivo viene creato; monitor e run storiche restano sospesi/immutabili.
 
-## Scelta C1 proposta: continuità del metodo, valori tutti freschi
+## Scelta C1 approvata: continuità del metodo, valori tutti freschi
 
 Usare la reference nativa verificata08.64 (1271finestre640H1+631L1), le
 10000identità di calibrazione già approvate (5000H1+5000L1), e adottare

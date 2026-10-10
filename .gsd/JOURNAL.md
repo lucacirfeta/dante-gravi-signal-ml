@@ -1,5 +1,19 @@
 # DANTE v6 execution journal
 
+## 2026-10-10 - 08.66 explicit C1 approval; isolated implementation
+
+- Increment1 observed23newfixturePASS/4.52s;120scoped WSL regressionPASS/
+  11upstream warnings/25.13s/actualOS0; Ruffcheck/format2filesPASS. Real readonly
+  C1metadata bindingOS0:10000calibration/1271reference/allblockrows/context
+  overlap0; reference actualrun0/verify0/log/standaloneSHA admitted. No strain,
+  model, scoring or bootstrap. Further C1 technical increments remain OPEN.
+
+- Author `procedi` answers `Approvi C1?`: C1 statistical and veto/admission
+  policy approved for isolated native A1 calibration, not merely preparation.
+  Preserve10000identities/order/blocks; fresh outputs against1271reference.
+- Executor/Empirical Validation require tests and freeze before any new stage.
+  Evaluation/O4b/V1/default promotion remain separate author checkpoints.
+
 ## 2026-10-10 - 08.65 calibration proposal, no execution authority
 
 - Final document-proposal32checksPASS/actualOS0; six current source/config pins
