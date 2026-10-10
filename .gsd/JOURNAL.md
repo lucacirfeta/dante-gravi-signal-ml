@@ -1,5 +1,218 @@
 # DANTE v6 execution journal
 
+## 2026-10-10 - author approves post-migration C1 restart and two-hour monitor
+
+- Author explicitly said proceed despite18%weekly remaining, then requested
+  monitoring every2hours and estimate. No credits or manual quota reset used.
+- Read original failure/progress: KeyboardInterrupt, automatic_retry=false,
+ 1962/10000; no scientific controllers currently active. Cause is author's
+  explicit stop for migration, no unexplained numerical mismatch asserted.
+- New isolated input acquisition keeps original run/files immutable; no partial
+  resume/reuse. Same frozen workflow/job/primitives; only launcher Windows/Linux
+  repo paths and fresh namespaces inputs_v2_postmigration/input_workflow_v2_postmigration.
+  New scientific selection, statistics, tolerances, reference and O4b excluded.
+  Exact launcher parity/parser,344post-migration pre-run suite and parent/pin
+  checks required before local commit/freeze and one run/verifier/postrun chain.
+- Observed those preparation gates PASS: path-only exactnormalizedlauncher
+  parity/parser/all5rawsciencepins, metadata10000/referenceOS0;344WSLtestsPASS,
+  11warnings/94.15s/actualOS0 session71971. No pre-run aspostrun substitution.
+  Historical throughput1961contexts/13644s estimates~39h input+verify; rough
+  36–48h not fullcalibration, to be updated on newrun. No newrunPASS claimed.
+
+## 2026-10-10 - E storage migration and authorized backup removal verified
+
+- After author closed/reopened Codex, durable finalizer log records full
+  repository parity gate17:09:51UTC, then deletion of exact dated rollback,
+  repository-backup, repository-initial-e-copy, repository-before-final-switch,
+  and preserved-original-20261010/ext4.vhdx duplicate. Final PASS17:10:13UTC;
+  Windows wrapper records ACTUAL_FINALIZER_PROCESS_EXIT_CODE=0 and identity-checked
+  task self-removal. Robocopy exit1 was successful copying, not a stage failure.
+- Live C repository is Junction -> E:\dante_projects\dante-gravi-signal-ml;
+  E repository is a normal directory. All scientific files retained by full
+  pre-deletion file/hash/link parity; no scientific data deletion authorized or run.
+- Ubuntu only registered, WSL2/Stopped, BasePath E:\WSL\Ubuntu, default UID1000.
+  Live VHD length244311916544B differs from offline postcompact244291993600B;
+  keep observations separate, do not infer a cause or rerun compaction.
+- Git HEADaf2ceac967fc70d2b4b4f207089a707acd07cc64 and branch
+  science/o3-transfer-readiness unchanged. Only STATE/JOURNAL tracked edits;
+  output/ and artifacts/dante_workflow/public_smoke_v1/ remain untracked.
+  Storage completion does not authorize C1 retry, science restart or O4b.
+  No commit/push or environment/version changes. Empirical-validation required
+  actual final exit/PASS and live filesystem/registration checks before closure.
+
+## 2026-10-10 - app-closure handoff did not finish; Windows service hosts finalizer
+
+- Author reported closure/reopen and `procedi`. At19:00Rome current Codex main
+  PID29336 observed, old independent coordinator9788 absent, finalizer log still
+  at old desktop wait; no exit or final PASS recorded. Both C/E repositories
+  remain normal directories, no C alias/rollback, original VHD retained. Prior
+  claim of app-independent coordinator was not substantiated across closure.
+  Exact cause/process exit not inferred; do not invent an exit code.
+- Fresh fixed-target C directory rename probe fails open-handle error without
+  mutation. WSL compact/postboot/runtime gate remains observed complete from
+  previous turn; no repeated scientific jobs, compaction or environment installs.
+- Replaced only the waiting helper's host with Windows Task Scheduler service:
+  task DanteStorageFinalizer20261010, current user Interactive/Limited, no stored
+  credentials, no trigger elements (XML checked0), no recurrence or automatic
+  retry, IgnoreNew. Action exact archived PowerShell helper path, workdir E report.
+  ParserPASS, Register/Start actualOS0, task observed Running. XML archived.
+- windows-task-finalizer.log READY17:02:39UTC/19:02:39Rome, wrapperPID24164,
+  parent2380 verified equal to Windows Schedule service PID (svchost), separate
+  from Codex process tree. Actual finalizer child25160 awaits desktop29336 close.
+  No signals/forced closure/shutdown. Parent host changed because prior approach
+  failed to deliver durable completion, following debugger/empirical-validation.
+- Wrapper captures actual child process exit, checks full migration PASS, then
+  unregisters ONLY its identity-checked task; on failure disables it and preserves
+  remaining copies. Finalizer still requires fresh complete repository parity,
+  HEAD/branch/links, verified E WSL/stopped status before deleting dated backups.
+  No full migration/deletion PASS yet. Author next action: close Codex fully,
+  wait finalize-after-close.log final PASS, reopen E repository. All science stays
+  stopped. Source/config/HEAD unchanged; storage STATE/JOURNAL notes only.
+
+## 2026-10-10 - WSL compaction/postboot PASS; independent repo handoff armed
+
+- DiskPart actual0 and explicit completed message observed. VHD file size
+  249841057792 ->244291993600 bytes, reduction5549064192 bytes (5.55GB).
+  Not a claim that all previously purged cache bytes reduce VHD file length.
+- Full postcompact DANTE/astropy raw/torch protected-file metadata identical
+  to precleanup snapshot; actualinventory0. Runtime import actual0: Python
+  3.11.15, numpy2.4.6/scipy1.17.1/torch2.12.1+cu130/gwpy4.0.1/h5py3.16.0,
+  torch.cuda.is_available True. No reinstallation/upgrades/science replay.
+  Final sync/shutdown0; WSL Stopped. WSL maintenance coordinator actualexit0.
+- Independent coordinator9788 launched through standard UAC, READY log
+  observed16:28:41UTC; validated exact existing compactor identity and retained
+  handles. Observed compactor25956 exit0 and original coordinator22028 exit0.
+  No controller duplicated or signaled. Existing WSL postchecks reused only
+  after verified completion; fallback is administrative postcheck, not science.
+- Repo finalizer started under independent coordinator and awaits desktop
+  process18784 closing, then C directory unlock. Will preserve exact C rollback,
+  copy complete latest repo (including live Codex .git refs and current notes),
+  verify all file/hash/link records/HEAD/branch, create C compatibility junction
+  to E target, then remove only dated migration-created VHD/repo duplicates.
+  Originals remain until gates pass; currently NO repo switch or backup removal.
+  No process signals/forced app close/PC restart or scientific restart planned.
+- Actual final outcome will be in E:\dante_migration\20261010\finalize-after-close.log,
+  with PASS_ALL_MAINTENANCE_AND_AUTHORIZED_BACKUP_REMOVAL_NO_SCIENTIFIC_RESTART.
+  Until that observed marker, do not claim full migration/deletion complete.
+  independent-maintenance.log records coordinator status/failures. On errors
+  preserve remaining copies, no blind resume/retry. Both coordinators wait
+  with two-hour limits rather than consuming Codex polling quota.
+- User next action: close Codex completely, wait for finalizer outcome, reopen
+  E:\dante_projects\dante-gravi-signal-ml. Frozen HEADaf2ceac/science/config
+  unchanged; only STATE/JOURNAL tracked edits, no commit/push. C1 interrupted
+  input attempt remains1962/10000 FAILED, no scientific completion inferred.
+
+## 2026-10-10 - approved registration recovery; cache preservation verified
+
+- User approved deliberate registration recovery. Export backup imported
+  in-place as temporary Ubuntu-Recovery-20261010, actualimport0/boot0/UID1000
+  and ext4. Protected DANTE/astropy raw/torch file metadata captured locally.
+- Both250GB VHD files relocated within E OUTSIDE every registered deletion
+  directory before official unregister. Only shortcut.ico remained at old C,
+  old E Ubuntu and temporary E backup registered paths. Both unregister0;
+  recovered export reimported as Ubuntu at E:\WSL\Ubuntu\ext4.vhdx (import0),
+  default distro/user configuration0, boot0/UID1000. Full protected metadata
+  identical between temporary and canonical registration. Original moved VHD
+  retained E:\WSL\preserved-original-20261010\ext4.vhdx, not deleted.
+- pip removed1053 files/3531.9MB; uv removed98703 files/12.4GiB; Conda removed
+  181 tarballs/192.7MB and index cache, environments/raw/models not targeted.
+  Initial cleanup helper actualexit1 from final du because uv directory was
+  successfully removed. Diagnosed explicitly; purge NOT repeated. Fresh full
+  protected-file metadata checkPASS, apt cleanactual0. No science replay/test.
+- Admin compactor initially stopped BEFORE any trim/compact because a remaining
+  nonregistered old UUID registry stub was counted as a distribution. Exported
+  and removed only that empty BasePath-only, nondefault, childless stub; no
+  filesystem data deleted. Real distribution scope now filters DistributionName
+  and requires only Ubuntu at exact E path. fstrim0 trimmed839017373696 bytes of
+  free filesystem blocks, sync/shutdown0. DiskPart currently active; NO compact
+  completion/postboot PASS yet. All originals and repo backups retained.
+- Repo current-copy helper stopped at membership gate: Codex-generated .git
+  turn-diff refs/objects changed while chat active. Verified all non-.git files
+  unchanged except these two documented storage notes, preserved both initial
+  E copies, and copied complete current .git/source to new E working copy.
+  Full source/target current inventory parity verified, then C root rename
+  failed due to open directory handle. No repository deletion or alias switch.
+- Prepared independent after-close finalizer, not launched: requires completed
+  WSL postcompact/preservation/runtime gate, then desktop close and directory
+  unlock; fresh full repo copy/hash/link checks precede C compatibility alias.
+  Only exact migration-created copies may be deleted, never reparse targets.
+  ParserPASS and2 synthetic deletion safety checksPASS/actual0; temporary test
+  fixtures removed. This is storage tooling verification, not scientific PASS.
+- Frozen HEADaf2ceac/source/config unchanged; no commit/push/new science. C1
+  interrupted1962/10000 remains FAILED, not resumed. All automations PAUSED.
+  Actual exit logs/protected inventories under E:\dante_migration\20261010;
+  unresolved reason why old registration ignored repaired BasePath not claimed.
+
+## 2026-10-10 - author reboot observed; fresh boot still fails
+
+- Author reported reboot. Actual LastBootUpTime2026-10-10T17:24:04.5+02:00;
+  fresh Ubuntu id probe actualexit-1 ERROR_FILE_NOT_FOUND at original C VHD.
+  Registry BasePath remains E:\WSL\Ubuntu, VhdFileNameext4.vhdx/UID1000.
+  WSL shutdown executed, Ubuntu Stopped. Both E VHDs retained length249841057792.
+- Reboot therefore did not resolve the stale-location failure. Do not mark
+  recovered, relaunch the gated maintenance helpers, delete backups or use
+  unregister blindly. Next proposed checkpoint is verified VHD registration
+  recovery, preserving all filesystem/environment/scientific contents first.
+  No new scientific tests/stages/downloads, cleanup, compact or data deletion.
+
+## 2026-10-10 - storage recovery failure; conditional cleanup NOT executed
+
+- Author explicitly approved only disposable cache/temp cleanup, moving the
+  Windows repository as well as Ubuntu/DANTE data to E, and deleting dated
+  migration backups after verified transfer/compaction/preservation completion.
+- WSL export actualexit0; export/source and separately moved VHD full SHA256
+  identical:0b9f59cd950c6f7410af813af2178822364a6ff03eb2b2dc916ab553156024d2.
+  Each VHD length249841057792. Built-in move actualexit-1 E_ACCESSDENIED;
+  physical disk now E:\WSL\Ubuntu\ext4.vhdx, original C VHD absent.
+- This failure pattern is documented in Microsoft WSL issue40716/fix40717;
+  local cause beyond failed move remains unproven. Registry rollback export
+  retained, only Ubuntu BasePath corrected to E; other registry fields unchanged.
+  Initial boot actualexit-1 still attempts old C VHD. Standard UAC-approved
+  WslService restart executed, subsequent boot actualexit-1 same old C path.
+  Fresh non-admin boot also actualexit-1 ERROR_FILE_NOT_FOUND. Shutdown followed.
+  No unregister/reinstall, ownership/security waiver, WSL upgrade or PC restart.
+- Recovery/admin helpers actualexit1; initial maintenance actualexit1 at move
+  gate. No recovery PASS. NO cleanup, compact, backup deletion or repo switch
+  executed. E VHD and byte-identical export backup retained. Windows C checkout
+  and both verified E copies retained, including .git/untracked/reparse link.
+- New helper scripts parsed PASS only, not successful maintenance. The dated
+  cleanup helper permits deletion only after post-compaction protected-file
+  metadata equality, runtime imports, E location/active repository verification
+  and shutdown; these gates are NOT satisfied. Do not relaunch it blindly.
+- debugger/empirical-validation skills kept failed attempts/logs distinct and
+  blocked destructive follow-up. Storage recovery decision pending. All DANTE
+  scientific jobs/automations remain stopped/paused; no new tests or science.
+  Evidence/scripts/status: E:\dante_migration\20261010. Docs only changed,
+  frozen scientific source/config and HEAD af2ceac unchanged; no push/commit.
+
+## 2026-10-10 - author stop-all; offline WSL storage migration
+
+- Explicit author request supersedes prior autonomous C1 continuation:
+  stop all, cleanup, move to E, unmount/compact WSL. No scientific restart.
+- Automation updated via app tool, returned status PAUSED; automation.toml
+  also observed status="PAUSED". Verified supervisor13836 command identity
+  then stopped it to exclude automatic verifier/postrun launch; verified
+  Linux controller485 command identity then SIGINT. Subsequent full Linux
+  ps listing contained no common475/controller485/spawn512,515,516,517.
+- Observed retained input count1962 and progress completed1962,total10000.
+  failure.run.json: type KeyboardInterrupt, automatic_retry=false;
+  common stdout INPUT_ACQUIRE FAILED. No PASS or verifier/postrun completion;
+  no actual common exit invented after supervisor termination. All artifacts,
+  interrupted ledger/attempt and historical outputs preserved unchanged.
+- Linux sync, wsl --shutdown actual OS exit0; wsl --list --verbose reported
+  Ubuntu Stopped. Offline source VHD length249841057792 bytes on C,
+  E free572622585856 bytes. Move target E:\WSL\Ubuntu; full rollback backup
+  E:\WSL\backups\Ubuntu-before-migration-20261010.vhdx. Backup/move launcher
+  E:\dante_migration\20261010\migrate-wsl.ps1 logs observed exits and SHA256;
+  final migration PASS remains pending. No unregister/manual registry edit.
+- Cleanup not yet executed: requested user scope for disposable caches versus
+  scientific data; inventory105GiB DANTE work,61GiB ~/.cache includes40GiB
+  astropy (not presumed disposable),7.1GiB Conda. Current ADMIN=False; compact
+  needs elevated Windows operation after safe backup/move. No UAC bypass.
+- Empirical-validation skill applied: observed process/file/registry evidence,
+  not source inspection, determines completion. Repository/source contracts,
+  scientific values/populations/statistics remain unchanged; docs only.
+
 ## 2026-10-10 - 08.66 explicit C1 approval; isolated implementation
 
 - Increment2 selective C1inputs:15newfixturesPASS/3.82s/OS0;344scoped pre-run

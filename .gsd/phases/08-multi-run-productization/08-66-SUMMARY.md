@@ -1,5 +1,15 @@
 # 08.66 — C1 implementation in progress
 
+Evening post-migration restart approved. Original inputsv1 interrupted by author
+at1962/10000 for storage maintenance, NOT inputPASS; preserved unchanged.
+New path-only launcher tested/parser/exactparityPASS;344post-migrationPRE-run
+PASS/11warnings/94.15s/OS0, real10000metadata/source/reference bindingOS0.
+Fresh inputs_v2_postmigration/ledger_v2 namespaces and local freeze precede
+one new acquisition/fullfreshverifier/postrunchain. Still no verified input
+or calibration result. Monitoring requested every2h, quota reserve override
+explicit, no credits/reset. Planning INPUT+verify36–48h from historicalrate;
+scientific calibration timing not yet measured.
+
 Increment1 complete: explicit new C1 authority, unchanged historical/reference
 contracts, exact identity/order/block projection, terminal1271reference binding
 and complete-context cross-detector firewall.120scoped WSL regressionsPASS;

@@ -1,4 +1,107 @@
 ## Current Position
+- **2026-10-10 C1 RESTART AUTHORIZED / post-migration prelaunch**:
+  Author says proceed, monitor every2h, estimate time; explicitly allows using
+  remaining quota despite prior20%weekly reserve warning. New isolated input
+  attempt only, original1962/10000 KeyboardInterrupt preserved, no resume/adoption.
+  Same C1 job/workflow/source/science pins. New launcher updates only repo and
+  fresh namespace paths, then same plan/run/full fresh verifier/344postrun.
+  Exactpathparity/parser/rawpinsPASS;344post-migrationPRE-runPASS/11warnings/
+  94.15s/actualOS0, real10000parent/reference metadataOS0. Localfreeze beforelaunch.
+  Newactualrunkey/PID/exits in inputs_v2_postmigration supervisorlog. Do not edit
+  HEAD/source/config while active. No inputPASS yet; no O4b/default/V1 promotion.
+- **2026-10-10 STORAGE MIGRATION COMPLETE / science remains stopped**:
+  Windows-owned finalizer actual process exit0 observed. Full repository
+  file/hash/link parity passed before switching C compatibility junction to
+  E:\dante_projects\dante-gravi-signal-ml. Final log PASS17:10:13UTC/19:10:13Rome;
+  authorized dated repository copies and original duplicate VHD removed only
+  after verification. One-shot task self-removed; no scientific restart.
+  Live check: Ubuntu only, WSL2/Stopped, BasePath E:\WSL\Ubuntu, UID1000;
+  current VHD244311916544B. Earlier offline compaction reduced VHD by5549064192B;
+  current length is a separate observation, not the offline postcompact length.
+  HEADaf2ceac967fc70d2b4b4f207089a707acd07cc64/branch unchanged;
+  tracked changes only storage STATE/JOURNAL, output/public_smoke still untracked.
+  Historical waiting/failure entries below are preserved, superseded by this gate.
+- **2026-10-10 REPO FINALIZATION / Windows-owned one-shot waiting**:
+  At19:00Rome author returned after closing/reopening Codex. Prior coordinator
+  9788 absent, log still at desktop wait with no final exit/outcome; C repository
+  remains real directory, both copies/VHD backup retained. Do NOT claim that
+  prior Start-Process coordinator survived app closure or completed migration.
+  Fresh exact C rename probe still fails open-handle lock; no data moved/deleted.
+  Changed storage-helper hosting, NOT science: Windows Task Scheduler one-shot
+  DanteStorageFinalizer20261010, own user Interactive/Limited, actual XML has0
+  trigger elements/no recurrence/no retry. Registered/startOS0, observed Running.
+  Wrapper24164 parent2380 == Windows Schedule service PID (svchost), worker25160;
+  verified external host, no process signals. Now awaits current Codex desktop
+  29336 closing, then fresh full repository/hash/link verification before alias
+  switch and authorized dated-backup deletion. Task self-removes only on PASS,
+  disables on failure, originals remain until gates. Close Codex fully once
+  more; wait final log PASS before reopening E repo. WSL complete/stopped,
+  scientific pipeline/automations remain stopped/PAUSED; no scientific restart.
+  Log: E:\dante_migration\20261010\windows-task-finalizer.log and finalizer log.
+- **2026-10-10 WSL MAINTENANCE COMPLETE / repo awaits desktop close**:
+  Author approved registration recovery. Verified export imported in-place
+  under temporary recovery name: import0/boot0, UID1000/ext4/scientific roots.
+  Both VHDs moved OUTSIDE registered deletion directories before unregister0;
+  only shortcuts remained. Ubuntu reimport0/default-user0/boot0 restored on
+  E:\WSL\Ubuntu\ext4.vhdx, same native paths and scientific-file metadata.
+  Original249841057792-byte VHD retained outside registered path as rollback.
+  pip/uv and Conda tar/index caches removed; cleanup helper exit1 was final
+  du on already-removed uv directory, NOT science failure. Subsequent complete
+  protected-file metadata inventory identical; apt clean0. Offline fstrim0 /
+  shutdown0 and DiskPart compaction actual0/PASS:249841057792->244291993600B,
+  5549064192B reduction. Fresh postcompact protected inventory identical,
+  environment imports actual0/CUDA available; final WSL shutdown0/Stopped.
+  Repository E copy verified but C rename blocked by an open directory handle;
+  C remains authoritative, no alias switch or backup deletion. Prepared scoped
+  after-close finalizer parserPASS/2 synthetic cleanup safety checksPASS.
+  Independent UAC coordinator9788 observed READY; original coordinator22028
+  and compact helper25956 actualexit0 observed by independent coordinator.
+  Finalizer now WAITING for author to close Codex desktop18784; no signals.
+  After directory unlock it will freshly copy/verify complete repository,
+  preserve C as compatibility junction to E and delete ONLY migration-created
+  backups after all gates. Not complete yet; no backups deleted. User should
+  reopen E:\dante_projects\dante-gravi-signal-ml after finalizer log PASS.
+  Science/automations remain stopped/paused, no new stage,
+  reinstall, runtime upgrade, push, commit, O4b or PC shutdown. All historical
+  failures/logs and backup copies retained. See E:\dante_migration\20261010.
+- **2026-10-10 AUTHOR WINDOWS REBOOT / recovery still blocked**:
+  Actual Windows LastBootUpTime17:24:04.5 Europe/Rome observed. Fresh Ubuntu
+  boot exit-1 still ERROR_FILE_NOT_FOUND at old C VHD, despite E BasePath.
+  Ubuntu subsequently stopped; both249841057792-byte E VHDs retained.
+  No cache cleanup, compact, backup removal or pipeline restart. Need approved
+  registration recovery from verified VHD before changing/removing old distro.
+- **2026-10-10 STORAGE RECOVERY BLOCKED / backups retained**:
+  Author approved caches/temporaries only, preservation of all scientific data,
+  moving repository/data/Ubuntu to E and deleting migration-created backups
+  ONLY after verified completion. Built-in WSL move returned E_ACCESSDENIED
+  (actual MOVE_EXIT_CODE=-1); physical VHD moved to E, old C VHD absent.
+  Full moved/source/export SHA256 equality PASS:
+  0b9f59cd950c6f7410af813af2178822364a6ff03eb2b2dc916ab553156024d2.
+  Exact Ubuntu BasePath repaired after registration export; UID1000 retained.
+  Ubuntu still tries old C path with ERROR_FILE_NOT_FOUND, including after
+  standard UAC-approved WslService restart. No boot/PRESERVATION/compact PASS.
+  Both maintenance helpers stopped at gates; NO caches/backups deleted,
+  NO repository alias switch, NO compaction or scientific restart. WSL stopped.
+  E repository and dated backup full inventory/hash/link copies verified;
+  original C repository remains current, docs now record the recovery blocker.
+  All disks/data/attempts retained; durable E:\dante_migration\20261010 logs.
+  Need deliberate recovery decision before further system-state changes;
+  do not claim move complete, repeat stages or delete rollback evidence.
+- **2026-10-10 AUTHOR STOP / storage migration, no scientific restart**:
+  Author requested stop-all, cleanup, migration to E and WSL compaction.
+  Automation reference-a1-nativa-completamento-tecnico verified PAUSED.
+  Supervisor13836 stopped after identity check; native controller485 SIGINT;
+  common/controller/four spawned workers subsequently absent. INPUT_ACQUIRE
+  interrupted at1962/10000; failure.run.json KeyboardInterrupt, retry=false;
+  common reports FAILED, NOT verified inputs or calibration. Preserve attempt,
+  receipts/logs/parents; no resume/relaunch. WSL sync/shutdownOS0, Ubuntu Stopped.
+  Offline full backup/migration in progress, durable record/log/script under
+  E:\dante_migration\20261010. Retain ext4 and Linux paths on E-hosted VHDX.
+  Cleanup scope awaits author; no raw/reference/history/cache deletion yet.
+  Windows repository remains on C pending relocation scope/workspace handoff.
+  Offline compaction requires elevated Windows operation; current session
+  ADMIN=False. Prior approval/pre-run evidence below is historical, not a
+  claim that the interrupted input stage completed. No O4b/push/shutdown-PC.
 - **08.66 C1 APPROVED / implementation in progress**:
   Increment2 selective input job/common profile/supervisor PREPARED:344pre-run
   WSLPASS/11warnings/98.41s/OS0,15newinputfixturesPASS/Ruff4files/parserPASS;

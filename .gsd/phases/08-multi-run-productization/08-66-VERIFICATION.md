@@ -1,5 +1,25 @@
 # 08.66 — Observed evidence, increment 1
 
+## Post-migration restart preparation,10October evening
+
+- New launcher exact normalized comparison to v1 PASS: only Windows repoC->E,
+  Linux /mnt/c->/mnt/e repo and fresh input/cache/ledger/log namespaces differ.
+  PowerShell parserPASS; all5workflow scientific rawpins exact unchanged.
+- WSL actual full metadata prepareOS0 against migrated repo:10000identities,
+  5000H1+5000L1, reference/index370d69a... exact, method/job/workflowdigests unchanged.
+-344post-migration PRE-run regressionsPASS/11upstreamwarnings/94.15s/actualOS0,
+  session71971; stdout/stderr retained inputs_v2_postmigration_preflight.
+  This is not new run/verifier or post-run verification.
+- Historical inputsv1 firstreceiptmtime1791628180/progress1962mtime1791641824:
+  1961contexts in13644s,6.958s/context; extrapolated19.33h per fullpass/38.65h
+  for two passes. Planning estimate36–48h INPUT+freshverifier only, uncertain
+  due remote service/network; recalculate from new attempt, not a deadline.
+- Original failure KeyboardInterrupt/automatic_retryfalse and1962outputs
+  preserved; no active old controller at preflight. No score/source/config
+  changes, new selection, partial resume/adoption or cache waiver.
+- Fresh launch pending local commit/freeze; actuallaunch/exits/runkey must
+  be read from new durable supervisor/common ledger. No inputPASS claimed.
+
 10 October2026: C1 explicitly approved; implementation only, no scientific PASS.
 
 - New method fixtures23PASS/4.52s/actualOS0.
