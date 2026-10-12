@@ -1,5 +1,18 @@
 # DANTE v6 execution journal
-+
+
+## 12October2026 — approved C1 preprocessing08.70 prelaunch
+
+- Terminal08.69 inputgate closed first, then separate official C1 preprocessing.
+  Same all10000/order/blocks/reference/firewall, same preprocess_context/veto/RGB.
+  New common CALIBRATION_PREPROCESS profile, original dispatcher/engine unchanged.
+- 22newfixturePASS/4.53s;448PRE-runPASS/11warnings/157.07s/actualOS0, Ruff6/parserPASS.
+  Full offline10000 integrity and input/reference/method/block bindingPASS/OS0/
+  307.3037257s, stderr empty/noHTTP. Manifestseal recorded08-70VERIFICATION.
+- Fresh population manifest/newimages/receipts/full local exact fresh verifier
+  planned; any veto stops whole arm, no replacement. No scoring/threshold yet.
+  Localfreeze before single common chain; actuallaunch evidence durablelog only
+  while active. Next08.71 scorer numeric qualification/C1statistics still pending.
+
 ## 12October2026 — INPUT gate closed via separate08.69 verification
 
 The immutable v4 attempt remains FAILED. All10000 retained inputs were independently
