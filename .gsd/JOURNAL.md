@@ -1,5 +1,40 @@
 # DANTE v6 execution journal
 
+## 2026-10-12 - author approves controlled copy into fresh C1 attempt
+
+- Explicit yes to2281 saved contexts validation/reuse,7719 missing acquisition,
+  fullfresh exactfloat64 verification of10000. Preserve original1962 and2281
+  interrupted attempts; no reinterpretation as successful run or verified inputs.
+- New08.67 plan inserts controlled-copy technical increment ahead of scientific
+  calibration. Original inputworker/method/native reader/verifier unchanged;
+  opt-in wrapper validates seed then delegates base.execute. Fresh independent
+  NPY serialization, no hardlinks; sealed adoption manifest separate from oldrun.
+- Initial fixtures17PASS/4.33s; strengthened race/identity checks19PASS/4.64s.
+  Ruff5files PASS; launcherPowerShell parserPASS. These are fixture checks only,
+  not real inputverification or scientific calibration. Scoped regressions and
+  full offline seed/parent preflight subsequentlypassed beforefreeze/launch.
+- Scoped363pre-runPASS/11upstreamwarnings/120.72s/actualOS0,WSLlauncher9784,
+  stderrempty. Full offlinepreflightactualOS0/51.1458s, all2281 savedcontexts
+  dtype/shape/finite/file/valuehash/transport validated andall10000 parentbinding.
+ 19newfixturePASS/4.64s,Ruff5file/parserPASS,oldworker7340675/method52a3e10
+  rawSHAunchanged. E durablepreparationlogs. No realacquisition/verifierexit yet.
+
+## 2026-10-10 - author stops C1 to power off PC
+
+- Latest author request overrides autonomous restart/monitor. Automation
+  reference-a1-nativa-completamento-tecnico PAUSED via tool, TOML verified.
+- Read exact supervisor/controller commands, then SIGINT onlycontroller490.
+  Common477, fourspawn508/511/512/513, resource_tracker507, supervisor21436
+  and launcher30292 absent after graceful stage interruption. Supervisor
+  records actual WORKER_EXIT_CODE1 at20:39:59UTC, then preserves evidence.
+  No verifier or postrun executed. failure.run.json KeyboardInterrupt,
+  automatic_retryfalse;2281NPY/2281receipts retained, zero partial/tmp/lock,
+  no verification. Originalinputsv1/1962 and allscientificdata preserved.
+- WSLsync actual0/shutdown actual0, UbuntuStopped confirmed. No PCpower-off
+  issued, no deletion/reset/retry/scoring/O4b. E durable author-stop note.
+  Empirical-validation used process absence, actual exit and filesystem
+  observations; incomplete attempt is not PASS or scientific mismatch.
+
 ## 2026-10-10 - author approves post-migration C1 restart and two-hour monitor
 
 - Author explicitly said proceed despite18%weekly remaining, then requested

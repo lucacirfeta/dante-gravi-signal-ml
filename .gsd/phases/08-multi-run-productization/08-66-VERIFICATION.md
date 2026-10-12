@@ -1,5 +1,15 @@
 # 08.66 — Observed evidence, increment 1
 
+## Author-requested postmigration interruption,10October22:39Rome
+
+ActualmonitorPAUSED; exactprocessidentitycheck before SIGINT490. Common477,
+spawn508/511/512/513/resource_tracker507 and Windows21436/30292 absent after.
+Supervisor WORKER_EXIT_CODE1 observed20:39:59UTC, no VERIFY/POSTRUN exits
+or launch. failureKeyboardInterrupt/automatic_retryfalse;2281NPY+2281receipts,
+zero partial/tmp/lock, verificationabsent. Originalinputsv1/1962 untouched.
+WSLsync0/shutdown0/UbuntuStopped observed; no PCshutdown byagent.
+This is author-stop evidence, NOT successful input/calibration qualification.
+
 ## Post-migration restart preparation,10October evening
 
 - New launcher exact normalized comparison to v1 PASS: only Windows repoC->E,

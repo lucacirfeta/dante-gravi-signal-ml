@@ -1,4 +1,25 @@
 ## Current Position
+- **2026-10-12 CONTROLLED COPY AUTHORIZED / implementation prelaunch**:
+  Author explicitly answers yes to fresh attempt reusing validated2281 native
+  contexts, acquiring7719 missing and fullfresh exactfloat64 verifyALL10000.
+  Old1962/2281 attempts remain immutable/unverified. New opt-in08.67 worker,
+  adapter and contracts; original inputs worker/method/primitives unchanged.
+  This supersedes only operational no-adoption rule below; no in-place resume,
+  skip/reselection or new scientific decisions. Run/test/freeze evidence and
+  actual launch details in newdurablelog after freeze.19newfixturePASS;
+  scoped363PRE-runPASS/11warnings/120.72s/OS0; Ruff5files/parserPASS;
+  fulloffline2281seed+all10000parents/referencepreflightOS0/51.15s.
+  Newnamespaceinputs_v3_controlled_copy_20261012, one commonrun/fullverify/
+ 363postrun supervisor afterlocalfreeze. No actualstagePASS yet; C1/O4b unverified.
+- **2026-10-10 AUTHOR STOP / PC power-off pending, C1 unverified**:
+  Postmigration inputsv2 stopped explicitly by author. Monitor PAUSED verified;
+  SIGINTcontroller490, then common477/pool/resource_tracker/supervisor21436
+  and workerlauncher30292 absent. Durablecommon WORKER_EXIT_CODE1 observed
+  20:39:59UTC; failureKeyboardInterrupt/automatic_retryfalse.2281/10000NPY+
+  receipts retained, no partial/tmp/lock or verification. No verifier/postrun.
+  Originalinputsv1/1962 preserved. WSLsync0/shutdown0/UbuntuStopped observed;
+  no PC shutdown issued. NO input/calibrationPASS, no automatic resume/retry.
+  Latest author stop supersedes restart and two-hour monitoring below.
 - **2026-10-10 C1 RESTART AUTHORIZED / post-migration prelaunch**:
   Author says proceed, monitor every2h, estimate time; explicitly allows using
   remaining quota despite prior20%weekly reserve warning. New isolated input

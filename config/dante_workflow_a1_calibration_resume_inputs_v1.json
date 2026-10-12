@@ -1,0 +1,101 @@
+{
+  "schema_version": 2,
+  "workflow_id": "dante-a1-calibration-controlled-copy-inputs-v1",
+  "adapter": "a1_calibration_resume_inputs",
+  "graph_profile": {
+    "path": "config/graphs/dante_a1_calibration_resume_inputs_v1.json",
+    "sha256": "457e8ead15f573423ff303d5ae94121deafd6e4077d149601caf6301367f348a"
+  },
+  "scientific_configs": {
+    "input_job": {
+      "path": "config/dante_a1_calibration_inputs_v1.json",
+      "sha256": "a2429b2e3454d2a246ce6a4ae58d7597b55171f114f82c227078f91824204c3b"
+    },
+    "input_worker": {
+      "path": "src/dante_workflow/a1_calibration_inputs.py",
+      "sha256": "7340675f09f547a2b36e3e2b58872ae0a76d489c9e38dfc90b613b8f3d965b61"
+    },
+    "input_cli": {
+      "path": "scripts/run_dante_a1_calibration_inputs.py",
+      "sha256": "131865daf59c3d5598f272ea8e25b89bee0a2ba52c2a5383b42c6ae368f6627d"
+    },
+    "method_worker": {
+      "path": "src/dante_workflow/a1_calibration_method.py",
+      "sha256": "a31429b8e30f778dac4aa2ad9f0bf74b78952ba2bfaadfac4c898ef9eb783f8c"
+    },
+    "method": {
+      "path": "config/dante_a1_calibration_method_v1.json",
+      "sha256": "52a3e10fa509f4c84470eb84f25442cc40ca84d776a5a07a05b4d8e6d00dac43"
+    },
+    "parent_workflow": {
+      "path": "config/dante_workflow_a1_calibration_inputs_v1.json",
+      "sha256": "fb1afbd5249c056bcb0e81f123e82e38cdaa0eac0b4b6f594b75595198083038"
+    },
+    "resume_job": {
+      "path": "config/dante_a1_calibration_resume_inputs_v1.json",
+      "sha256": "f9a6a77fc5d414465dea3126249613f324bc3927d823896c0f308d83710a9206"
+    },
+    "resume_worker": {
+      "path": "src/dante_workflow/a1_calibration_resume_inputs.py",
+      "sha256": "1c3338a2f10779a119c2ae83457150b20cd0afa9d5cb845deccea2387706874d"
+    },
+    "resume_cli": {
+      "path": "scripts/run_dante_a1_calibration_resume_inputs.py",
+      "sha256": "abee4e21402e020847a3d929d043a9fae99c2de3c90e8eaed07091b703f6ea66"
+    },
+    "resume_adapter": {
+      "path": "src/dante_workflow/adapters/a1_calibration_resume_inputs.py",
+      "sha256": "521ee1a6855720f6d85bcbb4dbe0f05ce488e2be5ab05ac9b684cc91d726a7aa"
+    },
+    "adapter_dispatch": {
+      "path": "src/dante_workflow/adapters/__init__.py",
+      "sha256": "1789e77728acef2f31517f503d9de0ee87330d4968a11e469920ca1a781cab0b"
+    }
+  },
+  "stages": [
+    {
+      "name": "INPUT_ACQUIRE",
+      "dependencies": [],
+      "config_refs": [
+        "input_job",
+        "input_worker",
+        "input_cli",
+        "method_worker",
+        "method",
+        "parent_workflow",
+        "resume_job",
+        "resume_worker",
+        "resume_cli",
+        "resume_adapter",
+        "adapter_dispatch"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root"
+      ],
+      "expected_outputs": [
+        "a1_calibration_selective_context_replay_receipt"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_calibration_resume_inputs.py",
+        "--stage",
+        "verify"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "policies": {
+    "scientific_configs_read_only": true,
+    "new_run_on_contract_change": true,
+    "resume_requires_identical_contract": true,
+    "preserve_historical_runs": true,
+    "hide_outcomes_until_verified": true,
+    "verified_reports_only": true,
+    "ui_worker_independent": true,
+    "no_discovery_or_realtime_claim": true
+  },
+  "contract_digest": "e08a2d81f4031e93489dd419460381b236719fba20ffe3f82254dc43833313a9"
+}

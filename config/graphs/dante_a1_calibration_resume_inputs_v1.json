@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "profile_id": "a1-calibration-resume-inputs-v1",
+  "observing_run": "O4a",
+  "detectors": [
+    "H1",
+    "L1"
+  ],
+  "adapter": "a1_calibration_resume_inputs",
+  "stages": [
+    {
+      "name": "INPUT_ACQUIRE",
+      "dependencies": [],
+      "config_refs": [
+        "input_job",
+        "input_worker",
+        "input_cli",
+        "method_worker",
+        "method",
+        "parent_workflow",
+        "resume_job",
+        "resume_worker",
+        "resume_cli",
+        "resume_adapter",
+        "adapter_dispatch"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root"
+      ],
+      "expected_outputs": [
+        "a1_calibration_selective_context_replay_receipt"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_calibration_resume_inputs.py",
+        "--stage",
+        "verify"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "contract_digest": "fe39b235956082dd783e2298080093432e0bd4e8995afa1b1ca7510e5a652ad6"
+}

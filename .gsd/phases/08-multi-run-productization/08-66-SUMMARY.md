@@ -1,5 +1,11 @@
 # 08.66 — C1 implementation in progress
 
+Latest22:39Rome10October: author explicitly stops for PCpower-off. Newinputsv2
+interrupted at2281/10000, KeyboardInterrupt/retryfalse; actualcommonWORKERexit1
+observed. MonitorPAUSED, controllers/pool/supervisor absent, WSLsync0/shutdown0/
+Stopped. Alloutputs/logs preserved, no verifier/postrun/inputPASS. Restart
+requires fresh review and authority, no automatic resume/relaunch.
+
 Evening post-migration restart approved. Original inputsv1 interrupted by author
 at1962/10000 for storage maintenance, NOT inputPASS; preserved unchanged.
 New path-only launcher tested/parser/exactparityPASS;344post-migrationPRE-run

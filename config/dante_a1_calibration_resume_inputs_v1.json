@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "scope": "ISOLATED_C1_CALIBRATION_NATIVE_INPUTS_ONLY",
+  "automatic_resume": false,
+  "mode": "VALIDATED_COPY_NEW_ATTEMPT_FULL_FRESH_VERIFY",
+  "authorization": "author_explicit_yes_2026_10_12",
+  "catalogue_subdirectory": "a1_calibration_resume_inputs_v1/catalogue",
+  "contexts_subdirectory": "a1_calibration_resume_inputs_v1/contexts",
+  "seed": {
+    "root": "/home/atafe/dante_bench/a1_calibration_20261010/inputs_v2_postmigration/a1_calibration_inputs_v1",
+    "count": 2281,
+    "total": 10000,
+    "interrupted_run_key": "bb8f06521596f01ababa47afd2b0d54d808d36cd6e98e6b6b5a092f521a65934",
+    "inventory_sha256": "80779586ec9f5252a0b9471d6fc0f772a050eca5fcfe220c7e6437eda63d3f8d",
+    "pins": {
+      "catalogue/plan.json": "5d403361acece6aa4906e29f56fbba41011fdd70d7a0392a6e7e9b472fe5744c",
+      "contexts/failure.run.json": "8003ad211cb6d4f63eb2b046c7a0cda3ad026f3a86e7189d67bc220ca973c572",
+      "contexts/progress.run.json": "9384fb72cbd71c7a6d1615fa547e449d1fde0dcf96f6ffdc518a72d7771c77fc"
+    }
+  },
+  "digest": "59bdf49d721297f3505ff9777b738ef9b529392c24cdb55e1c147b9fd17417a1"
+}
