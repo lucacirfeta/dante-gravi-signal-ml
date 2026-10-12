@@ -1,4 +1,14 @@
 ## Current Position
+- **2026-10-13 all10000 veto-only diagnostic08.71 APPROVED / prepared**:
+  Author procedi after explicit no score/exclusion/threshold-change proposal.
+  New isolated worker uses same whitening/crop/veto only; no Q/RGB/score.
+ 19newfixtures;110PRE-runWSLPASS/11warnings/25.06s/OS0,Ruff3/parserPASS.
+  Full offline10000 integrity/input/reference/failure bindingPASS/OS0/301.88s;
+  same manifest/order/blocks. Prior08.70FAILED remains immutable and blocked.
+  One frozen standalone diagnostic run/local exact all10000 verifier/110postrun
+  planned on ext4; logsE. Actual launch/exits in durable log, not inferred.
+  After diagnostic findings STOP for author before any C1 contract change.
+  No exclusions, new download, calibration continuation or O4b authorized.
 - **2026-10-13 C1 preprocessing08.70 FAILED / author checkpoint**:
   Original excess-power veto rejected member index15 H1 GPS1368981312.0.
   Exactly15 images+receipts retained (indices0..14); no skip/replacement.

@@ -1,5 +1,22 @@
 # DANTE v6 execution journal
 
+## 13October2026 — approved all10000 C1 veto-only diagnostic08.71 preparation
+
+- Author explicitly approved proposed diagnostic. Separate opt-in worker, no
+  production source/config/adapter mutation, no Q/images/score/calibration.
+  Same frozen whitening/crop/excess_power_veto, every original identity recorded
+  including rejects. All10000/order/blocks fixed; unexpected errors fatal.
+-19newfixturecases; initial87PASS/21.37s, final110PRE-runPASS/11warnings/25.06s,
+  actualOS0. Realspawn/per-read failure, exact full receipt/veto replay, no-Q guard,
+  failed-parent/admission and nonpromotion fixtures included. Ruff3/parserPASS.
+- Full offline retained integrity/terminal input/reference/failure binding
+  PASS/actualOS0/301.8765215s/noHTTP/stderr empty; no actual veto run proof yet.
+  Preparation logs durable in veto_diagnostic_preparation_20261013.
+- Executor/empirical-validation/planner keep preparation vs real proof explicit;
+  new08.71 supersedes reserved scoring step. Source freeze before single chain,
+  then author checkpoint on findings; no automatic C1 population/veto change.
+ 08.70failedattempt/data and all raw/history remain immutable; no push/O4b.
+
 ## 13October2026 — C1 original-veto checkpoint, no retry
 
 - Read-only heartbeat observed supervisor WORKER_EXIT_CODE=1 at

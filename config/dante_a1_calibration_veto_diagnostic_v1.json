@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "scope": "APPROVED_C1_ALL_MEMBER_VETO_ONLY_DIAGNOSTIC",
+  "approval": "author_procedi_20261013_all10000_veto_only_no_score_no_exclusions",
+  "veto_policy": "record_original_boolean_no_gate_no_reselection",
+  "automatic_resume": false,
+  "identities": 10000,
+  "counts_by_detector": {
+    "H1": 5000,
+    "L1": 5000
+  },
+  "operational": {
+    "workers": 4
+  },
+  "boundary": {
+    "calibration_verified": false,
+    "preprocessing_verified": false,
+    "images": false,
+    "scoring": false,
+    "exclusions": false,
+    "threshold_changes": false,
+    "default_promotion": false,
+    "o4b": false
+  },
+  "parent_preprocessing_job": {
+    "path": "/mnt/e/dante_projects/dante-gravi-signal-ml/config/dante_a1_calibration_preprocessing_v1.json",
+    "sha256": "8dd3e7a05498a42880ecee48766eebc4bc08aa52305adeac3b0dba6f90c33d89"
+  },
+  "failed_preprocessing_receipt": {
+    "path": "/home/atafe/dante_bench/a1_calibration_20261010/preprocessing_v1_20261012/a1_calibration_preprocessing_v1/failure.json",
+    "sha256": "3fbbeb5da0d49d21998b17f507ad48dca6b3e9a2772049fe1d93b94943add5c9"
+  },
+  "source_pins": {
+    "src/dante_workflow/a1_calibration_veto_diagnostic.py": {
+      "path": "/mnt/e/dante_projects/dante-gravi-signal-ml/src/dante_workflow/a1_calibration_veto_diagnostic.py",
+      "sha256": "52a6713114c9b475deb7e61419feec722479777c40efcd5ebd3f451709f39542"
+    },
+    "scripts/run_dante_a1_calibration_veto_diagnostic.py": {
+      "path": "/mnt/e/dante_projects/dante-gravi-signal-ml/scripts/run_dante_a1_calibration_veto_diagnostic.py",
+      "sha256": "5f64087dd501d064e8d385de181253f79c20ee03cb258d3c8d8eb86e10b92687"
+    }
+  },
+  "digest": "52702121804334f18e5a05e87a4419daffa38f68d1309bd05ffb40365a3cb248"
+}
