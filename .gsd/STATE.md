@@ -1,4 +1,20 @@
 ## Current Position
+- **2026-10-12 v4 acquisition COMPLETE / verifier FAILED; checkpoint**:
+  All10000 NPY+receipts (4470copied+5530new); summary INPUT-only PASS,
+  SHA2a3c725c0de9bad1865c3a581797655ae85f950b0d1de301be77555685bca396.
+  Standalone verifier stopped3123/10000: ValueError partial body length mismatch
+  at PersistentHTTPS.open:87. Actual common WORKER1 observed14:34:03UTC;
+  attempt2394f19ba83e4f9180f568437f0111a4 finishedFAIL/exit1. No verified receipt,
+  no POSTrun, no calibration. Controller/pool/supervisor absent; zero partial/tmp/lock.
+  Offline short-body fixture reproduces exception; bounded HTTP read can return
+  incomplete bytes without IncompleteRead. Existing native retry already handles
+  IncompleteRead. Exact live byte counts/server cause unavailable; no numeric
+  mismatch observed, not a claim that all inputs passed verification.
+  Preserve v4/history. No source/config fix or retry applied. Proposed checkpoint:
+  isolated transport correction/tests/freeze and NEW full10000 verification-only
+  attempt against independently validated copies; no reacquisition or oldrun edits.
+  Monitor reference-a1-nativa-completamento-tecnico PAUSED, tool+TOML verified;
+  awaiting author decision on isolated verification-only recovery.
 - **2026-10-12 CACHED TRANSPORT APPROVED / preparation08.68**:
   Two cold small real benchmarks exactfloat64+receipts,1.91–2.28x serialspeedup;
   network76->50requests. v3 stopped by authorizedSIGINT487 after success;

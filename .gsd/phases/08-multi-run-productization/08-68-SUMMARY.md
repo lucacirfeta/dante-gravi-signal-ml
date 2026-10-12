@@ -1,5 +1,18 @@
 # 08.68 — Cached C1 input transport preparation
 
+## Terminal observation12October14:38UTC — gate NOT complete
+
+Acquisition produced all10000 contexts+receipts,4470copied+5530new, INPUT-only
+PASS_COMPLETE summarySHA2a3c725c0de9bad1865c3a581797655ae85f950b0d1de301be77555685bca396.
+Verifier failed at3123/10000 with ValueError partial body length mismatch in
+PersistentHTTPS.open:87. Common/supervisor actualWORKER1 at14:34:03UTC; no
+verificationPASS or postrun execution. No processes/incomplete/lock remain.
+All run evidence is preserved. Offline truncated-body reproduction confirms an
+exception-classification gap relative to inherited IncompleteRead retry handling;
+actual live byte counts/server cause not recorded. No numerical mismatch observed.
+No fix/retry/new acquisition performed. Checkpoint: approve isolated technical
+correction and NEW full10000 verification-only attempt, preserving old evidence.
+
 Author approved a measured transport-only optimization and controlled switch.
 Small real benchmark exact with two independent cold repeats,~1.91–2.28x serial
 speedup. No scientific parameter, order, population, threshold or estimator changed.

@@ -1,5 +1,30 @@
 # DANTE v6 execution journal
 
+## 2026-10-12 — v4 full acquisition retained, transport verifier failure
+
+- Scheduled check: supervisor actualWORKER_EXIT_CODE1 at14:34:03.7901772UTC.
+  Common attempt2394f19ba83e4f9180f568437f0111a4 finished14:34:03.677993UTC,
+  exit_status1/verifier_verdictFAIL. Run stdout INPUT-only PASS_COMPLETE; no
+  verified_stage_receipt exists, so do not fabricate separate run/verify exits.
+- All10000 contextNPY/receipts,5000H1+5000L1;4470copied+5530new. Verifier
+  progress3123/10000. failure.verify ValueError/partial body length mismatch,
+  automatic_retryfalse. No verificationPASS/postrun execution/calibration result.
+  No matching controller/pool/test active; zero partial/tmp/controller.lock.
+  Ext4free721222352896B, Efree237132124160B at check; no storage operations.
+- Remote traceback locates PersistentHTTPS.open:87 BEFORE context comparison.
+  Offline fake response declared8B/received3B reproduced same ValueError and
+  connection discard, actual diagnosticOS0/no HTTP. Native._fetch already retries
+  IncompleteRead within frozen budgets, but this ValueError bypasses that path.
+  Live actual body length/URL not recorded by this exception; do not claim exact
+  server cause, numerical corruption, or successful proof for remaining contexts.
+- No modifications to scientific source/config or historical run. Decision proposed:
+  isolated short-body exception-classification correction with fixtures/freeze,
+  then NEW verification-only namespace coveringALL10000 validated copies. Old
+  summary/failure/log/attempt preserved; no in-place retry or blind relaunch.
+- Monitor paused via automation_update, actual statusPAUSED independently read
+  from TOML; two-hour schedule retained. No signals/shutdown sent to processes.
+
+
 ## 2026-10-12 — author-approved cached transport and controlled switch
 
 - Prototype outside frozen repo,15fixturePASS; paired eight existingcontexts

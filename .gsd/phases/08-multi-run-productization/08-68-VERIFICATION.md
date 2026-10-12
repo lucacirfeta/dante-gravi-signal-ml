@@ -1,5 +1,34 @@
 # 08.68 verification — transport preparation, NOT completed input gate
 
+## Terminal failed verification —12October2026
+
+Runkey9a8f62327de997534121108b1a36c59a3174dcce6b0271feffb92be80c5f2e5c;
+attempt2394f19ba83e4f9180f568437f0111a4. Durable WORKER_EXIT_CODE1 observed
+14:34:03.7901772UTC; ledger ATTEMPT_FINISHED exit_status1/verifier_verdictFAIL
+14:34:03.677993UTC. No verified executed receipt/separate recorded command exits;
+do not infer or fabricate these. No postrun tests launched.
+
+-10000NPY/10000receipts; progress.run10000, progress.verify3123; zero partial/tmp/
+ controller.lock; controller/common/pool/test absent. Acquisition summary status
+ PASS_COMPLETE_A1_CALIBRATION_SELECTIVE_INPUTS_ONLY,5000H1+5000L1,4470+5530.
+-summarySHA2a3c725c0de9bad1865c3a581797655ae85f950b0d1de301be77555685bca396.
+-progress.run SHAb7f06b4079a0e56270bb522d6d90196de518e1371dbaa755ab47e8e7c501db9f.
+-progress.verify SHA1f2093bf6719d22dfe7ad41f456571a4a1f04fadd9264e40f5c473554eda1ffc.
+-failure.verify SHA324e98516b066dcd9d8c7844ebab4c3595c3f4c7175f78f28b1bfd14c8cad5b2,
+ ValueError partial body length mismatch, automatic_retryfalse.
+-Remote traceback points to cached_native_transport.py:87, not sample equality.
+ Existing native._fetch catches IncompleteRead within original attempts/budgets;
+ PersistentHTTPS bounded read instead raises ValueError for mismatched body size.
+ Offline diagnostic actualOS0: declared8/received3 yields same ValueError,
+ connection_discardedtrue/network_performedfalse. No scientific fixture stage
+ or complete numerical replay claim. Live bytes/URL absent from exception.
+
+No frozen source/config changes or retries; no historical evidence normalized,
+deleted or relabeled PASS.390pre-run remainsPRE-run. Proposed new verification-only
+recovery must explicitly bind old summary/retained copies/new transport source,
+replay all10000 from fresh independent remote cache, and record run_exit_statusnull
+if using common adopt-verified. Requires separate attempt; never edit v4 to retry.
+
 ## Observed12October2026
 
 - Prototype outside repo:15 offline fixtures PASS/2.57s, real spawned pool included.
