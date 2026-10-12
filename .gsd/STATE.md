@@ -1,4 +1,13 @@
 ## Current Position
+- **2026-10-12 C1 INPUT gate08.69 COMPLETE**:
+  All10000/5000H1+5000L1 independent cold exactfloat64 remote replay PASS;
+  actualcommonVERIFY0, ADOPTED_VERIFIED_EXISTING/run_exitnull/verify_exit0.
+  VerificationSHA63b6cc71c5a68d8856f35a3c57c315f2c6c7d23770053c04780e391c1f555e3b;
+  receiptSHA4d6a1563a1e66ab82ae51b640e7971763abea153265e8be8e63a3c1daa717f7c.
+  426POSTrunPASS/11warnings/161.10s/actualOS0. Allprocesses complete/no newfailure
+  partial/tmp/lock; retainedsource metadata/inventory unchanged, oldv4FAIL immutable.
+  Next authorized C1 science08.70, preprocessing/veto and scorer qualification;
+  no calibratedthreshold/p99/FPR/evaluation/O4b claim. No reacquisition planned.
 - **2026-10-12 verification-only recovery APPROVED /08.69 ready to freeze**:
   Isolated truncated-body classification fix, inherited retry/budgets unchanged.
   ALL10000 v4 contexts remain read-only; full offline integrity PASS/OS0/359.80s,
