@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "mode": "READ_ONLY_EXISTING_FULL_FRESH_VERIFICATION",
+  "scope": "ISOLATED_C1_CALIBRATION_NATIVE_INPUTS_ONLY",
+  "automatic_retry": false,
+  "identities": 10000,
+  "counts_by_detector": {
+    "H1": 5000,
+    "L1": 5000
+  },
+  "retained_root": "/home/atafe/dante_bench/a1_calibration_20261010/inputs_v4_cached_20261012/a1_calibration_cached_inputs_v1",
+  "retained_run_key": "9a8f62327de997534121108b1a36c59a3174dcce6b0271feffb92be80c5f2e5c",
+  "retained_pins": {
+    "contexts/summary.json": "2a3c725c0de9bad1865c3a581797655ae85f950b0d1de301be77555685bca396",
+    "contexts/progress.run.json": "b7f06b4079a0e56270bb522d6d90196de518e1371dbaa755ab47e8e7c501db9f",
+    "contexts/progress.verify.json": "1f2093bf6719d22dfe7ad41f456571a4a1f04fadd9264e40f5c473554eda1ffc",
+    "contexts/failure.verify.json": "324e98516b066dcd9d8c7844ebab4c3595c3f4c7175f78f28b1bfd14c8cad5b2",
+    "catalogue/H1_data.json": "e32bf68e4b39b3279990cb61fac925e3772196973558d565c94e4736c7f23e79",
+    "catalogue/H1_files.json": "2bc56065b7ac24cca3edc4713f0e7f4b6658bfa52fdcb2dff79fd5b6a12f6e2b",
+    "catalogue/L1_data.json": "b9c5804ead05aa8f38f7086311ce1399f2bbdf2d66ed152bbf46047fa65225b6",
+    "catalogue/L1_files.json": "3853e8a918ada967222fd5c98d4d2f95fe438936abe1afb369df057b52d32398",
+    "catalogue/adoption.json": "584df7a38ee9fa9d57c8eff85c05e0db603d3d5ec91f07a9b33e38030040c239",
+    "catalogue/definition.json": "1b3fecd1dbbf12d198c258aae32e74ec49c853a76c2aec1bfaf66095ce00b73c",
+    "catalogue/official_md5.txt": "78dad17b8ae69cca0d312a2d8a410b38ede8b2954ed68d19a3ae606c948f91ba",
+    "catalogue/plan.json": "5d403361acece6aa4906e29f56fbba41011fdd70d7a0392a6e7e9b472fe5744c"
+  },
+  "report_subdirectory": "a1_calibration_verify_inputs_v1",
+  "digest": "16b4fd199cf7fca051bf20993d84633fb062519771b07294f6eff5bf3bc12f10"
+}

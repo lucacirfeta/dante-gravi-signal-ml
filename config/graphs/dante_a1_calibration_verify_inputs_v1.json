@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "profile_id": "a1-calibration-verify-inputs-v1",
+  "observing_run": "O4a",
+  "detectors": [
+    "H1",
+    "L1"
+  ],
+  "adapter": "a1_calibration_verify_inputs",
+  "stages": [
+    {
+      "name": "INPUT_ACQUIRE",
+      "dependencies": [],
+      "config_refs": [
+        "input_job",
+        "input_worker",
+        "input_cli",
+        "method_worker",
+        "method",
+        "parent_workflow",
+        "copy_worker",
+        "native_reader",
+        "cached_job",
+        "cached_transport",
+        "cached_worker",
+        "cached_cli",
+        "cached_adapter",
+        "adapter_dispatch",
+        "historical_dispatch",
+        "common_cli",
+        "common_engine",
+        "common_entry",
+        "retained_workflow",
+        "verify_job",
+        "verify_worker",
+        "corrected_transport",
+        "verify_cli",
+        "verify_adapter",
+        "verify_dispatch",
+        "verify_common_entry"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root"
+      ],
+      "expected_outputs": [
+        "a1_calibration_selective_context_replay_receipt"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_calibration_verify_inputs.py",
+        "--stage",
+        "verify"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "contract_digest": "5e7a4259a901dda87174733b628700ed6aecd0b254da6f8e281b8e381b0bf9fd"
+}

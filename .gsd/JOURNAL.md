@@ -1,5 +1,21 @@
 # DANTE v6 execution journal
 
+## 2026-10-12 — approved isolated verification recovery08.69
+
+- Author says procedi to technical correction/tests/new full10000 verification,
+  no reacquisition or alteration of failed v4. New readonly report/ledger only.
+- Short HTTP bodies now raise IncompleteRead through the existing bounded native
+  retry/budgets; persistent/proxy routes discard partials. Long bodies, invalid
+  headers/validators/hash/sample/provenance remain fatal. Old source/config exact.
+- 426PRE-runPASS/11warnings/166.50s/actualOS0;36new cases plus390previous.
+  Ruff8/format/parserPASS. Full offline retained10000 integrityPASS/actualOS0/
+  359.8021033s, stderr empty, no HTTP; inventory recorded08-69VERIFICATION.
+- New common plan/adopt-verified launch is next; expected run_exit_statusnull,
+  not a fabricated acquisition exit. Fullcold exactfloat6410000 proof and426
+  postrun still pending. New report verify_v1_20261012, ledger verify_workflow_v1_20261012.
+  Freeze/PIDs/runkey/actualexits kept in durable launcher log once executed.
+- C1 scientific calibration remains separate08.70; no O4b/push/storage changes.
+
 ## 2026-10-12 — v4 full acquisition retained, transport verifier failure
 
 - Scheduled check: supervisor actualWORKER_EXIT_CODE1 at14:34:03.7901772UTC.

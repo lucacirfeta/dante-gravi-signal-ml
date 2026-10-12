@@ -1,5 +1,9 @@
 # 08.68 — Cached C1 input transport preparation
 
+Recovery authorization12October: author approved isolated technical correction
+and NEW full verification-only attempt08.69. All10000 existing v4 contexts are
+read-only inputs; this does NOT change the failed08.68 attempt or its verdict.
+
 ## Terminal observation12October14:38UTC — gate NOT complete
 
 Acquisition produced all10000 contexts+receipts,4470copied+5530new, INPUT-only

@@ -1,4 +1,13 @@
 ## Current Position
+- **2026-10-12 verification-only recovery APPROVED /08.69 ready to freeze**:
+  Isolated truncated-body classification fix, inherited retry/budgets unchanged.
+  ALL10000 v4 contexts remain read-only; full offline integrity PASS/OS0/359.80s,
+  inventorydc14354557f07fea1714e0846b4ec787cdcf418120ad5d86afc53bde018f2902.
+  426PRE-runWSLPASS/11warnings/166.50s/OS0, Ruff8/format/parserPASS.
+  New common adopt-verified ledger/report, no reacquisition; expected executed
+  run_exit_statusnull/verify_exit_status0. Old v4FAIL3123 and all history preserved.
+  Remote proof/postrun/C1science remain OPEN; next scientific plan08.70.
+  Single launch then quiet2h monitoring; actual freeze/PIDs/runkey in durable log.
 - **2026-10-12 v4 acquisition COMPLETE / verifier FAILED; checkpoint**:
   All10000 NPY+receipts (4470copied+5530new); summary INPUT-only PASS,
   SHA2a3c725c0de9bad1865c3a581797655ae85f950b0d1de301be77555685bca396.
