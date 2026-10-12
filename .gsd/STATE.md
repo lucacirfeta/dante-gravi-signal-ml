@@ -1,4 +1,16 @@
 ## Current Position
+- **2026-10-13 C1 preprocessing08.70 FAILED / author checkpoint**:
+  Original excess-power veto rejected member index15 H1 GPS1368981312.0.
+  Exactly15 images+receipts retained (indices0..14); no skip/replacement.
+  Common attempt cbe8332b37a14b10b61684f5f3da538b finished exit1,
+  verifier NOT_RUN at12October20:27:38UTC; no448POSTrun or scientific PASS.
+  Freeze0b8bed54/runkey7d1ba0919ca4608a462eb34ccdce913ff9b924f8635c0e4004688b09e01791f8.
+  All evidence preserved; source/input08.69/reference08.64 remain unchanged.
+  No matching preprocessing controller/supervisor active at check; no signals.
+  reference-a1-nativa-completamento-tecnico PAUSED verified via tool+TOML.
+  C1 scoring08.71 blocked: fixed10000 population cannot be silently reduced or
+  veto relaxed. Author must choose whether to retain blocked C1 or authorize
+  a separately designed calibration contract. No O4b/retry/new tests.
 - **2026-10-12 C1 preprocessing08.70 prepared, real gate OPEN**:
   Official frozen primitives/original veto/all10000 fixed identity+block manifest;
   no scores or thresholds.22newfixturePASS;448PRE-runPASS/11warnings/157.07s/OS0,

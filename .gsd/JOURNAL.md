@@ -1,5 +1,25 @@
 # DANTE v6 execution journal
 
+## 13October2026 — C1 original-veto checkpoint, no retry
+
+- Read-only heartbeat observed supervisor WORKER_EXIT_CODE=1 at
+  12October20:27:38.4045109UTC, STOP_PRESERVE_EVIDENCE. Common attempt
+  cbe8332b37a14b10b61684f5f3da538b finished exit_status1/verifier_verdictNOT_RUN.
+- failure.json and standalone traceback agree: index15 H1 GPS1368981312.0,
+  native veto changed disposition. Original excess_power_veto(clean) raises
+  before Q-transform; this is the approved blocking gate, not transport failure.
+  No physical classification inferred from the veto, no automatic exclusions.
+- Retained15 images+15receipts indices0..14/progress15of10000; failure and
+  population manifest preserved. No summary/verification/verified receipt,
+  controller.lock/partial/tmp or postrun. No matching controller/supervisor
+  found; no process signals, source/config edits or new stage/test execution.
+- Debugger/empirical-validation guided traceback and actual exit inspection;
+  pre-run448PASS remains preparation only. Monitor PAUSED via automation_update
+  and TOML status check, following official OpenAI automation guidance.
+- Documentation checkpoint only. Inputs08.69 and reference08.64 remain verified;
+  preprocessing/calibration/scoring not complete. Author decision required on
+  fixed C1 population/veto contract;08.71 and O4b not launched.
+
 ## 12October2026 — approved C1 preprocessing08.70 prelaunch
 
 - Terminal08.69 inputgate closed first, then separate official C1 preprocessing.
