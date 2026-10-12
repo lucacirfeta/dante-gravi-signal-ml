@@ -1,4 +1,14 @@
 ## Current Position
+- **2026-10-12 C1 preprocessing08.70 prepared, real gate OPEN**:
+  Official frozen primitives/original veto/all10000 fixed identity+block manifest;
+  no scores or thresholds.22newfixturePASS;448PRE-runPASS/11warnings/157.07s/OS0,
+  full offline10000input/reference/integrityPASS/307.30s/OS0/noHTTP, Ruff6/parserPASS.
+  Manifest2a4ae5c202e479965106216cd998628786d1d62e942b909a3d48336e34eafb85.
+  New common CALIBRATION_PREPROCESS run/full local exact verifier then448postrun;
+  freeze/PIDs/runkey/actualexits in durable preprocessing_v1_20261012 log at launch.
+  Source v4/inputproof/reference/historicalattempts untouched; no newacquisition.
+  Continue scorer qualification/calibration08.71 only after this real gate;
+  original veto failure requires author, no reselection. O4b forbidden.
 - **2026-10-12 C1 INPUT gate08.69 COMPLETE**:
   All10000/5000H1+5000L1 independent cold exactfloat64 remote replay PASS;
   actualcommonVERIFY0, ADOPTED_VERIFIED_EXISTING/run_exitnull/verify_exit0.

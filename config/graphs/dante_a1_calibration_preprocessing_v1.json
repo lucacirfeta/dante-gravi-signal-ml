@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "profile_id": "a1-calibration-preprocessing-v1",
+  "observing_run": "O4a",
+  "detectors": [
+    "H1",
+    "L1"
+  ],
+  "adapter": "a1_calibration_preprocessing",
+  "stages": [
+    {
+      "name": "CALIBRATION_PREPROCESS",
+      "dependencies": [],
+      "config_refs": [
+        "preprocessing_job",
+        "preprocessing_worker",
+        "preprocessing_cli",
+        "input_parent",
+        "official_read_helpers",
+        "official_method",
+        "preprocessing_adapter",
+        "preprocessing_router",
+        "common_entry"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root",
+        "external:verified_C1_input_receipt"
+      ],
+      "expected_outputs": [
+        "fresh_C1_native_RGB_receipts_and_all10000_manifest_only"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_calibration_preprocessing.py",
+        "--stage",
+        "verify"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "contract_digest": "193785f628baad6040dcccfd3dcf88e591073e15deb96cb679fb511dc8610422"
+}

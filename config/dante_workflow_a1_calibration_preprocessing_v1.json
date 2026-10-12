@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "workflow_id": "dante-a1-calibration-native-preprocessing-v1",
+  "adapter": "a1_calibration_preprocessing",
+  "graph_profile": {
+    "path": "config/graphs/dante_a1_calibration_preprocessing_v1.json",
+    "sha256": "c2f6a1d33c138bc181515b6752ec22b5d61d1a94c0688d1caef6f15fb0ccac70"
+  },
+  "scientific_configs": {
+    "preprocessing_job": {
+      "path": "config/dante_a1_calibration_preprocessing_v1.json",
+      "sha256": "8dd3e7a05498a42880ecee48766eebc4bc08aa52305adeac3b0dba6f90c33d89"
+    },
+    "preprocessing_worker": {
+      "path": "src/dante_workflow/a1_calibration_preprocessing.py",
+      "sha256": "48532c36b4672f7ce29993a0da6c0c9b69c44d907086df0bc97a8a200f246b75"
+    },
+    "preprocessing_cli": {
+      "path": "scripts/run_dante_a1_calibration_preprocessing.py",
+      "sha256": "f6878ec94215991338bcf2b4f11d91171c716bcafe5839a37a43baa9c1854f4a"
+    },
+    "input_parent": {
+      "path": "config/dante_workflow_a1_calibration_verify_inputs_v1.json",
+      "sha256": "bcd3703124500ab9cf85ac56b4be1fb722b0f4ee65adf059eb5ba4b8d4ca1b19"
+    },
+    "official_read_helpers": {
+      "path": "src/dante_workflow/a1_reference_preprocessing.py",
+      "sha256": "33b9a7382bf6ed777cf7897ebf2af48f41598658f891c10ed9a0fbc621162b71"
+    },
+    "official_method": {
+      "path": "src/dante_workflow/a1_calibration_method.py",
+      "sha256": "a31429b8e30f778dac4aa2ad9f0bf74b78952ba2bfaadfac4c898ef9eb783f8c"
+    },
+    "preprocessing_adapter": {
+      "path": "src/dante_workflow/adapters/a1_calibration_preprocessing.py",
+      "sha256": "9fe88c8d42b49dc72610ec414aae660c907e5691f7b4993352ef15be895d538d"
+    },
+    "preprocessing_router": {
+      "path": "src/dante_workflow/calibration_preprocessing_workflow.py",
+      "sha256": "ca5d92601e7f3aeb56592ede9bb2ddf1acc06a2b6651453a2d87c824bd3c862e"
+    },
+    "common_entry": {
+      "path": "scripts/run_dante_a1_calibration_preprocessing_workflow.py",
+      "sha256": "ccd8ed4ad8027e9b523bcf9f76a4a399d3568226b7dae4cd8ed86755f3c52f70"
+    }
+  },
+  "stages": [
+    {
+      "name": "CALIBRATION_PREPROCESS",
+      "dependencies": [],
+      "config_refs": [
+        "preprocessing_job",
+        "preprocessing_worker",
+        "preprocessing_cli",
+        "input_parent",
+        "official_read_helpers",
+        "official_method",
+        "preprocessing_adapter",
+        "preprocessing_router",
+        "common_entry"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root",
+        "external:verified_C1_input_receipt"
+      ],
+      "expected_outputs": [
+        "fresh_C1_native_RGB_receipts_and_all10000_manifest_only"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_calibration_preprocessing.py",
+        "--stage",
+        "verify"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "policies": {
+    "scientific_configs_read_only": true,
+    "new_run_on_contract_change": true,
+    "resume_requires_identical_contract": true,
+    "preserve_historical_runs": true,
+    "hide_outcomes_until_verified": true,
+    "verified_reports_only": true,
+    "ui_worker_independent": true,
+    "no_discovery_or_realtime_claim": true
+  },
+  "contract_digest": "5f08c86970bc4f6912bcdd6660df2b65c537b9ea0acace98b9051971cc540db9"
+}
