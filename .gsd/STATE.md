@@ -1,4 +1,19 @@
 ## Current Position
+- **2026-10-12 CACHED TRANSPORT APPROVED / preparation08.68**:
+  Two cold small real benchmarks exactfloat64+receipts,1.91–2.28x serialspeedup;
+  network76->50requests. v3 stopped by authorizedSIGINT487 after success;
+  actualWORKER1 observed10:12:44UTC,4470complete/zeroincomplete, no verifiedPASS.
+  New opt-inv4 willcopy4470/acquire5530/independentcoldverifyALL10000.
+  Frozen base/copy/native/method unchanged; no scientific changes or deletions.
+  New25fixtures +old19targeted44PASS; scoped388PRE-runPASS/11warnings/134.73s/OS0;
+  full4470seed/10000parents offlinePASS/98.5196s/OS0, Ruff8/parserPASS.
+  Olddispatch restoredexactly after diagnostic1FAIL; newopt-inrouter, nohashwaiver.
+  Finalworkflow4d95f3d1ff14f941f6647d2a3d148470503773b33fe6f950a006ba2928d4a627.
+  DNS/TLS retryclassification strengthenedwith2fixtures; final390PRE-runPASS/
+  11upstreamwarnings/125.55s/actualOS0, Ruff8/format8/parserPASS.
+  Localfreeze thenonev4commonrun/independentcoldfullverify/390postrun tolaunch.
+  MonitorPAUSED during controlled switch; returntoquiet2h after verified launch.
+  No C1 scientific calibration or O4b PASS; next science remains separately gated.
 - **2026-10-12 CONTROLLED COPY AUTHORIZED / implementation prelaunch**:
   Author explicitly answers yes to fresh attempt reusing validated2281 native
   contexts, acquiring7719 missing and fullfresh exactfloat64 verifyALL10000.

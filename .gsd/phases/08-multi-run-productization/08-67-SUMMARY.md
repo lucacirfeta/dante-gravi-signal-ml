@@ -24,3 +24,11 @@ This is not C1 scientific calibration, generalFPR/null or O4b authorization.
 - Executor/empirical-validation required tests and offline proof beforefreeze;
   caveman-commit limits commit-message noise. OpenAI Docs used for two-hour
   monitor restoration. No scientific output promotion or tolerance/population edit.
+# 2026-10-12 superseding operational checkpoint
+
+Author approved measured cached downloader and controlled new attempt after exact
+benchmark. v3 stopped by authorized SIGINT after benchmark success; actual common
+WORKER_EXIT_CODE1 observed10:12:44UTC, KeyboardInterrupt/no automaticretry.4470
+contexts complete, zero incomplete/lock; original attempt immutable/unverified.
+No run/verifier/postrunPASS for08.67. New08.68 preserves/validates all4470 and
+acquires5530 missing in fresh namespace, with independent cold verifierALL10000.

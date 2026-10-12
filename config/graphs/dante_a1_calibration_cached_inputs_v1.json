@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "profile_id": "a1-calibration-cached-inputs-v1",
+  "observing_run": "O4a",
+  "detectors": [
+    "H1",
+    "L1"
+  ],
+  "adapter": "a1_calibration_cached_inputs",
+  "stages": [
+    {
+      "name": "INPUT_ACQUIRE",
+      "dependencies": [],
+      "config_refs": [
+        "input_job",
+        "input_worker",
+        "input_cli",
+        "method_worker",
+        "method",
+        "parent_workflow",
+        "copy_worker",
+        "native_reader",
+        "cached_job",
+        "cached_transport",
+        "cached_worker",
+        "cached_cli",
+        "cached_adapter",
+        "adapter_dispatch",
+        "historical_dispatch",
+        "common_cli",
+        "common_engine",
+        "common_entry"
+      ],
+      "required_inputs": [
+        "external:repository",
+        "external:raw_root",
+        "external:cache_root"
+      ],
+      "expected_outputs": [
+        "a1_calibration_selective_context_replay_receipt"
+      ],
+      "verifier_command": [
+        "python",
+        "scripts/run_dante_a1_calibration_cached_inputs.py",
+        "--stage",
+        "verify"
+      ],
+      "outcome_visibility": "INFRASTRUCTURE_ONLY",
+      "resumability": "RESTART_SAME_CONTRACT"
+    }
+  ],
+  "contract_digest": "f75cba200afaf49c533e625307209070471705e7d205471c9d14c0e75d3e91f4"
+}

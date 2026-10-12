@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "scope": "ISOLATED_C1_CALIBRATION_NATIVE_INPUTS_ONLY",
+  "automatic_resume": false,
+  "mode": "VALIDATED_COPY_CACHED_NATIVE_NEW_ATTEMPT",
+  "authorization": "author_approved_transport_optimization_and_controlled_switch_2026_10_12",
+  "catalogue_subdirectory": "a1_calibration_cached_inputs_v1/catalogue",
+  "contexts_subdirectory": "a1_calibration_cached_inputs_v1/contexts",
+  "transport_policy": {
+    "cache_scope": "process_local_single_stage_empty_at_start",
+    "capacity": "inherited_transport_cache_bytes",
+    "key": "full_frozen_frame_metadata_and_exact_range",
+    "connection": "persistent_tls_or_standard_proxy_opener",
+    "logical_receipts": "unchanged_frozen_native_reader",
+    "verification": "independent_new_pool_all_contexts_exact_float64",
+    "whole_file_md5_verified": false
+  },
+  "seed": {
+    "root": "/home/atafe/dante_bench/a1_calibration_20261010/inputs_v3_controlled_copy_20261012/a1_calibration_resume_inputs_v1",
+    "count": 4470,
+    "total": 10000,
+    "interrupted_run_key": "5934f84374b536611fc51f640d12b713688b805f6b4dafba6380d29e07d2eadc",
+    "inventory_sha256": "5a85871adf7716db5fc44042fc920700ba34094a902502ed7de2540ceebc5014",
+    "pins": {
+      "catalogue/plan.json": "5d403361acece6aa4906e29f56fbba41011fdd70d7a0392a6e7e9b472fe5744c",
+      "contexts/failure.run.json": "8003ad211cb6d4f63eb2b046c7a0cda3ad026f3a86e7189d67bc220ca973c572",
+      "contexts/progress.run.json": "5ebeb98eaa9604f6a1212a5d336ef279b8a0a71ac9ac90ac3b06418527d88b66"
+    }
+  },
+  "digest": "1920f13e2408d1225454d7aa5e6e494591d1ca8f7a288b9a73dad1c2749b9786"
+}

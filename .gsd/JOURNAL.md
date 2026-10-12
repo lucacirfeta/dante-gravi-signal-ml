@@ -1,5 +1,28 @@
 # DANTE v6 execution journal
 
+## 2026-10-12 — author-approved cached transport and controlled switch
+
+- Prototype outside frozen repo,15fixturePASS; paired eight existingcontexts
+  3502..3509 exactfloat64 bytes/valueSHA/receipt parity. Baseline196.9334s;
+  two cold cached86.5317s/103.1448s, actualOS0,76->50requests/26hits.
+  Benchmark alone is NOT guaranteed production throughput or inputgatePASS.
+- Paused monitorverified, SIGINT exactcontroller487. CommonWORKER1 observed
+  10:12:44UTC, allcontroller/pool/supervisor absent. v3 preserved4470complete,
+  KeyboardInterrupt/noautomaticretry/zeroincomplete. No run/verifier/postrunPASS.
+- New08.68 opt-in cached transport/profile/worker delegates unchanged base
+  andcopy engines. Independent cold process caches perstage, TLS checked,
+  frozenlogicalreceipts andscientificpopulation/order unchanged. Physical
+  accounting separate. Newintegrated23fixturesPASS/5.41s, Ruff6/parserPASS.
+  Initial385PASS/1FAIL olddispatch provenance diagnostic. Restoreold initrawSHA
+  1789e77728acef2f31517f503d9de0ee87330d4968a11e469920ca1a781cab0b unchanged,
+  opt-in scopedrouter delegatesunchanged commonCLI/engine, nohash/guardwaiver.
+  Corrected44targetedPASS/9.24s, scoped388PRE-runPASS/11warnings/134.73s/actualOS0,
+  full4470localinputs+10000parentspreflightOS0/98.5196s/Ruff8+format/parserPASS.
+  No POSTrun orrealstagePASS yet; localfreeze andonev4launch authorized next.
+  FinalDNS/TLS retryclassification fixtures preserveurllib behavior;390final
+  scopedPRE-runPASS/11upstreamwarnings/125.55s/actualOS0, Ruff8/format8/parserPASS.
+  Finalsource/parent/router metadataOS0 bindingworkflow4d95f3d1/same4470seed.
+
 ## 2026-10-12 - author approves controlled copy into fresh C1 attempt
 
 - Explicit yes to2281 saved contexts validation/reuse,7719 missing acquisition,

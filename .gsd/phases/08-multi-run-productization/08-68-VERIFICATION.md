@@ -1,0 +1,83 @@
+# 08.68 verification — transport preparation, NOT completed input gate
+
+## Observed12October2026
+
+- Prototype outside repo:15 offline fixtures PASS/2.57s, real spawned pool included.
+  Integrated new transport+profile:23fixtures PASS/5.41s/actualOS0.
+- Eight already saved contexts3502..3509, original order, exact float64 bytes,
+  array equality/valueSHA and ALL logical receipts equal to preserved receipts.
+  Baseline196.9334s/76requests/79,691,776requestedB; cold repeat1 86.5317s;
+  cold repeat2 103.1448s. Both cached50requests/52,428,800requestedB/26hits.
+  Benchmark actualOS0; stderr empty. About1.91–2.28x on this small serial sample,
+  34.2% fewer network requests/bytes. NOT whole-run speedup or guaranteed ETA.
+- Preliminary prototype invocations failed before HTTP due to selected frame
+  group assertion/receipt filename; logs v1–v3 retained, no scientific stage failure.
+- Controlled v3 stop after benchmark success: SIGINT only exact controller487;
+  supervisor/common/pool gone; durable WORKER_EXIT_CODE1 observed10:12:44UTC.
+  failure KeyboardInterrupt/automatic_retryfalse, no verified result/retry.
+- v3 seed:4470 NPYS/4470receipts, exact prefix, no lock/partial/tmp/extra context
+  files; all preserved. v1/1962 and v2/2281 remain immutable as well.
+- v3 inventorySHA5a85871adf7716db5fc44042fc920700ba34094a902502ed7de2540ceebc5014;
+  planSHA5d403361acece6aa4906e29f56fbba41011fdd70d7a0392a6e7e9b472fe5744c;
+  failureSHA8003ad211cb6d4f63eb2b046c7a0cda3ad026f3a86e7189d67bc220ca973c572;
+  progressSHA5ebeb98eaa9604f6a1212a5d336ef279b8a0a71ac9ac90ac3b06418527d88b66.
+- Current method rawSHA52a3e10fa509f4c84470eb84f25442cc40ca84d776a5a07a05b4d8e6d00dac43;
+  native reader3d89e6fb7dd7f201cd43cae2e578f83c95808897520c735b156ca923ec3d8c22;
+  original inputworker7340675f09f547a2b36e3e2b58872ae0a76d489c9e38dfc90b613b8f3d965b61;
+  copyworker1c3338a2f10779a119c2ae83457150b20cd0afa9d5cb845deccea2387706874d unchanged.
+- Newjob digest1920f13e2408d1225454d7aa5e6e494591d1ca8f7a288b9a73dad1c2749b9786;
+  finalworkflowdigest4d95f3d1ff14f941f6647d2a3d148470503773b33fe6f950a006ba2928d4a627.
+  CachedtransportSHA4872bfb54c4f91e1608b0a6e6cc952dd6b7348fd7d11a5092d0d3db3e8f7d739.
+- First scoped regression385PASS/1FAIL/11warnings/134.76s/actualOS1: old08.67
+  dispatcher hash binding rejected its modification. Ordinary diagnosed source
+  compatibility failure, NOT numerical mismatch or scientific stage failure.
+  Historical dispatcher restored byte-identically SHA1789e77728acef2f31517f503d9de0ee87330d4968a11e469920ca1a781cab0b.
+  New explicit entry uses scoped router, delegates unchanged commonCLI/engine,
+  restores routing even on error; no oldcontract/hash edits or waiver.44targeted
+  fixturePASS/9.24s after fix, including old19+new25.
+- Ruff8new Python files+format and PowerShell parser PASS. Scoped pre-run/full offline
+  preflight observations recorded below when terminal exits are actually observed.
+
+## Integrity semantics
+
+Final offline preflight after router isolation: actualOS0,
+PASS_OFFLINE_CACHED_TRANSPORT_SEED_PARENT_PREFLIGHT_ONLY, all4470 full local
+dtype/grid/finite/value/file/receipt/transport hashes and10000/reference binding;
+98.5196s, adoptionsealc6f533a2e2b18f0fc0e355af68186f08b128ec6d99b02a4027aeeeaa30beddfa.
+Ext4free773780426752B. No HTTP or scientific score; not input verificationPASS.
+Durable preparation outputs under E:\dante_cache\dante_workflow\a1_calibration_20261010\cached_preparation_20261012,
+benchmark under transport_probe_20261012. Initial failed regression logs retained;
+corrected regression uses prerun.v2 stdout/stderr, not overwritten original.
+
+Cache starts empty in a distinct worker pool for acquisition AND verification.
+Verifier independently fetches all required UNIQUE partial ranges, then applies
+unchanged exact context comparison to EVERY identity, including adopted contexts.
+It may reuse its OWN freshly downloaded blocks between overlapping windows;
+it never reads acquisition cache. Logical frozen receipt `transferred_bytes` counts
+per-context range bytes, NOT physical downloaded bytes after cross-window reuse.
+Physical counts have separate infrastructure event NATIVE_CACHE_PHYSICAL_ACCOUNTING.
+No full-file MD5 claim, network budget/206/range/grid/source checks remain enforced.
+One TLS connection per worker; certificates and hostname verified, redirects
+refused, no implicit reconnect retry, original bounded retry policy owns failures.
+
+## Gate remains OPEN
+
+Corrected scoped PRE-run regression:388PASS/11upstreamwarnings/134.73s/actualOS0,
+prerun.v2 stdout/stderr; no postrun claim. Ruff8/format8/parser PASS. The prior
+385PASS/1FAIL source-compatibility diagnostic is preserved, not relabeled PASS.
+
+No actual v4 run/verify/postrun exit or full inputPASS observed during preparation.
+10000 full exact independent remote replay,4470copied+5530new, sources/parents,
+zero incomplete and390actualPOSTrun are required. No calibration/score/FPR proof.
+Legacy whole-checkout git-attributes allowlist failure remains historical/open;
+this scoped suite does not repair or certify that legacy gate.
+
+Final transport compatibility strengthening maps DNS/TLS OSErrors to urllib
+URLError, preserving frozen retry classification (TLS nonretryable, DNS bounded).
+Two extra fixtures; full390 pre-run rerun after this final small operational edit.
+Final390PRE-runPASS/11upstreamwarnings/125.55s/actualOS0 observed, logsprerun.v3
+stdout/stderr. Ruff8/format8/parser PASS. Prior388PASS and385/1 diagnostic logs
+remain separate and preserved. No test process remains active beforefreeze.
+Fullseed4470 proof above is unchanged; subsequent finalsource/parent/router-only
+preflight actualOS0/PASS_FINAL_SOURCE_PARENT_BINDING_METADATA_ONLY binds final
+workflow4d95f3d1/4470seed/all10000. Not a second fullseed or scientific replay.
