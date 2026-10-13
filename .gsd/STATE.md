@@ -1,4 +1,13 @@
 ## Current Position
+- **2026-10-13 veto-only diagnostic08.71 VERIFIED / author decision**:
+  Actualrun0 at04:10UTC, verify0 at09:41UTC,110POSTrunPASS/11warnings/38.79s/OS0.
+  All10000 receipts5000H1+5000L1, exact fresh local replay/original manifest.
+  Veto=true286H1+211L1; full identities docs/DANTE_C1_VETO_DIAGNOSTIC_REJECTED_2026-10-13.md.
+  Zero failure/partial/tmp/lock; no diagnostic/test/supervisor processes active.
+  reference-a1-nativa-completamento-tecnico PAUSED verified tool+TOML.
+  Original08.70FAILED preserved; C1 scientific contract remains BLOCKED.
+  No exclusion/reselection/block/veto change or score/calibration/O4b authorized.
+  Await author: retain blocked C1 or authorize preparation of a distinct contract.
 - **2026-10-13 all10000 veto-only diagnostic08.71 APPROVED / prepared**:
   Author procedi after explicit no score/exclusion/threshold-change proposal.
   New isolated worker uses same whitening/crop/veto only; no Q/RGB/score.

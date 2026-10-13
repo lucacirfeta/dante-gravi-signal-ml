@@ -1,5 +1,25 @@
 # DANTE v6 execution journal
 
+## 13October2026 — veto-only diagnostic08.71 verified, stop before C1 decision
+
+- Observed durableRUN_EXIT_CODE=0 at04:10:12.3335932UTC;
+  VERIFY_EXIT_CODE=0 at09:41:20.7109541UTC. Both complete/verified diagnostic-only
+  statuses, all10000 sealed receipts5000H1+5000L1 and exact fresh local replay.
+-286H1+211L1 veto=true,497 total; all original members retained. Read-only
+  terminal metadata audit PASS for bindings/manifest/indices/counts, no incomplete
+  or failure/lock. Frozen worker/script exact; no active diagnostic/pytest/supervisor.
+- Actual postrun stdout:110 passed,11warnings in38.79s, stderr0B;
+  POSTRUN_TESTS_EXIT_CODE=0 at09:42:02.6096456UTC. No test/stage repeated.
+- Updated08.71PLAN/SUMMARY/VERIFICATION and state; all497 rejected identities
+  transcribed to docs/DANTE_C1_VETO_DIAGNOSTIC_REJECTED_2026-10-13.md.
+  Empirical-validation/executor used terminal evidence, not preparation as proof.
+- OpenAI Docs checked scheduled-task management; paused monitor using app tool,
+  PAUSED verified by tool and persisted TOML. No process signals/storage changes.
+  Local documentation-only closure; no push or scientific source/config mutation.
+- C1 remains BLOCKED after immutable08.70failure/15outputs. No physical labels,
+  automatic exclusions, replacement, revised blocks/veto, score/calibration/O4b.
+  Task3 author decision required before any distinct C1 contract is prepared.
+
 ## 13October2026 — approved all10000 C1 veto-only diagnostic08.71 preparation
 
 - Author explicitly approved proposed diagnostic. Separate opt-in worker, no
