@@ -89,6 +89,101 @@ astrophysical search.
 
 \maketitle
 
+\section*{Revision note (v3; December 2026)}
+
+\noindent\textit{This note supersedes the O4a numbers in the abstract and in
+Secs.~\ref{sec:methods}--\ref{sec:results} wherever the two differ.  The body
+of the article is otherwise unchanged from v2.}
+
+After v2 was posted, an identity-preserving replay audit and a
+provenance-locked reconstruction of the O4a chain
+\cite{dante_pipeline_v3,dante_zenodo_381} identified defects in the historical
+chain from which every O4a number below was derived.  (i) Each 32\,s window is
+meant to be whitened with 4\,s of strain context on both sides.  For 169 of the
+10,429 candidate windows the 40\,s interval crossed an HDF5 file boundary and
+the historical path supplied 4\,s of left context and none on the right; 246
+of the 39,971 windows that calibrate the per-session primary thresholds had
+the same file-edge truncation.  (ii) The ledger of 1,294 windows used to build
+the O4a native index does not record detector identity, and its builder
+accepted windows within 4\,s of a file edge without checking the effective
+padding.  The statement in Sec.~\ref{sec:data} that these segments are
+``balanced across H1 and L1'' cannot be verified from the retained artefacts
+and is withdrawn.
+
+The reconstruction stitches context across files, excludes any window with
+non-finite target or context samples, recomputes the primary calibrations on
+the same frozen identities, repeats the primary scan, rebuilds the $K=1216$
+native index from a detector-aware cohort (647 H1 and 647 L1 clean windows,
+frozen before any native score was computed), and recalibrates the
+detector-specific thresholds on 5,000 new windows per detector with the same
+block bootstrap ($b=17$, $B=10^6$).  No threshold was adjusted after
+inspection of outcomes.  Table~\ref{tab:revnote} compares the result with the
+values in the text.
+
+\begin{table}[t]
+\caption{Historical values reported in this article and their
+counterparts in the corrected reconstruction.  Threshold rows give
+$P_{99}$ and $[\tau_{\rm lo},\tau_{\rm hi}]$.}
+\label{tab:revnote}
+\begin{ruledtabular}
+\begin{tabular}{lcc}
+Quantity & Historical & Corrected\\
+\hline
+Candidates & 10,429 & 10,942\\
+\robust & 6,365 & 5,406\\
+\ambiguous & 1,275 & 2,344\\
+\background & 2,789 & 3,192\\
+H1 threshold & 0.162 [0.130, 0.204] & 0.212 [0.151, 0.357]\\
+L1 threshold & 0.176 [0.150, 0.220] & 0.220 [0.159, 0.403]\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+The two catalogues share 10,022 detector--GPS identities; 407 are
+historical-only and 920 corrected-only.  Among the shared identities 1,626
+(16.2\%) change disposition: 1,295 \robust$\to$\ambiguous, 308
+\ambiguous$\to$\background, 21 \robust$\to$\background, and 2
+\background$\to$\ambiguous.  A controlled replay that restores the missing
+context while keeping the historical index and thresholds changes 120
+dispositions; only these are attributable to the padding defect alone.  The
+remaining churn cannot be decomposed causally because index and thresholds
+were rebuilt together.
+
+The physical follow-up was redesigned in the reconstruction rather than
+repeated, so its counts are not comparable with
+Secs.~\ref{sec:physical-nulls} and~\ref{sec:physical}.  Coincidence is now
+seeded on \robust\ (primary) and \ambiguous\ (separate diagnostic) candidates,
+localized to the native Top-$k$ patch columns, and thresholded at the $P_{99}$
+of per-event time-shift maxima pooled within each seed class; \background\
+candidates are not measured.  Nine of 4,109 measured \robust\ seeds and 56 of
+1,700 measured \ambiguous\ seeds exceed their thresholds (1,297 and 644 seeds
+lack usable partner data).  None of the 13 historical exceedances is among
+them, although 5,332 identities were measured in both analyses.  As before, a
+single on-source value is compared with pooled per-event maxima, so neither
+count is a tail-count test or carries a $p$-value.  The 65 exceedances were
+followed up with the same two-null PEM calibration: 3 of the 9 \robust\ and 3
+of the 56 \ambiguous\ targets exceed the quiet zero-lag threshold that defines
+the confirmed endpoint, 1 and 9 exceed only the time-shift threshold, and 5
+and 44 exceed neither.  Because this follow-up has no
+\background\ arm it does not test class enrichment; the Fisher result in
+Sec.~\ref{sec:physical} describes only the historical 141-event cohort, which
+shares one detector--GPS identity with the corrected targets.  The L1
+candidate of Sec.~\ref{sec:singleton} remains \robust\ in the corrected chain
+(score 0.612, $\tau_{\rm hi}=0.403$), has no corrected coincidence
+exceedance, and is still unclassified.
+
+The catalogue-overlap null, the sensitivity, whitening-context, absorption and
+blind-region studies, the O3b--O4a controls, and the compact-binary injections
+have not been repeated on the corrected chain.  They should be read as
+properties of the historical chain.
+
+The qualitative conclusions are unchanged: statistical disposition depends on
+the representation and calibration populations, DSD survival is not a
+physical classification, and no new glitch class or astrophysical claim is
+supported.  The first of these is reinforced, since rebuilding one index and
+its calibration moved about one shared disposition in six.  A revision that derives
+all results from the corrected chain is in preparation.
+
 \section{Introduction}
 \label{sec:introduction}
 
@@ -350,6 +445,7 @@ the global conclusion is stable but individual boundary labels retain a
 block-model dependence.
 
 \subsection{Physical and catalogue nulls}
+\label{sec:physical-nulls}
 
 Cross-detector coincidence is evaluated in whitened strain, not in embedding
 space.  We maximize the normalized H1--L1 cross-correlation over the
@@ -609,6 +705,7 @@ region is at low Q, not uniformly above the representation boundary.}
 \end{figure}
 
 \subsection{Physical controls}
+\label{sec:physical}
 
 The PEM experiment uses a fixed measured cohort of 141 events originally
 selected by spacing over score rank within the already coherent Q64/Q64
@@ -637,6 +734,7 @@ smaller coherent classes.}
 \end{figure}
 
 \subsection{Reassessment of the preceding singleton}
+\label{sec:singleton}
 
 The L1 entry at catalogue GPS 1382955228 labels the padded historical crop;
 the interval actually scored is GPS 1382955232--1382955264.  The coherent
