@@ -33,3 +33,33 @@ R_emb = distanza coseno mediana tra patch DINOv2 (A: 4 kHz GWOSC; B: 16 kHz deci
 - Nessun indice VQ ne' soglie: nessuna affermazione su score MIL o disposizioni.
 - 30 finestre scelte con regola fissa, non selezionate per contenere glitch forti ad alta frequenza.
 - La catena e' stata eseguita su CPU in Linux; le differenze numeriche con la macchina di produzione non sono misurate.
+
+## Verifica sugli score MIL (addendum, criteri in `PROTOCOL.md`)
+
+Indice nativo O4a corretto (K=1216), k=68, soglie corrette per rivelatore. Script: `score_check.py`; dati: `score_per_window.csv`, `score_summary.json`.
+
+### Validazione della catena usata qui (CPU, pesi timm/HF) contro la produzione
+
+| Rivelatore | GPS | Classe | Score di produzione | Score ricalcolato | Differenza | SHA-256 immagine |
+|---|---|---|---|---|---|---|
+| H1 | 1368980224 | BACKGROUND | 0.1237595 | 0.1237593 | 1.7e-07 | identico |
+| H1 | 1368982976 | BACKGROUND | 0.1121782 | 0.1121779 | 3.0e-07 | identico |
+| H1 | 1368986080 | AMBIGUOUS | 0.3539649 | 0.3539650 | 8.9e-08 | identico |
+| L1 | 1368980160 | BACKGROUND | 0.0886560 | 0.0886561 | 8.9e-08 | identico |
+| L1 | 1368980224 | ROBUST | 0.4074727 | 0.4074727 | 3.0e-08 | identico |
+| L1 | 1368981888 | ROBUST | 0.4362201 | 0.4362204 | 3.3e-07 | identico |
+
+Differenza massima 3.3e-07 (limite fissato 1e-3): la catena e' validata per questo scopo.
+
+### O4b: prodotto a 4 kHz (A) contro 16 kHz decimato (B)
+
+| Rivelatore | Finestre | max \|sA-sB\| (limite 1e-3) | mediana \|sA-sB\| | mediana tra finestre di rumore | Cambi di lato rispetto alle soglie | max tra due decimatori |
+|---|---|---|---|---|---|---|
+| H1 | 15 | 5.3e-05 | 1.9e-05 | 5.9e-03 | 0 | 1.1e-03 |
+| L1 | 15 | 4.0e-05 | 1.1e-05 | 8.7e-03 | 0 | 5.9e-04 |
+
+Esito secondo la regola fissata: NEGLIGIBLE in entrambi i rivelatori.
+
+Gli score O4b sono calcolati contro la reference O4a solo per misurare la differenza A-B: non sono disposizioni O4b.
+
+Questo addendum supera i primi due limiti elencati sopra (pesi non verificati, assenza di indice e soglie).
