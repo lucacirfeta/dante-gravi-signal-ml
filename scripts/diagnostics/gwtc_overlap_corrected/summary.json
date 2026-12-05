@@ -1,0 +1,88 @@
+{
+ "events": 135,
+ "observed": {
+  "covered_any": 131,
+  "covered_both": 112,
+  "overlap_any": 3,
+  "overlap_both": 0
+ },
+ "null": {
+  "method": "common-offset circular shifts of complete catalogue",
+  "n_shifts": 10000,
+  "seed": 42,
+  "minimum_shift_s": 86400.0,
+  "run_bounds_gps": [
+   1368975618.0,
+   1389456018.0
+  ],
+  "overlap_any": {
+   "observed": 3,
+   "null_mean": 2.2845,
+   "null_std": 1.4909668166008325,
+   "null_median": 2.0,
+   "null_interval_95": [
+    0.0,
+    6.0
+   ],
+   "empirical_p_ge_observed": 0.39906009399060094
+  },
+  "overlap_both": {
+   "observed": 0,
+   "null_mean": 0.0148,
+   "null_std": 0.12158305080817959,
+   "null_median": 0.0,
+   "null_interval_95": [
+    0.0,
+    0.0
+   ],
+   "empirical_p_ge_observed": 1.0
+  }
+ },
+ "candidate_fraction_of_windows": {
+  "H1": 0.011757613802242915,
+  "L1": 0.015182682664363154
+ },
+ "covered_event_windows": {
+  "H1": 127,
+  "L1": 116
+ },
+ "event_windows_that_are_candidates": {
+  "H1": 3,
+  "L1": 0
+ },
+ "primary_percentile_of_event_windows": {
+  "H1": {
+   "25": 24.13075861519223,
+   "50": 53.31480014547556,
+   "75": 76.69264800394578
+  },
+  "L1": {
+   "25": 24.22360172665803,
+   "50": 44.70838854197931,
+   "75": 74.10092262493015
+  }
+ },
+ "coverage_days": {
+  "H1": 148.6822222222222,
+  "L1": 151.7811111111111
+ },
+ "historical_published": {
+  "observed": {
+   "covered_any": 131,
+   "covered_both": 118,
+   "overlap_any": 2,
+   "overlap_both": 0
+  },
+  "overlap_any": {
+   "observed": 2,
+   "null_mean": 2.1899,
+   "null_std": 1.466510502964616,
+   "null_median": 2.0,
+   "null_interval_95": [
+    0.0,
+    5.0
+   ],
+   "empirical_p_ge_observed": 0.6508349165083491
+  }
+ }
+}
