@@ -1,4 +1,10 @@
 ## Current Position
+- **2026-12-06 author decision: 16 kHz path PAUSED, O4b at 4096 Hz**:
+  Author "Sì" in chat after docs/DANTE_O4B_DECIMATION_CHECK_2026-12-05.md (30 O4b windows,
+  max |dscore| 5.3e-05 H1 / 4.0e-05 L1, no threshold-side change). A1 reference and blocked C1
+  calibration at 16 kHz are paused, evidence untouched; A2 at 4096 Hz with the corrected O4a
+  index becomes the first O4b experiment. No O4b population, budget or statistic is approved yet.
+  Record: docs/DANTE_O4B_4K_DECISION_2026-12-06.md. No code, config or threshold change.
 - **2026-10-13 veto-only diagnostic08.71 VERIFIED / author decision**:
   Actualrun0 at04:10UTC, verify0 at09:41UTC,110POSTrunPASS/11warnings/38.79s/OS0.
   All10000 receipts5000H1+5000L1, exact fresh local replay/original manifest.
