@@ -1,5 +1,7 @@
 # Injection efficiency at matched support: energy baseline on the A1 endpoints vs DANTE multiscale A1
 
+> Follow-up with integrated-energy statistics: `docs/DANTE_O4A_INJECTION_EFFICIENCY_INTEGRATED_2026-12-06.md`.
+
 Date: 2026-12-06. Diagnostic only: no pipeline code, config or threshold was changed. DANTE outcomes are read from the stored
 A1 held-out run; only the baseline was computed. Protocol: `PROTOCOL.md`, written before any short-scale baseline value.
 This replaces, for the like-for-like question, the first comparison (`docs/DANTE_O4A_INJECTION_EFFICIENCY_BASELINE_2026-12-06.md`), whose baseline
