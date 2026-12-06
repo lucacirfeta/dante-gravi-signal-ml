@@ -1,5 +1,8 @@
 # Injection efficiency on the A1 held-out trials: excess-power baseline vs DANTE
 
+> Follow-up at matched support: `docs/DANTE_O4A_INJECTION_EFFICIENCY_MATCHED_2026-12-06.md`. Read that one for the
+> question "does the embedding add sensitivity over energy"; this document stands for the gate, the 32 s results and section 5.
+
 Date: 2026-12-06. Diagnostic only: no pipeline code, config or threshold was changed. DANTE outcomes are read from the stored
 A1 held-out run; only the baseline was computed. Protocol: `PROTOCOL.md`, written before any baseline value on these windows.
 
