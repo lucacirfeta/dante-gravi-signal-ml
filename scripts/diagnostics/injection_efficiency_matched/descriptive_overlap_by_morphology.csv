@@ -1,0 +1,17 @@
+detector,morphology,n,baseline,a1,both,baseline_only,a1_only,either
+H1,Blip,600,440,372,369,71,3,443
+H1,HarmonicComb,240,0,6,0,0,6,6
+H1,KoiFish,240,133,126,116,17,10,143
+H1,NarrowChirp,600,234,344,229,5,115,349
+H1,NoiseBlob,600,12,0,0,12,0,12
+H1,ScatteredLight,600,163,270,158,5,112,275
+H1,WallOfLines,240,0,0,0,0,0,0
+H1,Whistle,600,126,257,119,7,138,264
+L1,Blip,600,473,365,365,108,0,473
+L1,HarmonicComb,240,0,0,0,0,0,0
+L1,KoiFish,240,146,129,123,23,6,152
+L1,NarrowChirp,600,245,334,241,4,93,338
+L1,NoiseBlob,600,13,6,6,7,0,13
+L1,ScatteredLight,600,230,235,207,23,28,258
+L1,WallOfLines,240,0,0,0,0,0,0
+L1,Whistle,600,149,251,147,2,104,253
