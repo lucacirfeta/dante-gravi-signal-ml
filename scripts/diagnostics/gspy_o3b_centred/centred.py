@@ -4,7 +4,7 @@ with the frozen O4a references (native index and short-scale indices) and three 
 Usage:
   python centred.py validate REPO ASSETS OUT N   gate on O4a: N joint-null calibration windows per detector, five native scores against the stored ones
   python centred.py run      REPO ASSETS OUT LIST  score a frozen list (jsonl with run, detector, gps_start on the 1/4096 s grid); resumable;
-                                                 TIME_BUDGET_S, NPROC, FETCHERS, MAX_PENDING as in scripts/diagnostics/o4b_a2/o4b_a2.py
+                                                 TIME_BUDGET_S, NPROC, FETCHERS, MAX_PENDING as in scripts/diagnostics/o4b_a2/o4b_a2.py; JOB_SIZE and DRAIN_ON_BUDGET for chunked execution
 ASSETS: patch_compressed_index_o4a_q4-64_detector_aware_v1.npz, {H1,L1}_short_scale_{0.5,1,2,4}s_index.npz and, for validate,
 joint_null.jsonl and calib_cohort.jsonl of the A1 joint null.
 """
@@ -122,10 +122,11 @@ if __name__ == "__main__":
                 if not r["error"]: done.add((r["detector"], float(r["gps_start"])))
             with open(res_path + ".tmp", "w") as fh: fh.writelines(good)
             os.replace(res_path + ".tmp", res_path)
+        JS = int(os.environ.get("JOB_SIZE", "4"))   # windows per job: execution only, the per-window computation does not depend on it
         groups = {}
         for w in wins:
             if (w["detector"], float(w["gps_start"])) not in done: groups.setdefault((w["run"], w["detector"], file_of(w["gps_start"])), []).append(w)
-        jobs = [(hashlib.sha1(f"{time.time_ns()}|{r}|{d}|{f}|{i}".encode()).hexdigest()[:16], r, d, v[i:i + 4]) for (r, d, f), v in sorted(groups.items(), key=lambda kv: hashlib.sha256(str(kv[0]).encode()).hexdigest()) for i in range(0, len(v), 4)]
+        jobs = [(hashlib.sha1(f"{time.time_ns()}|{r}|{d}|{f}|{i}".encode()).hexdigest()[:16], r, d, v[i:i + JS]) for (r, d, f), v in sorted(groups.items(), key=lambda kv: hashlib.sha256(str(kv[0]).encode()).hexdigest()) for i in range(0, len(v), JS)]
         print("windows", sum(len(j[3]) for j in jobs), "jobs", len(jobs), "already done", len(done), flush=True); n = 0
         sem = threading.Semaphore(int(os.environ.get("MAX_PENDING", "10"))); pending = []; stop = False
         with Pool(int(os.environ.get("FETCHERS", "4"))) as io, Pool(int(os.environ.get("NPROC", "2")), initializer=init) as pool, open(res_path, "a") as fh:
@@ -141,6 +142,8 @@ if __name__ == "__main__":
                 while not sem.acquire(timeout=0.2): n += drain(False)
                 pending.append(pool.apply_async(work, (item,))); n += drain(False)
                 if BUDGET and time.time() - t0 > BUDGET: stop = True; break
-            if stop:
+            if stop and os.environ.get("DRAIN_ON_BUDGET"):   # stop feeding, let the jobs already submitted finish
+                io.terminate(); n += drain(True); print("budget reached, drained", n, round(time.time() - t0), "s", flush=True)
+            elif stop:
                 n += drain(False); print("budget reached", n, round(time.time() - t0), "s", flush=True); io.terminate(); pool.terminate()
             else: n += drain(True); print("finished", n, round(time.time() - t0), "s", flush=True)
