@@ -123,11 +123,58 @@ published after the fact. H1 conclusions hold in the presence of continuous-wave
 - A second cloud share never started because of a mistake in its launcher; those windows were scored on the PC. Rows computed
   twice were used only for the cross-machine check.
 
+## 9. Exploratory follow-up of E4 (2026-12-07, after unblinding; `explore_segments.py`)
+
+**The premise of E4 was not supported by its source.** arXiv:2608.12193 describes glitches witnessed in the pre-stabilized
+laser channels that were "often sufficiently severe to cause the interferometer to lose lock". It does not report an excess of
+glitches in the strain during observing time. The prediction "more flagged windows in H1" was an inference of mine, not a
+documented fact. E4 stays reported as `NOT_CONFIRMED`; it was not a valid positive control for a strain-window detector.
+
+**The period is real and visible in public metadata, as lock losses.** DATA-segment statistics of O4b:
+
+| detector | period | live days | duty cycle | segment ends per live day | median segment (h) |
+|---|---|---|---|---|---|
+| H1 | start to 12 Jul 2024 | 56.3 | 0.60 | 6.1 | 2.1 |
+| H1 | 24 Aug to 13 Sep | 12.2 | 0.61 | 6.3 | 2.0 |
+| H1 | 13 Sep to 23 Oct (first laser) | 22.8 | 0.57 | 8.4 | 2.0 |
+| H1 | 29 Oct to 22 Nov (O3 spare) | 6.3 | 0.26 | 13.4 | 1.2 |
+| H1 | 22 Nov to 28 Jan 2025 | 43.9 | 0.65 | 5.5 | 2.5 |
+| L1 | 24 Aug to 13 Sep | 14.4 | 0.72 | 3.7 | 2.6 |
+| L1 | 13 Sep to 23 Oct | 21.8 | 0.55 | 3.7 | 2.1 |
+| L1 | 29 Oct to 22 Nov | 16.2 | 0.68 | 3.9 | 2.4 |
+| L1 | 22 Nov to 28 Jan 2025 | 47.4 | 0.70 | 3.5 | 2.9 |
+
+In H1 the rate of segment ends rises from about 6 to 8.4 and then 13.4 per live day and returns to 5.5 after the second
+replacement; L1 shows no such pattern in the same dates.
+
+**Inside the observing segments there is no excess, even just before a segment ends.** Windows above the frozen native P99:
+
+| run, detector | less than 5 min before the segment end | 5 to 30 min | more than 30 min |
+|---|---|---|---|
+| O4b, H1 | 3 of 170 | 9 of 759 | 69 of 4,111 |
+| O4a, H1 | 0 of 86 | 7 of 384 | 56 of 4,570 |
+| O4b, L1 | 7 of 114 | 14 of 404 | 125 of 4,522 |
+| O4a, L1 | 8 of 50 | 18 of 261 | 124 of 4,729 |
+
+In H1 stratum E2 alone: 1 of 62 in the last 5 minutes. L1, in both runs, has more flagged windows shortly before a segment
+ends (16% and 6% against 2.6-2.8%); numbers are small and this was not a planned comparison.
+
+**Second replacement phase.** Splitting E2 at the first replacement: H1 29 Oct to 22 Nov has 7 flagged of 308 (2.3%) against
+26 of 1,680 (1.5%) in E1; too few windows to resolve, and that phase has only 6.3 live days.
+
+**Where the L1 bulk shift sits.** L1 windows above the O4a-arm 90th percentile of peak energy: 191 of 1,680 before 13
+September, 251 of 1,092 up to 23 October, 299 of 588 between 29 October and 22 November (median peak energy 52 against 19-23),
+521 of 1,680 afterwards. The largest change follows the L1 interruption of 11-29 October 2024 reported in arXiv:2608.23477.
+
+**Consequence for the benchmark.** A positive control on real data needs a population documented as strain glitches with
+public times. Gravity Spy provides that for O1-O3b (GPS time, SNR, class); nothing equivalent was found for O4. Time to the
+end of the observing segment is a public covariate worth reporting for every method.
+
 ## Files
 
 In `scripts/diagnostics/o4b_a2/`: `PROTOCOL.md`, `make_windows.py`, `o4b_a2.py`, `analyze_a2.py`, `windows_O4a.jsonl`, `windows_O4b.jsonl`,
 `windows_summary.json`, metadata snapshots, `o4a_native_calibration_scores.csv`, `o4a_prior_use_windows.csv`,
-`validation_o4a.json`, `cross_machine_check.json`, `summary.json`, `scores.jsonl.gz` (one row per window: native score, image
+`validation_o4a.json`, `cross_machine_check.json`, `summary.json`, `explore_segments.py` with its two `exploratory_*.csv`, `scores.jsonl.gz` (one row per window: native score, image
 and raw-context hashes, three energy statistics, machine).
 Not in the repository: the patch-energy grids (20,160 x 1,369, float32), stored in
 `E:\dante_cache\dante_light\o4b_a2_20261207\`.
