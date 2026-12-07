@@ -1,0 +1,39 @@
+{
+ "schema_version": 1,
+ "contract_id": "dante-benchmark-pca-entry-v1",
+ "status": "FROZEN_BEFORE_ANY_PCA_SCORE_IS_COMPUTED",
+ "question": "Where does a linear model learned on quiet windows (PCA reconstruction error of the stored patch-energy grids) fall, on the two O3b arms, between the DANTE scores and the peak of the energy map?",
+ "role": "third benchmark entry, descriptive: no confirmatory hypothesis",
+ "inputs": {
+  "arm_32s": "scores and 37 x 37 patch-energy grids of scripts/diagnostics/gspy_o3b_control (one grid per window)",
+  "arm_centred": "scores and grids of scripts/diagnostics/gspy_o3b_centred (five grids per window: primary_32, 0.5, 1, 2, 4)",
+  "no_new_data": "no strain is read; the grids were stored by the frozen runners of the two arms"
+ },
+ "method": {
+  "feature": "x = log(max(grid, floor)), 1,369 values per grid",
+  "floor": 1e-06,
+  "standardisation": "per feature, mean and standard deviation of the training windows (standard deviation floored at 1e-6)",
+  "model": "principal components of the standardised training matrix (singular value decomposition), per detector and, in the centred arm, per endpoint",
+  "components_rule": "smallest k whose cumulative explained variance on the training windows reaches explained_variance, clipped to [k_min, k_max]",
+  "explained_variance": 0.9,
+  "k_min": 2,
+  "k_max": 64,
+  "score": "mean squared residual of the standardised feature vector after projection on the k components",
+  "sensitivity_k": [8, 32],
+  "sensitivity_note": "the recall table is repeated with fixed k = 8 and k = 32; descriptive, never used to choose"
+ },
+ "training_and_cross_fitting": {
+  "folds": 5,
+  "fold_rule": "by 4096 s file: int(sha256(seed|pca-fold|detector|file_start)[:8], 16) % folds",
+  "seed": 20261207,
+  "arm_32s": "training windows = catalogue-quiet background windows. A quiet window is scored by the model fitted on the quiet windows of the other four folds; every other window (non-quiet background, positives) by the model fitted on all quiet windows",
+  "arm_centred": "training windows = calibration quiet windows. A calibration window is scored by the model of the other four folds; held-out quiet windows and positives by the model fitted on all calibration windows",
+  "reason": "a window never contributes to the model that scores it, so the threshold is not taken from in-sample reconstruction errors"
+ },
+ "decision": {
+  "arm_32s": "threshold = 99th percentile of the cross-fitted scores of the quiet background windows, as for the other methods in config/dante_gspy_o3b_control_v1.json",
+  "arm_centred": "per-endpoint empirical tail probabilities against the cross-fitted calibration scores, joint statistic and 99th percentile with joint_surprise and raw_block_bootstrap_p99, as in config/dante_gspy_o3b_centred_v1.json; rate check on the held-out quiet windows"
+ },
+ "comparisons": [["native", "pca"], ["peak", "pca"]],
+ "multiple_testing": "exact McNemar per cell; Holm over the cells of an arm, separately for each comparison; alpha 0.05"
+}
