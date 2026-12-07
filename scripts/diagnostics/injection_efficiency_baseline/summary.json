@@ -1,0 +1,84 @@
+{
+ "gate": {
+  "raw_ok": {
+   "true": 13720,
+   "false": 0
+  },
+  "unit_ok": {
+   "true": 7440,
+   "false": 0
+  },
+  "scaled_ok": {
+   "true": 7440,
+   "false": 0
+  },
+  "injected_ok": {
+   "true": 7440,
+   "false": 0
+  },
+  "errors": 0,
+  "rows": {
+   "trial": 7440,
+   "calib": 4000,
+   "cohort": 2280
+  }
+ },
+ "complete_and_gate_pass": true,
+ "thresholds": {
+  "H1": {
+   "p99": 443.9941296386717,
+   "ci95": [
+    165.9514617919922,
+    1897.677490234375
+   ],
+   "n": 2000,
+   "blocks": 173,
+   "median": 29.400086402893066
+  },
+  "L1": {
+   "p99": 5338.121166992176,
+   "ci95": [
+    337.8972336883592,
+    10063.44140625
+   ],
+   "n": 2000,
+   "blocks": 173,
+   "median": 18.739233016967773
+  }
+ },
+ "clean_false_positives": {
+  "H1": {
+   "n": 1140,
+   "baseline": 12,
+   "a1": 12,
+   "single32": 10,
+   "mcnemar_p_baseline_vs_a1": 1.0
+  },
+  "L1": {
+   "n": 1140,
+   "baseline": 8,
+   "a1": 10,
+   "single32": 15,
+   "mcnemar_p_baseline_vs_a1": 0.6875
+  }
+ },
+ "reading_rule": {
+  "H1|Blip": "DANTE_ADDS_SENSITIVITY",
+  "H1|HarmonicComb": "NOT_RESOLVED",
+  "H1|KoiFish": "DANTE_ADDS_SENSITIVITY",
+  "H1|NarrowChirp": "DANTE_ADDS_SENSITIVITY",
+  "H1|NoiseBlob": "NOT_RESOLVED",
+  "H1|ScatteredLight": "DANTE_ADDS_SENSITIVITY",
+  "H1|WallOfLines": "NOT_RESOLVED",
+  "H1|Whistle": "DANTE_ADDS_SENSITIVITY",
+  "L1|Blip": "DANTE_ADDS_SENSITIVITY",
+  "L1|HarmonicComb": "NOT_RESOLVED",
+  "L1|KoiFish": "DANTE_ADDS_SENSITIVITY",
+  "L1|NarrowChirp": "DANTE_ADDS_SENSITIVITY",
+  "L1|NoiseBlob": "NOT_RESOLVED",
+  "L1|ScatteredLight": "DANTE_ADDS_SENSITIVITY",
+  "L1|WallOfLines": "NOT_RESOLVED",
+  "L1|Whistle": "DANTE_ADDS_SENSITIVITY"
+ },
+ "n_cells": 96
+}

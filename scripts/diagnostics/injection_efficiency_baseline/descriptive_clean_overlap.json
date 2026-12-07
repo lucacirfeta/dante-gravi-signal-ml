@@ -1,0 +1,197 @@
+{
+ "calibration_quantiles": {
+  "H1": {
+   "50": 29.4,
+   "90": 54.7,
+   "95": 68.2,
+   "97.5": 93.6,
+   "99": 444.0,
+   "99.5": 6884.5
+  },
+  "L1": {
+   "50": 18.7,
+   "90": 34.6,
+   "95": 56.5,
+   "97.5": 153.7,
+   "99": 5338.1,
+   "99.5": 10070.4
+  }
+ },
+ "H1": {
+  "n": 1140,
+  "baseline": 12,
+  "a1": 12,
+  "single32": 10,
+  "baseline_and_a1": 2,
+  "baseline_and_single32": 10,
+  "a1_and_single32": 2,
+  "energy_of_a1_flagged": [
+   25.0,
+   28.0,
+   28.0,
+   37.0,
+   60.0,
+   62.0,
+   74.0,
+   78.0,
+   96.0,
+   108.0,
+   3340.0,
+   176294.0
+  ],
+  "energy_of_single32_flagged": [
+   1512.0,
+   1583.0,
+   3242.0,
+   3340.0,
+   3826.0,
+   7350.0,
+   10904.0,
+   138664.0,
+   168866.0,
+   176294.0
+  ],
+  "baseline_flagged": [
+   {
+    "energy": 593,
+    "a1": false,
+    "single32": false
+   },
+   {
+    "energy": 1118,
+    "a1": false,
+    "single32": false
+   },
+   {
+    "energy": 1512,
+    "a1": false,
+    "single32": true
+   },
+   {
+    "energy": 1583,
+    "a1": false,
+    "single32": true
+   },
+   {
+    "energy": 3242,
+    "a1": false,
+    "single32": true
+   },
+   {
+    "energy": 3340,
+    "a1": true,
+    "single32": true
+   },
+   {
+    "energy": 3826,
+    "a1": false,
+    "single32": true
+   },
+   {
+    "energy": 7350,
+    "a1": false,
+    "single32": true
+   },
+   {
+    "energy": 10904,
+    "a1": false,
+    "single32": true
+   },
+   {
+    "energy": 138664,
+    "a1": false,
+    "single32": true
+   },
+   {
+    "energy": 168866,
+    "a1": false,
+    "single32": true
+   },
+   {
+    "energy": 176294,
+    "a1": true,
+    "single32": true
+   }
+  ]
+ },
+ "L1": {
+  "n": 1140,
+  "baseline": 8,
+  "a1": 10,
+  "single32": 15,
+  "baseline_and_a1": 6,
+  "baseline_and_single32": 8,
+  "a1_and_single32": 7,
+  "energy_of_a1_flagged": [
+   16.0,
+   23.0,
+   59.0,
+   3298.0,
+   6521.0,
+   8434.0,
+   12283.0,
+   98723.0,
+   288784.0,
+   363496.0
+  ],
+  "energy_of_single32_flagged": [
+   309.0,
+   331.0,
+   1785.0,
+   2006.0,
+   2458.0,
+   2997.0,
+   3298.0,
+   6521.0,
+   8434.0,
+   12283.0,
+   12609.0,
+   98723.0,
+   288784.0,
+   363496.0,
+   745267.0
+  ],
+  "baseline_flagged": [
+   {
+    "energy": 6521,
+    "a1": true,
+    "single32": true
+   },
+   {
+    "energy": 8434,
+    "a1": true,
+    "single32": true
+   },
+   {
+    "energy": 12283,
+    "a1": true,
+    "single32": true
+   },
+   {
+    "energy": 12609,
+    "a1": false,
+    "single32": true
+   },
+   {
+    "energy": 98723,
+    "a1": true,
+    "single32": true
+   },
+   {
+    "energy": 288784,
+    "a1": true,
+    "single32": true
+   },
+   {
+    "energy": 363496,
+    "a1": true,
+    "single32": true
+   },
+   {
+    "energy": 745267,
+    "a1": false,
+    "single32": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+detector,morphology,n,a1,peak,topk,mean,any_energy,a1_not_any_energy,any_energy_not_a1
+H1,Blip,600,372,440,313,305,441,3,72
+H1,HarmonicComb,240,6,0,0,0,0,6,0
+H1,KoiFish,240,126,133,124,124,139,8,21
+H1,NarrowChirp,600,344,234,219,208,245,104,5
+H1,NoiseBlob,600,0,12,6,0,12,0,12
+H1,ScatteredLight,600,270,163,213,186,221,58,9
+H1,WallOfLines,240,0,0,0,0,0,0,0
+H1,Whistle,600,257,126,70,53,126,138,7
+L1,Blip,600,365,473,397,361,477,0,112
+L1,HarmonicComb,240,0,0,0,0,0,0,0
+L1,KoiFish,240,129,146,165,160,169,1,41
+L1,NarrowChirp,600,334,245,303,287,310,30,6
+L1,NoiseBlob,600,6,13,6,6,13,0,7
+L1,ScatteredLight,600,235,230,318,315,325,0,90
+L1,WallOfLines,240,0,0,0,0,0,0,0
+L1,Whistle,600,251,149,134,132,166,87,2
