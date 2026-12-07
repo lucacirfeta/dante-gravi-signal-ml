@@ -2,7 +2,8 @@
 
 Usage:
   python o4b_a2.py validate REPO ASSETS OUT N      recompute N O4a native-calibration windows per detector (gate)
-  python o4b_a2.py run      REPO ASSETS OUT LIST   score a frozen window list (jsonl with run, detector, gps_start, file_start, stratum); resumable
+  python o4b_a2.py run      REPO ASSETS OUT LIST   score a frozen window list (jsonl with run, detector, gps_start, file_start, stratum); resumable;
+                                                 TIME_BUDGET_S stops cleanly after that many seconds (chunked execution)
 ASSETS holds the frozen O4a artefacts (native index npz, native calibration jsonl). Nothing is fitted here.
 """
 import sys, os, json, time, hashlib, numpy as np
@@ -87,12 +88,16 @@ if __name__ == "__main__":
                  seconds=round(time.time() - t0, 1), seconds_per_window=round((time.time() - t0) / max(1, len(ok)), 2), k=K)
         json.dump(dict(summary=S, rows=res), open(os.path.join(OUT, "validation_o4a.json"), "w"), indent=1); print(json.dumps(S, indent=1))
     else:
-        wins = [json.loads(l) for l in open(ARG)]; res_path = os.path.join(OUT, "scores.jsonl"); done = set()
+        wins = [json.loads(l) for l in open(ARG)]; res_path = os.path.join(OUT, "scores.jsonl"); done = set(); BUDGET = float(os.environ.get("TIME_BUDGET_S", "0"))
         if os.path.exists(res_path):
+            good = []
             for line in open(res_path):
                 try: r = json.loads(line)
                 except Exception: continue
+                good.append(line if line.endswith("\n") else line + "\n")
                 if not r["error"]: done.add((r["detector"], float(r["gps_start"])))
+            with open(res_path + ".tmp", "w") as fh: fh.writelines(good)   # drop a line cut short by an interrupted call
+            os.replace(res_path + ".tmp", res_path)
         groups = {}
         for w in wins:
             if (w["detector"], float(w["gps_start"])) not in done: groups.setdefault((w["run"], w["detector"], int(w["file_start"])), []).append(w)
@@ -103,4 +108,5 @@ if __name__ == "__main__":
                 for r in out: fh.write(json.dumps(r) + "\n")
                 fh.flush(); n += len(out)
                 if n % 70 < 7: print(n, round(time.time() - t0), "s", flush=True)
-        print("finished", n, round(time.time() - t0), "s", flush=True)
+                if BUDGET and time.time() - t0 > BUDGET: print("budget reached", n, round(time.time() - t0), "s", flush=True); pool.terminate(); break
+            else: print("finished", n, round(time.time() - t0), "s", flush=True)
