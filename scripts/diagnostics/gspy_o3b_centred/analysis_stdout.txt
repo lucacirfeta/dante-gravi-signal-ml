@@ -1,0 +1,66 @@
+gate {"list_sha256_equal": {"background": true, "positive": true, "run": true}, "coverage": {"listed": 7351, "scored": 7351, "excluded_nonfinite": 0, "missing": 0, "error_rows_open_or_superseded": 0}, "chain_validation_o4a": {"requested": 24, "computed": 24, "errors": [], "primary_image_sha256_equal": 24, "raw_context_sha256_equal": 24, "max_abs_score_difference": {"primary_32": 4.76837158203125e-07, "0.5": 2.2351741790771484e-07, "1": 1.7136335372924805e-07, "2": 2.3096799850463867e-07, "4": 3.650784492492676e-07}, "seconds": 161.6, "seconds_per_window": 6.73, "k": 68}}
+COMPLETE_AND_GATE_PASS True
+
+H1: calibration 1500, held-out 750, positives 1125; reported first: matched_rate
+  held-out rate {'native': (0.0147, 0.137), 'peak': (0.0093, 0.623), 'topk': (0.016, 0.078), 'mean': (0.0227, 0.002)}
+  validity {"native": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}, "peak": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}, "topk": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}, "mean": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}}
+  cell                         n  native    peak    topk    mean  native-only energy-only
+  Whistle|7.5-10             150    0.40    0.57    0.03    0.06      0.10        0.29
+  Whistle|10-15               75    0.57    0.68    0.28    0.36      0.04        0.16
+  Extremely_Loud|100+         60    1.00    1.00    1.00    1.00      0.00        0.00
+  Blip|7.5-10                 60    0.52    1.00    0.27    0.32      0.00        0.48
+  Blip|10-15                  60    0.95    1.00    0.85    0.90      0.00        0.05
+  Blip|15-30                  60    1.00    1.00    1.00    1.00      0.00        0.00
+  Blip|30-100                 60    1.00    1.00    1.00    1.00      0.00        0.00
+  Tomte|15-30                 60    1.00    1.00    1.00    1.00      0.00        0.00
+  Tomte|30-100                60    1.00    1.00    1.00    1.00      0.00        0.00
+  Koi_Fish|30-100             60    1.00    1.00    1.00    1.00      0.00        0.00
+  Koi_Fish|100+               60    1.00    1.00    1.00    1.00      0.00        0.00
+  Scattered_Light|7.5-10      60    0.02    0.70    0.55    0.53      0.00        0.80
+  Scattered_Light|10-15       60    0.18    1.00    0.95    0.92      0.00        0.82
+  Scattered_Light|15-30       60    0.73    1.00    1.00    1.00      0.00        0.27
+  Scattered_Light|30-100      60    1.00    1.00    1.00    1.00      0.00        0.00
+  Fast_Scattering|7.5-10      60    0.12    0.67    0.62    0.60      0.03        0.68
+  Fast_Scattering|10-15       60    0.18    0.98    0.97    0.98      0.00        0.80
+    Whistle confirmatory ENERGY_AT_LEAST_AS_GOOD None {'peak': 'BASELINE_DOMINATES', 'topk': 'DANTE_ADDS_SENSITIVITY', 'mean': 'DANTE_ADDS_SENSITIVITY'}
+    Extremely_Loud validity NOT_SHOWN None {'peak': 'NOT_RESOLVED', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+    Blip descriptive ENERGY_AT_LEAST_AS_GOOD None {'peak': 'BASELINE_DOMINATES', 'topk': 'DANTE_ADDS_SENSITIVITY', 'mean': 'NOT_RESOLVED'}
+    Tomte descriptive NOT_SHOWN None {'peak': 'NOT_RESOLVED', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+    Koi_Fish descriptive NOT_SHOWN None {'peak': 'NOT_RESOLVED', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+    Scattered_Light descriptive ENERGY_AT_LEAST_AS_GOOD None {'peak': 'BASELINE_DOMINATES', 'topk': 'BASELINE_DOMINATES', 'mean': 'BASELINE_DOMINATES'}
+    Fast_Scattering descriptive ENERGY_AT_LEAST_AS_GOOD None {'peak': 'BASELINE_DOMINATES', 'topk': 'BASELINE_DOMINATES', 'mean': 'BASELINE_DOMINATES'}
+
+L1: calibration 1500, held-out 750, positives 1726; reported first: point_threshold
+  held-out rate {'native': (0.012, 0.338), 'peak': (0.0067, 0.869), 'topk': (0.0093, 0.623), 'mean': (0.0107, 0.476)}
+  validity {"native": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}, "peak": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}, "topk": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}, "mean": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}}
+  cell                         n  native    peak    topk    mean  native-only energy-only
+  Whistle|7.5-10             150    0.63    0.52    0.17    0.20      0.14        0.10
+  Whistle|10-15              150    0.70    0.69    0.55    0.55      0.01        0.01
+  Whistle|15-30              150    0.54    0.53    0.48    0.45      0.03        0.03
+  Whistle|30-100             136    0.82    0.82    0.79    0.79      0.01        0.01
+  Extremely_Loud|100+         60    1.00    1.00    1.00    1.00      0.00        0.00
+  Blip|7.5-10                 60    0.77    0.78    0.28    0.22      0.10        0.15
+  Blip|10-15                  60    1.00    1.00    0.90    0.85      0.00        0.00
+  Blip|15-30                  60    1.00    1.00    1.00    1.00      0.00        0.00
+  Blip|30-100                 60    1.00    1.00    1.00    1.00      0.00        0.00
+  Tomte|7.5-10                60    0.98    0.83    0.97    0.98      0.02        0.02
+  Tomte|10-15                 60    1.00    1.00    1.00    1.00      0.00        0.00
+  Tomte|15-30                 60    1.00    1.00    1.00    1.00      0.00        0.00
+  Tomte|30-100                60    1.00    1.00    1.00    1.00      0.00        0.00
+  Koi_Fish|30-100             60    1.00    1.00    1.00    1.00      0.00        0.00
+  Koi_Fish|100+               60    1.00    1.00    1.00    1.00      0.00        0.00
+  Scattered_Light|7.5-10      60    0.18    0.08    0.40    0.40      0.07        0.32
+  Scattered_Light|10-15       60    0.52    0.47    0.72    0.68      0.07        0.28
+  Scattered_Light|15-30       60    0.82    0.78    0.82    0.82      0.03        0.08
+  Scattered_Light|30-100      60    0.98    0.98    0.97    0.98      0.00        0.02
+  Scattered_Light|100+        60    1.00    1.00    1.00    1.00      0.00        0.00
+  Fast_Scattering|7.5-10      60    0.48    0.68    0.73    0.75      0.00        0.33
+  Fast_Scattering|10-15       60    0.78    0.87    0.88    0.90      0.03        0.17
+  Fast_Scattering|15-30       60    1.00    1.00    1.00    1.00      0.00        0.00
+    Whistle confirmatory NOT_SHOWN False {'peak': 'NOT_RESOLVED', 'topk': 'DANTE_ADDS_SENSITIVITY', 'mean': 'DANTE_ADDS_SENSITIVITY'}
+    Extremely_Loud validity NOT_SHOWN True {'peak': 'NOT_RESOLVED', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+    Blip descriptive NOT_SHOWN False {'peak': 'NOT_RESOLVED', 'topk': 'DANTE_ADDS_SENSITIVITY', 'mean': 'DANTE_ADDS_SENSITIVITY'}
+    Tomte descriptive NOT_SHOWN True {'peak': 'NOT_RESOLVED', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+    Koi_Fish descriptive NOT_SHOWN True {'peak': 'NOT_RESOLVED', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+    Scattered_Light descriptive NOT_SHOWN False {'peak': 'NOT_RESOLVED', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+    Fast_Scattering descriptive ENERGY_AT_LEAST_AS_GOOD False {'peak': 'NOT_RESOLVED', 'topk': 'BASELINE_DOMINATES', 'mean': 'BASELINE_DOMINATES'}

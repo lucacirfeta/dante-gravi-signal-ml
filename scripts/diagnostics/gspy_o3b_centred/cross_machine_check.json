@@ -1,0 +1,8 @@
+{
+ "windows": 110,
+ "all_five_image_sha256_equal": 110,
+ "raw_context_sha256_equal": 110,
+ "max_abs_native_score_difference": 6.854534149169922e-07,
+ "max_relative_energy_difference": 0.0,
+ "gate_pass": true
+}
