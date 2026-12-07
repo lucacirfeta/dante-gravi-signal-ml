@@ -1,0 +1,137 @@
+
+arm_32s H1 model {"k_full": 64, "explained_full": 0.20655658745489872, "k_folds": [64, 64, 64, 64, 64], "n_train": 3988}
+  cell                         n  native    peak    topk    mean     pca
+  Low_Frequency_Burst|7.5-10  61    0.03    0.02    0.03    0.05    0.07
+  Repeating_Blips|15-30       51    0.29    0.94    0.49    0.39    0.31
+  Blip|30-100                100    0.40    0.97    0.41    0.35    0.38
+  Blip|15-30                 100    0.17    0.65    0.20    0.18    0.13
+  Blip_Low_Frequency|15-30    67    0.31    0.99    0.42    0.36    0.28
+  Low_Frequency_Lines|7.5-10 100    0.00    0.01    0.12    0.01    0.05
+  Tomte|15-30                 84    0.57    0.99    0.76    0.58    0.38
+  Koi_Fish|30-100            100    0.87    1.00    0.90    0.89    0.81
+  Blip|7.5-10                100    0.03    0.11    0.05    0.03    0.00
+  Extremely_Loud|100+        100    1.00    1.00    1.00    1.00    1.00
+  Koi_Fish|100+              100    0.99    1.00    1.00    0.97    0.95
+  Blip|10-15                 100    0.14    0.50    0.12    0.05    0.07
+  Blip_Low_Frequency|10-15    79    0.08    0.85    0.27    0.18    0.14
+  Blip_Low_Frequency|7.5-10  100    0.02    0.64    0.27    0.21    0.11
+  Tomte|10-15                 50    0.30    1.00    0.46    0.40    0.18
+  Scattered_Light|10-15      100    0.79    1.00    1.00    0.62    0.53
+  Scattered_Light|7.5-10     100    0.15    0.97    0.84    0.09    0.07
+  Scattered_Light|15-30      100    0.98    1.00    1.00    0.97    0.89
+  Fast_Scattering|7.5-10      50    0.02    0.86    0.80    0.32    0.34
+  Whistle|7.5-10             100    0.14    0.37    0.04    0.00    0.03
+  Scattered_Light|30-100     100    1.00    1.00    1.00    1.00    1.00
+  Tomte|30-100                57    0.81    1.00    0.91    0.84    0.70
+    Low_Frequency_Burst {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'NOT_RESOLVED'}
+    Repeating_Blips {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Blip {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Blip_Low_Frequency {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Low_Frequency_Lines {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'NOT_RESOLVED'}
+    Tomte {'native_vs_pca': 'NATIVE_ABOVE_PCA', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Koi_Fish {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Extremely_Loud {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'NOT_RESOLVED'}
+    Scattered_Light {'native_vs_pca': 'NATIVE_ABOVE_PCA', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Fast_Scattering {'native_vs_pca': 'PCA_ABOVE_NATIVE', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Whistle {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+
+arm_32s L1 model {"k_full": 64, "explained_full": 0.21035840737210557, "k_folds": [64, 64, 64, 64, 64], "n_train": 3046}
+  cell                         n  native    peak    topk    mean     pca
+  Tomte|15-30                100    0.65    1.00    0.47    0.37    0.20
+  Blip|7.5-10                100    0.06    0.00    0.01    0.01    0.00
+  Koi_Fish|30-100            100    0.94    1.00    0.89    0.88    0.78
+  Blip|15-30                 100    0.13    0.37    0.06    0.06    0.06
+  Low_Frequency_Burst|10-15  100    0.06    0.11    0.08    0.02    0.04
+  Blip_Low_Frequency|7.5-10  100    0.03    0.00    0.00    0.01    0.02
+  Tomte|10-15                100    0.29    0.75    0.06    0.07    0.03
+  Blip_Low_Frequency|10-15   100    0.10    0.47    0.05    0.05    0.04
+  Extremely_Loud|100+        100    1.00    1.00    1.00    1.00    1.00
+  Blip_Low_Frequency|15-30    64    0.53    0.91    0.34    0.31    0.23
+  Tomte|7.5-10               100    0.05    0.06    0.01    0.03    0.00
+  Blip|30-100                 61    0.39    0.67    0.28    0.25    0.30
+  Blip|10-15                 100    0.09    0.15    0.05    0.05    0.05
+  Koi_Fish|100+              100    0.96    1.00    0.96    0.95    0.92
+  Tomte|30-100               100    0.87    1.00    0.79    0.75    0.61
+  Fast_Scattering|7.5-10     100    0.03    0.19    0.41    0.36    0.36
+  Low_Frequency_Lines|10-15   62    0.02    0.02    0.02    0.02    0.05
+  Whistle|7.5-10              52    0.27    0.02    0.06    0.02    0.02
+  Fast_Scattering|15-30      100    0.78    1.00    1.00    0.99    0.93
+  Fast_Scattering|10-15      100    0.37    0.85    0.81    0.73    0.60
+  Low_Frequency_Lines|7.5-10 100    0.02    0.00    0.00    0.00    0.00
+  Low_Frequency_Burst|15-30   77    0.12    0.16    0.17    0.08    0.06
+  Scattered_Light|100+        68    1.00    1.00    1.00    1.00    1.00
+  Scattered_Light|30-100     100    1.00    0.98    1.00    0.99    0.88
+  Scattered_Light|7.5-10     100    0.11    0.23    0.15    0.01    0.01
+  Scattered_Light|15-30      100    0.91    0.92    0.96    0.86    0.37
+  Scattered_Light|10-15      100    0.62    0.82    0.62    0.25    0.03
+  Low_Frequency_Burst|7.5-10 100    0.01    0.00    0.00    0.00    0.01
+    Tomte {'native_vs_pca': 'NATIVE_ABOVE_PCA', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Blip {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Koi_Fish {'native_vs_pca': 'NATIVE_ABOVE_PCA', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Low_Frequency_Burst {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'NOT_RESOLVED'}
+    Blip_Low_Frequency {'native_vs_pca': 'NATIVE_ABOVE_PCA', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Extremely_Loud {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'NOT_RESOLVED'}
+    Fast_Scattering {'native_vs_pca': 'PCA_ABOVE_NATIVE', 'peak_vs_pca': 'NOT_RESOLVED'}
+    Low_Frequency_Lines {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'NOT_RESOLVED'}
+    Whistle {'native_vs_pca': 'NATIVE_ABOVE_PCA', 'peak_vs_pca': 'NOT_RESOLVED'}
+    Scattered_Light {'native_vs_pca': 'NATIVE_ABOVE_PCA', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+
+arm_centred H1 model {"primary_32": {"k_full": 64, "explained_full": 0.236105288736023, "k_folds": [64, 64, 64, 64, 64], "n_train": 1500}, "0.5": {"k_full": 64, "explained_full": 0.
+  cell                         n  native    peak    topk    mean     pca
+  Blip|30-100                 60    1.00    1.00    1.00    1.00    0.60
+  Blip|15-30                  60    1.00    1.00    1.00    1.00    0.13
+  Extremely_Loud|100+         60    1.00    1.00    1.00    1.00    1.00
+  Blip|7.5-10                 60    0.80    1.00    0.32    0.37    0.02
+  Whistle|10-15               75    0.69    0.68    0.36    0.41    0.40
+  Koi_Fish|100+               60    1.00    1.00    1.00    1.00    1.00
+  Blip|10-15                  60    0.98    1.00    0.92    0.93    0.00
+  Koi_Fish|30-100             60    1.00    1.00    1.00    1.00    0.97
+  Scattered_Light|7.5-10      60    0.07    0.70    0.65    0.58    0.07
+  Tomte|30-100                60    1.00    1.00    1.00    1.00    0.53
+  Whistle|7.5-10             150    0.53    0.57    0.05    0.07    0.18
+  Fast_Scattering|7.5-10      60    0.20    0.67    0.70    0.68    0.13
+  Scattered_Light|10-15       60    0.50    1.00    0.98    0.93    0.37
+  Scattered_Light|30-100      60    1.00    1.00    1.00    1.00    1.00
+  Fast_Scattering|10-15       60    0.22    0.98    0.98    0.98    0.62
+  Tomte|15-30                 60    1.00    1.00    1.00    1.00    0.18
+  Scattered_Light|15-30       60    0.93    1.00    1.00    1.00    0.88
+    Blip {'native_vs_pca': 'NATIVE_ABOVE_PCA', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Extremely_Loud {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'NOT_RESOLVED'}
+    Whistle {'native_vs_pca': 'NATIVE_ABOVE_PCA', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Koi_Fish {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'NOT_RESOLVED'}
+    Scattered_Light {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Tomte {'native_vs_pca': 'NATIVE_ABOVE_PCA', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Fast_Scattering {'native_vs_pca': 'PCA_ABOVE_NATIVE', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+
+arm_centred L1 model {"primary_32": {"k_full": 64, "explained_full": 0.2336094521158134, "k_folds": [64, 64, 64, 64, 64], "n_train": 1500}, "0.5": {"k_full": 64, "explained_full": 0
+  cell                         n  native    peak    topk    mean     pca
+  Fast_Scattering|10-15       60    0.78    0.87    0.88    0.90    0.15
+  Blip|10-15                  60    1.00    1.00    0.90    0.85    0.02
+  Tomte|15-30                 60    1.00    1.00    1.00    1.00    0.00
+  Tomte|10-15                 60    1.00    1.00    1.00    1.00    0.00
+  Blip|7.5-10                 60    0.77    0.78    0.28    0.22    0.00
+  Koi_Fish|100+               60    1.00    1.00    1.00    1.00    1.00
+  Tomte|7.5-10                60    0.98    0.83    0.97    0.98    0.00
+  Koi_Fish|30-100             60    1.00    1.00    1.00    1.00    0.93
+  Tomte|30-100                60    1.00    1.00    1.00    1.00    0.13
+  Whistle|15-30              150    0.54    0.53    0.48    0.45    0.49
+  Whistle|30-100             136    0.82    0.82    0.79    0.79    0.76
+  Whistle|10-15              150    0.70    0.69    0.55    0.55    0.56
+  Blip|30-100                 60    1.00    1.00    1.00    1.00    0.80
+  Whistle|7.5-10             150    0.63    0.52    0.17    0.20    0.40
+  Blip|15-30                  60    1.00    1.00    1.00    1.00    0.12
+  Fast_Scattering|7.5-10      60    0.48    0.68    0.73    0.75    0.08
+  Scattered_Light|7.5-10      60    0.18    0.08    0.40    0.40    0.00
+  Extremely_Loud|100+         60    1.00    1.00    1.00    1.00    1.00
+  Scattered_Light|30-100      60    0.98    0.98    0.97    0.98    0.70
+  Scattered_Light|10-15       60    0.52    0.47    0.72    0.68    0.12
+  Scattered_Light|100+        60    1.00    1.00    1.00    1.00    1.00
+  Scattered_Light|15-30       60    0.82    0.78    0.82    0.82    0.23
+  Fast_Scattering|15-30       60    1.00    1.00    1.00    1.00    0.45
+    Fast_Scattering {'native_vs_pca': 'NATIVE_ABOVE_PCA', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Blip {'native_vs_pca': 'NATIVE_ABOVE_PCA', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Tomte {'native_vs_pca': 'NATIVE_ABOVE_PCA', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Koi_Fish {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'NOT_RESOLVED'}
+    Whistle {'native_vs_pca': 'NATIVE_ABOVE_PCA', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Scattered_Light {'native_vs_pca': 'NATIVE_ABOVE_PCA', 'peak_vs_pca': 'PEAK_ABOVE_PCA'}
+    Extremely_Loud {'native_vs_pca': 'NOT_RESOLVED', 'peak_vs_pca': 'NOT_RESOLVED'}
