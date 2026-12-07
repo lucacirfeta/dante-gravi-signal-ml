@@ -1,0 +1,112 @@
+{
+ "schema_version": 1,
+ "contract_id": "dante-gspy-o3b-centred-multiscale-v1",
+ "status": "FROZEN_BEFORE_ANY_O3B_STRAIN_READ_FOR_THIS_ANALYSIS",
+ "question": "With the catalogued glitch at the centre of the window, does the A1 joint statistic (32 s and centred crops of 0.5, 1, 2, 4 s) built on the frozen O4a DANTE references recover Whistle glitches that the same joint statistic built on energy does not recover, at the same false-alarm rate on catalogue-quiet windows?",
+ "parent_contract": "config/dante_gspy_o3b_control_v1.json (catalogue, metadata, flags, exclusions, file roles, catalogue guard: all inherited unchanged)",
+ "frozen_inputs": {
+  "native_index_sha256": "6a24ba02a6925bd5527b804c3ae8aa06b73fc36a654c8a6f789d22a1b3f2403b",
+  "short_scale_reference_artifact_digest": "ea343480c2619cda117b3d632bc7c44296ae00ea99707c4cdc2ef2c1a5342905",
+  "short_scale_index_sha256": {
+   "H1": {
+    "0.5": "312d9fbe3a1015504ccd7a779106fcd9ddb3da862eea419c40b602f4d1c8758d",
+    "1": "a50a2b6f950609e3e98fbfad8b904cdfa6b0fcd455570ddbf8bf1a3cfae7b5a7",
+    "2": "57a118c219ea0bec10615f4cb3242861ccb7996701f4030ea96b512ce91ec10a",
+    "4": "c73b49a03f04d5f4b6c5620a4338413a44d3014358ae08c56e39253e627b9478"
+   },
+   "L1": {
+    "0.5": "8cccce58ce0f2f084a31a1ec5686a875130b926ed33d830f07f4cda75b8d6462",
+    "1": "780263eb7a87afc17284ac1a4a52fbc475cbf8a6a077101dda705aa3a38935c1",
+    "2": "e3d99b01ea6cf0fef717678c472f9624f7cdb30d728d85f0b924348458919a6d",
+    "4": "a3351957d72b7c29650d727a8f18ce7ed3f8d8c851678629f640000c74f01863"
+   }
+  },
+  "representation_source": "config/dante_multiscale_efficiency_v2.json representation (discovery and conditional_multiscale)",
+  "joint_statistic_source": "config/dante_multiscale_efficiency_v2_a1.json joint_statistic and joint_null_calibration; functions joint_surprise and raw_block_bootstrap_p99 of the repository",
+  "top_k_source": "config.yaml patch_novelty.k_baseline",
+  "runner": "scripts/diagnostics/gspy_o3b_centred/centred.py",
+  "adaptation_to_o3b": "none: no index or model parameter is fitted on O3b. O3b supplies only the null of each method: per-endpoint empirical tail probabilities and the 99th percentile of the joint statistic, from catalogue-quiet calibration windows"
+ },
+ "common": {
+  "role_used": "reserve files only (odd first byte of sha256(seed|o3b-role|detector|file_start)); none of them was read by the 32 s control",
+  "time_grid": "gps_start is a multiple of 1/4096 s",
+  "context_rule": "40 s context inside one segment of the intersection of the parent dq_flags and inside one 4096 s file",
+  "seed": 20261207
+ },
+ "background": {
+  "quiet": "grid window (gps_start multiple of 32 s) whose parent catalogue span contains no trigger of any class and confidence",
+  "files_per_detector": 225,
+  "windows_per_file": 10,
+  "calibration_files_per_detector": 150,
+  "selection": "per detector: reserve files with at least windows_per_file admissible quiet windows, ordered by sha256(seed|centred-file|detector|file_start), first files_per_detector; the first calibration_files_per_detector of them are calibration, the others held-out; inside each file quiet windows ordered by sha256(seed|centred-window|detector|gps_start), first windows_per_file"
+ },
+ "positives": {
+  "window": "gps_start = event_time - 16 s, rounded to the 1/4096 s grid: the catalogued trigger is at the centre of the 32 s window and of every crop",
+  "eligibility": "ml_confidence >= min_ml_confidence; label not in the parent excluded_labels; no other catalogued trigger within target_guard_s of the target has a larger snr; context rule; parent exclusions (guard on window start)",
+  "min_ml_confidence": 0.9,
+  "target_guard_s": 24,
+  "min_separation_s": 40,
+  "separation_rule": "cells are filled in the order of the classes list, SNR bins ascending; a candidate closer than min_separation_s to an already selected target of the same detector is skipped",
+  "snr_bins": [
+   7.5,
+   10,
+   15,
+   30,
+   100,
+   null
+  ],
+  "snr_bin_names": [
+   "7.5-10",
+   "10-15",
+   "15-30",
+   "30-100",
+   "100+"
+  ],
+  "classes": [
+   {
+    "label": "Whistle",
+    "role": "confirmatory",
+    "max_windows_per_cell": 150,
+    "max_windows_per_file_and_cell": 5
+   },
+   {
+    "label": "Extremely_Loud",
+    "role": "validity",
+    "max_windows_per_cell": 60,
+    "max_windows_per_file_and_cell": 2
+   },
+   {
+    "label": "Blip",
+    "role": "descriptive",
+    "max_windows_per_cell": 60,
+    "max_windows_per_file_and_cell": 2
+   },
+   {
+    "label": "Tomte",
+    "role": "descriptive",
+    "max_windows_per_cell": 60,
+    "max_windows_per_file_and_cell": 2
+   },
+   {
+    "label": "Koi_Fish",
+    "role": "descriptive",
+    "max_windows_per_cell": 60,
+    "max_windows_per_file_and_cell": 2
+   },
+   {
+    "label": "Scattered_Light",
+    "role": "descriptive",
+    "max_windows_per_cell": 60,
+    "max_windows_per_file_and_cell": 2
+   },
+   {
+    "label": "Fast_Scattering",
+    "role": "descriptive",
+    "max_windows_per_cell": 60,
+    "max_windows_per_file_and_cell": 2
+   }
+  ],
+  "min_windows_per_cell": 50,
+  "selection": "per cell: eligible targets ordered by sha256(seed|centred-pos|detector|ml_label|gravityspy_id); taken in that order within the per-file cap and the separation rule up to max_windows_per_cell; a cell with fewer than min_windows_per_cell is not evaluated"
+ }
+}
