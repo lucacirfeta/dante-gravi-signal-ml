@@ -163,7 +163,8 @@ Labels at the reading given first. L1: Extremely_Loud: NOT_RESOLVED, NOT_RESOLVE
 - Peak energy is above this PCA entry in almost every class of both arms.
 - The DANTE scores are above it for short glitches and for Whistle, by a wide margin when the glitch is centred (L1 Blip 15-30:
   1.00 against 0.12; L1 Tomte 15-30: 1.00 against 0.00; L1 Whistle 7.5-10: 0.63 against 0.40). At 32 s in H1 the two are mostly not
-  distinguishable. The PCA entry is above the native score only for Fast_Scattering (both arms in H1, 32 s arm in L1).
+  distinguishable. The PCA entry is above the native score only for Fast_Scattering: in the 32 s arm of both
+  detectors and, in the centred arm, in H1 at the point threshold only.
 - So the ordering on catalogued glitches is: peak energy at or above the DANTE scores, DANTE scores above a linear model learned on
   the patch-energy grids. The statement of arXiv:2606.09933 that conventional learned baselines are weak in this regime holds for this
   one; it does not hold for the maximum of the energy map, which is not learned at all.
