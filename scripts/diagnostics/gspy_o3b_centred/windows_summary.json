@@ -1,0 +1,437 @@
+{
+ "contract_id": "dante-gspy-o3b-centred-multiscale-v1",
+ "detectors": {
+  "H1": {
+   "triggers_after_deduplication": 85961,
+   "reserve_files_with_quiet_windows": 1353,
+   "quiet_windows_available": 118554,
+   "background_files_eligible": 1302,
+   "background": {
+    "calibration": 1500,
+    "heldout": 750
+   },
+   "cells": {
+    "Whistle|7.5-10": {
+     "role": "confirmatory",
+     "eligible": 201,
+     "selected": 150,
+     "files": 86,
+     "status": "evaluated"
+    },
+    "Whistle|10-15": {
+     "role": "confirmatory",
+     "eligible": 75,
+     "selected": 75,
+     "files": 54,
+     "status": "evaluated"
+    },
+    "Whistle|15-30": {
+     "role": "confirmatory",
+     "eligible": 33,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    },
+    "Whistle|30-100": {
+     "role": "confirmatory",
+     "eligible": 16,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    },
+    "Extremely_Loud|30-100": {
+     "role": "validity",
+     "eligible": 33,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    },
+    "Extremely_Loud|100+": {
+     "role": "validity",
+     "eligible": 2089,
+     "selected": 60,
+     "files": 60,
+     "status": "evaluated"
+    },
+    "Blip|7.5-10": {
+     "role": "descriptive",
+     "eligible": 307,
+     "selected": 60,
+     "files": 58,
+     "status": "evaluated"
+    },
+    "Blip|10-15": {
+     "role": "descriptive",
+     "eligible": 312,
+     "selected": 60,
+     "files": 56,
+     "status": "evaluated"
+    },
+    "Blip|15-30": {
+     "role": "descriptive",
+     "eligible": 307,
+     "selected": 60,
+     "files": 59,
+     "status": "evaluated"
+    },
+    "Blip|30-100": {
+     "role": "descriptive",
+     "eligible": 147,
+     "selected": 60,
+     "files": 57,
+     "status": "evaluated"
+    },
+    "Tomte|7.5-10": {
+     "role": "descriptive",
+     "eligible": 24,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    },
+    "Tomte|10-15": {
+     "role": "descriptive",
+     "eligible": 47,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    },
+    "Tomte|15-30": {
+     "role": "descriptive",
+     "eligible": 151,
+     "selected": 60,
+     "files": 54,
+     "status": "evaluated"
+    },
+    "Tomte|30-100": {
+     "role": "descriptive",
+     "eligible": 112,
+     "selected": 60,
+     "files": 48,
+     "status": "evaluated"
+    },
+    "Koi_Fish|15-30": {
+     "role": "descriptive",
+     "eligible": 30,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    },
+    "Koi_Fish|30-100": {
+     "role": "descriptive",
+     "eligible": 519,
+     "selected": 60,
+     "files": 58,
+     "status": "evaluated"
+    },
+    "Koi_Fish|100+": {
+     "role": "descriptive",
+     "eligible": 746,
+     "selected": 60,
+     "files": 57,
+     "status": "evaluated"
+    },
+    "Scattered_Light|7.5-10": {
+     "role": "descriptive",
+     "eligible": 2066,
+     "selected": 60,
+     "files": 57,
+     "status": "evaluated"
+    },
+    "Scattered_Light|10-15": {
+     "role": "descriptive",
+     "eligible": 3040,
+     "selected": 60,
+     "files": 55,
+     "status": "evaluated"
+    },
+    "Scattered_Light|15-30": {
+     "role": "descriptive",
+     "eligible": 1517,
+     "selected": 60,
+     "files": 52,
+     "status": "evaluated"
+    },
+    "Scattered_Light|30-100": {
+     "role": "descriptive",
+     "eligible": 1444,
+     "selected": 60,
+     "files": 50,
+     "status": "evaluated"
+    },
+    "Scattered_Light|100+": {
+     "role": "descriptive",
+     "eligible": 78,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    },
+    "Fast_Scattering|7.5-10": {
+     "role": "descriptive",
+     "eligible": 88,
+     "selected": 60,
+     "files": 51,
+     "status": "evaluated"
+    },
+    "Fast_Scattering|10-15": {
+     "role": "descriptive",
+     "eligible": 75,
+     "selected": 60,
+     "files": 48,
+     "status": "evaluated"
+    },
+    "Fast_Scattering|15-30": {
+     "role": "descriptive",
+     "eligible": 10,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    },
+    "Fast_Scattering|30-100": {
+     "role": "descriptive",
+     "eligible": 8,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    }
+   },
+   "positive_windows": 1125
+  },
+  "L1": {
+   "triggers_after_deduplication": 176350,
+   "reserve_files_with_quiet_windows": 1246,
+   "quiet_windows_available": 85941,
+   "background_files_eligible": 1209,
+   "background": {
+    "calibration": 1500,
+    "heldout": 750
+   },
+   "cells": {
+    "Whistle|7.5-10": {
+     "role": "confirmatory",
+     "eligible": 175,
+     "selected": 150,
+     "files": 64,
+     "status": "evaluated"
+    },
+    "Whistle|10-15": {
+     "role": "confirmatory",
+     "eligible": 263,
+     "selected": 150,
+     "files": 61,
+     "status": "evaluated"
+    },
+    "Whistle|15-30": {
+     "role": "confirmatory",
+     "eligible": 250,
+     "selected": 150,
+     "files": 62,
+     "status": "evaluated"
+    },
+    "Whistle|30-100": {
+     "role": "confirmatory",
+     "eligible": 222,
+     "selected": 136,
+     "files": 40,
+     "status": "evaluated"
+    },
+    "Whistle|100+": {
+     "role": "confirmatory",
+     "eligible": 1,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    },
+    "Extremely_Loud|30-100": {
+     "role": "validity",
+     "eligible": 13,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    },
+    "Extremely_Loud|100+": {
+     "role": "validity",
+     "eligible": 1197,
+     "selected": 60,
+     "files": 58,
+     "status": "evaluated"
+    },
+    "Blip|7.5-10": {
+     "role": "descriptive",
+     "eligible": 148,
+     "selected": 60,
+     "files": 58,
+     "status": "evaluated"
+    },
+    "Blip|10-15": {
+     "role": "descriptive",
+     "eligible": 200,
+     "selected": 60,
+     "files": 57,
+     "status": "evaluated"
+    },
+    "Blip|15-30": {
+     "role": "descriptive",
+     "eligible": 220,
+     "selected": 60,
+     "files": 60,
+     "status": "evaluated"
+    },
+    "Blip|30-100": {
+     "role": "descriptive",
+     "eligible": 126,
+     "selected": 60,
+     "files": 57,
+     "status": "evaluated"
+    },
+    "Blip|100+": {
+     "role": "descriptive",
+     "eligible": 5,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    },
+    "Tomte|7.5-10": {
+     "role": "descriptive",
+     "eligible": 890,
+     "selected": 60,
+     "files": 57,
+     "status": "evaluated"
+    },
+    "Tomte|10-15": {
+     "role": "descriptive",
+     "eligible": 2551,
+     "selected": 60,
+     "files": 58,
+     "status": "evaluated"
+    },
+    "Tomte|15-30": {
+     "role": "descriptive",
+     "eligible": 3020,
+     "selected": 60,
+     "files": 58,
+     "status": "evaluated"
+    },
+    "Tomte|30-100": {
+     "role": "descriptive",
+     "eligible": 1239,
+     "selected": 60,
+     "files": 57,
+     "status": "evaluated"
+    },
+    "Koi_Fish|10-15": {
+     "role": "descriptive",
+     "eligible": 3,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    },
+    "Koi_Fish|15-30": {
+     "role": "descriptive",
+     "eligible": 36,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    },
+    "Koi_Fish|30-100": {
+     "role": "descriptive",
+     "eligible": 366,
+     "selected": 60,
+     "files": 56,
+     "status": "evaluated"
+    },
+    "Koi_Fish|100+": {
+     "role": "descriptive",
+     "eligible": 657,
+     "selected": 60,
+     "files": 57,
+     "status": "evaluated"
+    },
+    "Scattered_Light|7.5-10": {
+     "role": "descriptive",
+     "eligible": 1298,
+     "selected": 60,
+     "files": 56,
+     "status": "evaluated"
+    },
+    "Scattered_Light|10-15": {
+     "role": "descriptive",
+     "eligible": 1354,
+     "selected": 60,
+     "files": 56,
+     "status": "evaluated"
+    },
+    "Scattered_Light|15-30": {
+     "role": "descriptive",
+     "eligible": 857,
+     "selected": 60,
+     "files": 48,
+     "status": "evaluated"
+    },
+    "Scattered_Light|30-100": {
+     "role": "descriptive",
+     "eligible": 971,
+     "selected": 60,
+     "files": 47,
+     "status": "evaluated"
+    },
+    "Scattered_Light|100+": {
+     "role": "descriptive",
+     "eligible": 114,
+     "selected": 60,
+     "files": 37,
+     "status": "evaluated"
+    },
+    "Fast_Scattering|7.5-10": {
+     "role": "descriptive",
+     "eligible": 1491,
+     "selected": 60,
+     "files": 54,
+     "status": "evaluated"
+    },
+    "Fast_Scattering|10-15": {
+     "role": "descriptive",
+     "eligible": 1210,
+     "selected": 60,
+     "files": 54,
+     "status": "evaluated"
+    },
+    "Fast_Scattering|15-30": {
+     "role": "descriptive",
+     "eligible": 516,
+     "selected": 60,
+     "files": 48,
+     "status": "evaluated"
+    },
+    "Fast_Scattering|30-100": {
+     "role": "descriptive",
+     "eligible": 30,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    },
+    "Fast_Scattering|100+": {
+     "role": "descriptive",
+     "eligible": 3,
+     "selected": 0,
+     "files": 0,
+     "status": "insufficient"
+    }
+   },
+   "positive_windows": 1726
+  }
+ },
+ "lists": {
+  "background": {
+   "windows": 4500,
+   "sha256": "cc5096c5bd3d8d5d5e3609983e30b1d508ca52312fc254719e7110304c89c498"
+  },
+  "positive": {
+   "windows": 2851,
+   "sha256": "222f93f47cfae3e588669d3dd8712b77e9e7400df8a383dbdbdfcadca2631d7d"
+  },
+  "run": {
+   "windows": 7351,
+   "sha256": "396762513d22c1a24d539a6d35fa3ff984d908a7889debbcc52be257663cd88b"
+  }
+ }
+}
