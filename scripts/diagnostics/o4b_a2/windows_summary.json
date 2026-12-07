@@ -1,0 +1,125 @@
+{
+ "contract_id": "dante-o4b-a2-4khz-population-v1",
+ "runs": {
+  "O4b": {
+   "detectors": {
+    "H1": {
+     "segments": 940,
+     "files_listed": 3661,
+     "windows_removed_by_guard": 0,
+     "strata": {
+      "E1": {
+       "files_inside": 1725,
+       "admissible_windows": 181588,
+       "files_excluded_prior_use": 115,
+       "files_evaluation_role": 768,
+       "files_reserve_role": 842,
+       "files_eligible": 721,
+       "files_chosen": 60,
+       "windows_chosen": 1680
+      },
+      "E2": {
+       "files_inside": 828,
+       "admissible_windows": 76745,
+       "files_excluded_prior_use": 15,
+       "files_evaluation_role": 402,
+       "files_reserve_role": 411,
+       "files_eligible": 348,
+       "files_chosen": 60,
+       "windows_chosen": 1680
+      },
+      "E3": {
+       "files_inside": 1081,
+       "admissible_windows": 116275,
+       "files_excluded_prior_use": 1,
+       "files_evaluation_role": 568,
+       "files_reserve_role": 512,
+       "files_eligible": 538,
+       "files_chosen": 60,
+       "windows_chosen": 1680
+      }
+     }
+    },
+    "L1": {
+     "segments": 1150,
+     "files_listed": 4682,
+     "windows_removed_by_guard": 0,
+     "strata": {
+      "E1": {
+       "files_inside": 2688,
+       "admissible_windows": 298281,
+       "files_excluded_prior_use": 110,
+       "files_evaluation_role": 1295,
+       "files_reserve_role": 1283,
+       "files_eligible": 1228,
+       "files_chosen": 60,
+       "windows_chosen": 1680
+      },
+      "E2": {
+       "files_inside": 880,
+       "admissible_windows": 100784,
+       "files_excluded_prior_use": 31,
+       "files_evaluation_role": 405,
+       "files_reserve_role": 444,
+       "files_eligible": 387,
+       "files_chosen": 60,
+       "windows_chosen": 1680
+      },
+      "E3": {
+       "files_inside": 1093,
+       "admissible_windows": 125740,
+       "files_excluded_prior_use": 1,
+       "files_evaluation_role": 544,
+       "files_reserve_role": 548,
+       "files_eligible": 519,
+       "files_chosen": 60,
+       "windows_chosen": 1680
+      }
+     }
+    }
+   },
+   "windows": 10080,
+   "window_list_sha256": "45f756b59e2e70141e9719b7db433c586ba64f5e13c902024a82bb866fc3283a"
+  },
+  "O4a": {
+   "detectors": {
+    "H1": {
+     "segments": 814,
+     "files_listed": 3879,
+     "windows_removed_by_guard": 23553,
+     "strata": {
+      "O4A": {
+       "files_inside": 3857,
+       "admissible_windows": 400316,
+       "files_excluded_prior_use": 0,
+       "files_evaluation_role": 1921,
+       "files_reserve_role": 1936,
+       "files_eligible": 1821,
+       "files_chosen": 180,
+       "windows_chosen": 5040
+      }
+     }
+    },
+    "L1": {
+     "segments": 559,
+     "files_listed": 3851,
+     "windows_removed_by_guard": 24152,
+     "strata": {
+      "O4A": {
+       "files_inside": 3821,
+       "admissible_windows": 409701,
+       "files_excluded_prior_use": 0,
+       "files_evaluation_role": 1886,
+       "files_reserve_role": 1935,
+       "files_eligible": 1802,
+       "files_chosen": 180,
+       "windows_chosen": 5040
+      }
+     }
+    }
+   },
+   "windows": 10080,
+   "window_list_sha256": "8f546e6c1e43f0491cd838ac2ce5b8fb84187a5b3337186bea341fce4a833e28"
+  }
+ }
+}

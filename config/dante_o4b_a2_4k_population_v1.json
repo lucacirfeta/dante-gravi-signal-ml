@@ -1,0 +1,110 @@
+{
+ "schema_version": 1,
+ "contract_id": "dante-o4b-a2-4khz-population-v1",
+ "status": "FROZEN_BEFORE_ANY_O4B_STRAIN_READ",
+ "question": "Does the frozen corrected O4a native threshold flag O4b windows at the same rate as O4a windows drawn by the same metadata-only rule?",
+ "frozen_inputs": {
+  "native_index_sha256": "6a24ba02a6925bd5527b804c3ae8aa06b73fc36a654c8a6f789d22a1b3f2403b",
+  "native_thresholds_artifact_digest": "a0f01429d14aff32b330fee8655b862af8b9f2a7fa436e7f6044b579b7a64031",
+  "native_p99": {
+   "H1": 0.2121588587760954,
+   "L1": 0.2203438572585587
+  },
+  "native_calibration_score_vector_float64_sha256": {
+   "H1": "d0360dfba83785d101e5025a47d457325bce62eaf0cce8e6dedaec4e5be6e5da",
+   "L1": "ab6a6cd9a3fbfca430a51cc8650f4f2501ed7ba34ce50db4bbbd29b0527b92a0"
+  },
+  "top_k_source": "config.yaml patch_novelty.k_baseline",
+  "representation_source": "config/dante_multiscale_efficiency_v2.json representation.discovery"
+ },
+ "common": {
+  "detectors": [
+   "H1",
+   "L1"
+  ],
+  "dq_flags": [
+   "DATA",
+   "CBC_CAT1"
+  ],
+  "cw_hardware_injections": "annotated, no veto (author decision 2026-10-07)",
+  "window_s": 32,
+  "whitening_pad_s": 4,
+  "file_duration_s": 4096,
+  "grid": "gps_start multiple of 32 s",
+  "context_rule": "40 s context inside one DATA and CBC_CAT1 segment and inside one 4096 s file",
+  "seed": 20261207,
+  "windows_per_file": 28,
+  "roles": "each 4096 s file is assigned by sha256(seed|role|detector|file_start): even first byte = evaluation, odd = reserve; by file, before any read",
+  "selection": "per detector and stratum: eligible evaluation files (at least windows_per_file admissible windows after exclusions) ordered by sha256(seed|file|detector|file_start), first files_per_detector_stratum; inside each file admissible windows ordered by sha256(seed|window|detector|gps_start), first windows_per_file",
+  "no_outcome_used_for_selection": true,
+  "nonfinite_rule": "a window with non-finite strain or whitened series is excluded and counted, never replaced"
+ },
+ "populations": {
+  "O4b": {
+   "dataset": "O4b_4KHZ_R1",
+   "metadata_dir": "scripts/diagnostics/o4b_a2/metadata_o4b",
+   "official_run_bounds_gps": [
+    1396796418,
+    1422118818
+   ],
+   "files_per_detector_stratum": 60,
+   "strata": [
+    {
+     "id": "E1",
+     "gps": [
+      1396796418,
+      1410220818
+     ],
+     "utc": "2024-04-10 15:00 to 2024-09-13 00:00"
+    },
+    {
+     "id": "E2",
+     "gps": [
+      1410220818,
+      1416268818
+     ],
+     "utc": "2024-09-13 00:00 to 2024-11-22 00:00",
+     "note": "LHO input-laser (NPRO) glitch period reported in arXiv:2608.12193"
+    },
+    {
+     "id": "E3",
+     "gps": [
+      1416268818,
+      1422118818
+     ],
+     "utc": "2024-11-22 00:00 to 2025-01-28 17:00"
+    }
+   ],
+   "exclusions": {
+    "file_intervals_from": "config/dante_light_o4b_shadow_v2.json",
+    "file_intervals_rule": "files overlapping the DANTE-Light shadow tuning interval or its three evaluation blocks (768 windows already evaluated)",
+    "file_points_from": "scripts/diagnostics/o4b_decimation_check/score_per_window.csv",
+    "file_points_rule": "files containing the windows scored in the decimation check (start and start + 64 s)"
+   }
+  },
+  "O4a": {
+   "dataset": "O4a_4KHZ_R1",
+   "metadata_dir": "scripts/diagnostics/o4b_a2/metadata_o4a",
+   "official_run_bounds_gps": [
+    1368975618,
+    1389456018
+   ],
+   "files_per_detector_stratum": 180,
+   "strata": [
+    {
+     "id": "O4A",
+     "gps": [
+      1368975618,
+      1389456018
+     ],
+     "utc": "2023-05-24 15:00 to 2024-01-16 16:00"
+    }
+   ],
+   "exclusions": {
+    "window_guard_from": "scripts/diagnostics/o4b_a2/o4a_prior_use_windows.csv",
+    "window_guard_s": 96,
+    "window_guard_rule": "windows starting within 96 s of any native-index training window or native-calibration window, in either detector; primary candidates are NOT excluded"
+   }
+  }
+ }
+}
