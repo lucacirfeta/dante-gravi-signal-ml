@@ -1,0 +1,110 @@
+{
+ "schema_version": 1,
+ "contract_id": "dante-gspy-o3b-positive-control-v1",
+ "status": "FROZEN_BEFORE_ANY_O3B_STRAIN_READ_FOR_THIS_ANALYSIS",
+ "question": "At a fixed false-alarm rate on catalogue-quiet O3b windows, which catalogued Gravity Spy glitches (by class and Omicron SNR) are flagged by the frozen O4a native DANTE score and by each of three energy statistics, when the glitch sits at its natural position in a 32 s grid window?",
+ "frozen_inputs": {
+  "native_index_sha256": "6a24ba02a6925bd5527b804c3ae8aa06b73fc36a654c8a6f789d22a1b3f2403b",
+  "native_p99_o4a_descriptive_only": {
+   "H1": 0.2121588587760954,
+   "L1": 0.2203438572585587
+  },
+  "top_k_source": "config.yaml patch_novelty.k_baseline",
+  "representation_source": "config/dante_multiscale_efficiency_v2.json representation.discovery",
+  "runner": "scripts/diagnostics/o4b_a2/o4b_a2.py (mode run), unchanged",
+  "adaptation_to_o3b": "none: no index, dictionary or model parameter is fitted on O3b; only the per-method decision threshold is taken from O3b quiet windows"
+ },
+ "catalogue": {
+  "source": "Zenodo record 5649212, Gravity Spy Machine Learning Classifications of LIGO Glitches from Observing Runs O1, O2, O3a, and O3b (CC BY 4.0), doi:10.5281/zenodo.5649212",
+  "files": {
+   "H1": {
+    "name": "H1_O3b.csv",
+    "bytes": 111575139,
+    "md5": "590290fe3c7ddf8cd9fa85c3a09cd5e4"
+   },
+   "L1": {
+    "name": "L1_O3b.csv",
+    "bytes": 216062292,
+    "md5": "90d0bc16448bca72818ed9abf267979c"
+   }
+  },
+  "trigger_definition": "Omicron triggers on GDS-CALIB_STRAIN with SNR >= 7.5 and peak frequency 10-2048 Hz, classified by the Gravity Spy model",
+  "deduplication": "rows sharing the same event_time are one trigger: the row with the largest snr, then the smallest gravityspy_id, is kept",
+  "time_column": "event_time"
+ },
+ "common": {
+  "run": "O3b",
+  "dataset": "O3b_4KHZ_R1",
+  "official_run_bounds_gps": [
+   1256655618,
+   1269363618
+  ],
+  "metadata_dir": "scripts/diagnostics/gspy_o3b_control/metadata_o3b",
+  "detectors": [
+   "H1",
+   "L1"
+  ],
+  "dq_flags": [
+   "DATA",
+   "CBC_CAT1",
+   "NO_DETCHAR_HW_INJ",
+   "NO_STOCH_HW_INJ"
+  ],
+  "cw_hardware_injections": "no veto, as in arm A2 (author decision 2026-10-07)",
+  "window_s": 32,
+  "whitening_pad_s": 4,
+  "file_duration_s": 4096,
+  "grid": "gps_start multiple of 32 s",
+  "context_rule": "40 s context inside one segment of the intersection of the dq_flags and inside one 4096 s file",
+  "seed": 20261207,
+  "roles": "each 4096 s file is assigned by sha256(seed|o3b-role|detector|file_start): even first byte = evaluation, odd = reserve; by file, before any read. Only evaluation files are used here; the reserve half of O3b stays untouched",
+  "exclusions": {
+   "guard_s": 128,
+   "rule": "a window starting at g is removed if any listed time t, from either detector, satisfies |t - g| < guard_s",
+   "prior_use_from": "scripts/diagnostics/gspy_o3b_control/o3b_prior_use_times.csv",
+   "prior_use_note": "every O3b time stored in the repository by earlier work (v6 known-glitch controls, cross-run domain-shift splits, DANTE-Light known-glitch splits, identities and replay cases)",
+   "gw_events_from": "scripts/diagnostics/gspy_o3b_control/o3b_gw_events.csv",
+   "gw_events_note": "GWOSC event API, all events with GPS inside O3b (GWTC-3 confident and marginal, O3 IMBH marginal, O3 discovery papers)"
+  },
+  "catalogue_span": "the catalogue content of a window starting at g is the set of deduplicated triggers with event_time in [g - catalogue_guard_s, g + window_s + catalogue_guard_s)",
+  "catalogue_guard_s": 8,
+  "no_outcome_used_for_selection": true,
+  "nonfinite_rule": "a window with non-finite strain or whitened series is excluded and counted, never replaced"
+ },
+ "background": {
+  "files_per_detector": 180,
+  "windows_per_file": 28,
+  "selection": "per detector: evaluation files with at least windows_per_file admissible windows, ordered by sha256(seed|o3b-file|detector|file_start), first files_per_detector; inside each file admissible windows ordered by sha256(seed|o3b-window|detector|gps_start), first windows_per_file. The catalogue is not used for this selection",
+  "quiet": "a background window is catalogue-quiet if its catalogue span contains no trigger of any class and any confidence"
+ },
+ "positives": {
+  "eligibility": "the catalogue span contains at least one trigger; all triggers in the span carry the same ml_label; the loudest trigger (largest snr) has ml_confidence >= min_ml_confidence and event_time in [g + core_margin_s, g + window_s - core_margin_s); the label is not in excluded_labels",
+  "min_ml_confidence": 0.9,
+  "core_margin_s": 2,
+  "excluded_labels": [
+   "No_Glitch",
+   "None_of_the_Above",
+   "Chirp"
+  ],
+  "snr_bins": [
+   7.5,
+   10,
+   15,
+   30,
+   100,
+   null
+  ],
+  "snr_bin_names": [
+   "7.5-10",
+   "10-15",
+   "15-30",
+   "30-100",
+   "100+"
+  ],
+  "cell": "detector x ml_label x SNR bin of the loudest trigger",
+  "max_windows_per_file_and_cell": 2,
+  "max_windows_per_cell": 100,
+  "min_windows_per_cell": 50,
+  "selection": "per cell: eligible windows ordered by sha256(seed|o3b-pos|detector|ml_label|gps_start); windows are taken in that order, skipping a window when its file already gave max_windows_per_file_and_cell windows to the cell, until max_windows_per_cell; a cell with fewer than min_windows_per_cell is not evaluated and is listed as insufficient"
+ }
+}
