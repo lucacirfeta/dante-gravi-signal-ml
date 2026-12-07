@@ -1,0 +1,79 @@
+gate {"list_sha256_equal": {"background": true, "positive": true, "run": true}, "coverage": {"listed": 14378, "scored": 14378, "excluded_nonfinite": 0, "missing": 0, "error_rows_open_or_superseded": 0}}
+COMPLETE_AND_GATE_PASS True
+
+H1: background 5040 (quiet 3988), positives 1899; control validity {"native_score": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}, "peak": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}, "topk": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}, "mean": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}}
+cell                                 n  native    peak    topk    mean  native-only  energy-only
+Blip_Low_Frequency|10-15            79    0.08    0.85    0.27    0.18       0.00         0.78
+Blip_Low_Frequency|15-30            67    0.31    0.99    0.42    0.36       0.00         0.67
+Blip_Low_Frequency|7.5-10          100    0.02    0.64    0.27    0.21       0.00         0.74
+Blip|10-15                         100    0.14    0.50    0.12    0.05       0.01         0.39
+Blip|15-30                         100    0.17    0.65    0.20    0.18       0.00         0.51
+Blip|30-100                        100    0.40    0.97    0.41    0.35       0.00         0.57
+Blip|7.5-10                        100    0.03    0.11    0.05    0.03       0.01         0.13
+Extremely_Loud|100+                100    1.00    1.00    1.00    1.00       0.00         0.00
+Fast_Scattering|7.5-10              50    0.02    0.86    0.80    0.32       0.00         0.94
+Koi_Fish|100+                      100    0.99    1.00    1.00    0.97       0.00         0.01
+Koi_Fish|30-100                    100    0.87    1.00    0.90    0.89       0.00         0.13
+Low_Frequency_Burst|7.5-10          61    0.03    0.02    0.03    0.05       0.02         0.05
+Low_Frequency_Lines|7.5-10         100    0.00    0.01    0.12    0.01       0.00         0.14
+Repeating_Blips|15-30               51    0.29    0.94    0.49    0.39       0.00         0.65
+Scattered_Light|10-15              100    0.79    1.00    1.00    0.62       0.00         0.21
+Scattered_Light|15-30              100    0.98    1.00    1.00    0.97       0.00         0.02
+Scattered_Light|30-100             100    1.00    1.00    1.00    1.00       0.00         0.00
+Scattered_Light|7.5-10             100    0.15    0.97    0.84    0.09       0.00         0.85
+Tomte|10-15                         50    0.30    1.00    0.46    0.40       0.00         0.70
+Tomte|15-30                         84    0.57    0.99    0.76    0.58       0.00         0.43
+Tomte|30-100                        57    0.81    1.00    0.91    0.84       0.00         0.19
+Whistle|7.5-10                     100    0.14    0.37    0.04    0.00       0.02         0.27
+   Blip ENERGY_AT_LEAST_AS_GOOD stable {'peak': 'BASELINE_DOMINATES', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+   Blip_Low_Frequency ENERGY_AT_LEAST_AS_GOOD stable {'peak': 'BASELINE_DOMINATES', 'topk': 'BASELINE_DOMINATES', 'mean': 'BASELINE_DOMINATES'}
+   Extremely_Loud NOT_SHOWN stable {'peak': 'NOT_RESOLVED', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+   Fast_Scattering ENERGY_AT_LEAST_AS_GOOD stable {'peak': 'BASELINE_DOMINATES', 'topk': 'BASELINE_DOMINATES', 'mean': 'BASELINE_DOMINATES'}
+   Koi_Fish ENERGY_AT_LEAST_AS_GOOD stable {'peak': 'BASELINE_DOMINATES', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+   Low_Frequency_Burst NOT_SHOWN stable {'peak': 'NOT_RESOLVED', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+   Low_Frequency_Lines ENERGY_AT_LEAST_AS_GOOD not stable {'peak': 'NOT_RESOLVED', 'topk': 'BASELINE_DOMINATES', 'mean': 'NOT_RESOLVED'}
+   Repeating_Blips ENERGY_AT_LEAST_AS_GOOD stable {'peak': 'BASELINE_DOMINATES', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+   Scattered_Light ENERGY_AT_LEAST_AS_GOOD stable {'peak': 'BASELINE_DOMINATES', 'topk': 'BASELINE_DOMINATES', 'mean': 'NOT_RESOLVED'}
+   Tomte ENERGY_AT_LEAST_AS_GOOD stable {'peak': 'BASELINE_DOMINATES', 'topk': 'BASELINE_DOMINATES', 'mean': 'NOT_RESOLVED'}
+   Whistle ENERGY_AT_LEAST_AS_GOOD not stable {'peak': 'BASELINE_DOMINATES', 'topk': 'NOT_RESOLVED', 'mean': 'DANTE_ADDS_SENSITIVITY'}
+
+L1: background 5040 (quiet 3046), positives 2584; control validity {"native_score": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}, "peak": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}, "topk": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}, "mean": {"recall": 1.0, "ci95": [1.0, 1.0], "valid": true}}
+cell                                 n  native    peak    topk    mean  native-only  energy-only
+Blip_Low_Frequency|10-15           100    0.10    0.47    0.05    0.05       0.01         0.39
+Blip_Low_Frequency|15-30            64    0.53    0.91    0.34    0.31       0.03         0.41
+Blip_Low_Frequency|7.5-10          100    0.03    0.00    0.00    0.01       0.03         0.01
+Blip|10-15                         100    0.09    0.15    0.05    0.05       0.03         0.10
+Blip|15-30                         100    0.13    0.37    0.06    0.06       0.01         0.25
+Blip|30-100                         61    0.39    0.67    0.28    0.25       0.02         0.31
+Blip|7.5-10                        100    0.06    0.00    0.01    0.01       0.05         0.00
+Extremely_Loud|100+                100    1.00    1.00    1.00    1.00       0.00         0.00
+Fast_Scattering|10-15              100    0.37    0.85    0.81    0.73       0.00         0.59
+Fast_Scattering|15-30              100    0.78    1.00    1.00    0.99       0.00         0.22
+Fast_Scattering|7.5-10             100    0.03    0.19    0.41    0.36       0.01         0.46
+Koi_Fish|100+                      100    0.96    1.00    0.96    0.95       0.00         0.04
+Koi_Fish|30-100                    100    0.94    1.00    0.89    0.88       0.00         0.06
+Low_Frequency_Burst|10-15          100    0.06    0.11    0.08    0.02       0.01         0.11
+Low_Frequency_Burst|15-30           77    0.12    0.16    0.17    0.08       0.00         0.08
+Low_Frequency_Burst|7.5-10         100    0.01    0.00    0.00    0.00       0.01         0.00
+Low_Frequency_Lines|10-15           62    0.02    0.02    0.02    0.02       0.00         0.00
+Low_Frequency_Lines|7.5-10         100    0.02    0.00    0.00    0.00       0.02         0.00
+Scattered_Light|10-15              100    0.62    0.82    0.62    0.25       0.00         0.29
+Scattered_Light|100+                68    1.00    1.00    1.00    1.00       0.00         0.00
+Scattered_Light|15-30              100    0.91    0.92    0.96    0.86       0.00         0.07
+Scattered_Light|30-100             100    1.00    0.98    1.00    0.99       0.00         0.00
+Scattered_Light|7.5-10             100    0.11    0.23    0.15    0.01       0.01         0.21
+Tomte|10-15                        100    0.29    0.75    0.06    0.07       0.03         0.50
+Tomte|15-30                        100    0.65    1.00    0.47    0.37       0.00         0.35
+Tomte|30-100                       100    0.87    1.00    0.79    0.75       0.00         0.13
+Tomte|7.5-10                       100    0.05    0.06    0.01    0.03       0.03         0.06
+Whistle|7.5-10                      52    0.27    0.02    0.06    0.02       0.21         0.00
+   Blip ENERGY_AT_LEAST_AS_GOOD not stable {'peak': 'BASELINE_DOMINATES', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+   Blip_Low_Frequency ENERGY_AT_LEAST_AS_GOOD not stable {'peak': 'BASELINE_DOMINATES', 'topk': 'NOT_RESOLVED', 'mean': 'DANTE_ADDS_SENSITIVITY'}
+   Extremely_Loud NOT_SHOWN stable {'peak': 'NOT_RESOLVED', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+   Fast_Scattering ENERGY_AT_LEAST_AS_GOOD not stable {'peak': 'BASELINE_DOMINATES', 'topk': 'BASELINE_DOMINATES', 'mean': 'BASELINE_DOMINATES'}
+   Koi_Fish NOT_SHOWN stable {'peak': 'NOT_RESOLVED', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+   Low_Frequency_Burst NOT_SHOWN not stable {'peak': 'NOT_RESOLVED', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+   Low_Frequency_Lines NOT_SHOWN stable {'peak': 'NOT_RESOLVED', 'topk': 'NOT_RESOLVED', 'mean': 'NOT_RESOLVED'}
+   Scattered_Light ENERGY_AT_LEAST_AS_GOOD not stable {'peak': 'BASELINE_DOMINATES', 'topk': 'NOT_RESOLVED', 'mean': 'DANTE_ADDS_SENSITIVITY'}
+   Tomte ENERGY_AT_LEAST_AS_GOOD not stable {'peak': 'BASELINE_DOMINATES', 'topk': 'DANTE_ADDS_SENSITIVITY', 'mean': 'DANTE_ADDS_SENSITIVITY'}
+   Whistle DANTE_ADDS_OVER_ENERGY not stable {'peak': 'DANTE_ADDS_SENSITIVITY', 'topk': 'DANTE_ADDS_SENSITIVITY', 'mean': 'DANTE_ADDS_SENSITIVITY'}

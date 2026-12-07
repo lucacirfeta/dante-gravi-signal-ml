@@ -2,7 +2,9 @@
 
 Usage:
   python o4b_a2.py validate REPO ASSETS OUT N      recompute N O4a native-calibration windows per detector (gate)
-  python o4b_a2.py run      REPO ASSETS OUT LIST   score a frozen window list (jsonl with run, detector, gps_start, file_start, stratum); resumable
+  python o4b_a2.py run      REPO ASSETS OUT LIST   score a frozen window list (jsonl with run, detector, gps_start, file_start, stratum); resumable;
+                                                 TIME_BUDGET_S stops cleanly after that many seconds (chunked execution);
+                                                 FETCHERS=N reads the contexts in N separate processes (same bytes, same scoring)
 ASSETS holds the frozen O4a artefacts (native index npz, native calibration jsonl). Nothing is fitted here.
 """
 import sys, os, json, time, hashlib, numpy as np
@@ -27,7 +29,22 @@ def init():
     with np.load(INDEX, allow_pickle=False) as z: C = np.asarray(z["embeddings"], dtype=np.float32)
     G["C"] = torch.nn.functional.normalize(torch.from_numpy(C), dim=-1); G["torch"] = torch
     G["model"] = timm.create_model("vit_small_patch14_reg4_dinov2.lvd142m", pretrained=True).eval(); G["cm"] = plt.get_cmap("cividis")
-def work(job):
+def fetch(job):
+    """Read the raw 40 s contexts of one job (network only, no model): used when FETCHERS > 0."""
+    import h5py, fsspec
+    jobid, run, det, windows = job; fs = fsspec.filesystem("https", block_size=2**20); handles = {}; out = []
+    def strain(f0):
+        if f0 not in handles: handles[f0] = h5py.File(fs.open(url(run, det, f0), "rb"), "r")["strain/Strain"]
+        return handles[f0]
+    for w in windows:
+        g = float(w["gps_start"]); a, b = int(round(g - PAD)), int(round(g + DUR + PAD)); x = err = None
+        for attempt in range(4):
+            try: x = np.ascontiguousarray(np.concatenate([strain(f)[(max(a, f) - f) * FS:(min(b, f + 4096) - f) * FS] for f in range((a // 4096) * 4096, b, 4096)])); err = None; break
+            except Exception as exc:
+                handles.clear(); err = repr(exc)[:200]; time.sleep(2 + 3 * attempt)
+        out.append((w, x, err))
+    return jobid, run, det, out
+def work(job, pre=None):
     import h5py, fsspec
     from PIL import Image
     from scipy.ndimage import zoom
@@ -35,6 +52,7 @@ def work(job):
     from src.core.preprocessor import whiten_context, extract_clean_subwindow, generate_qtransform
     torch, model, C, CM = G["torch"], G["model"], G["C"], G["cm"]; MEAN, STD = np.array([0.485, 0.456, 0.406], np.float32), np.array([0.229, 0.224, 0.225], np.float32)
     jobid, run, det, windows = job; fs = fsspec.filesystem("https", block_size=2**20); handles = {}; out = []; grids = []
+    pre = {float(w["gps_start"]): (x, err) for w, x, err in pre} if pre is not None else None
     def strain(f0):
         if f0 not in handles: handles[f0] = h5py.File(fs.open(url(run, det, f0), "rb"), "r")["strain/Strain"]
         return handles[f0]
@@ -52,7 +70,11 @@ def work(job):
     for w in windows:
         g = float(w["gps_start"]); a, b = int(round(g - PAD)), int(round(g + DUR + PAD)); base = dict(detector=det, gps_start=g, error="", excluded="")
         try:
-            x = read(a, b); assert x.shape == ((b - a) * FS,)
+            if pre is None: x = read(a, b)
+            else:
+                x, err = pre[g]
+                if x is None: raise RuntimeError(err)
+            assert x.shape == ((b - a) * FS,)
             if not np.isfinite(x).all(): out.append({**base, "excluded": "nonfinite_strain"}); continue
             wh, pad = whiten_context(TimeSeries(x, sample_rate=FS, t0=float(a)), g, g + DUR, pad=PAD); assert pad["effective_left"] > PAD - 0.01 and pad["effective_right"] > PAD - 0.01, pad
             clean = extract_clean_subwindow(wh, g, g + DUR)
@@ -72,6 +94,7 @@ def work(job):
     if grids:
         path = os.path.join(OUT, "grids", jobid + ".npy"); np.save(path + ".tmp.npy", np.stack(grids)); os.replace(path + ".tmp.npy", path)
     return out
+def work_pre(item): return work((item[0], item[1], item[2], [w for w, _, _ in item[3]]), pre=item[3])
 if __name__ == "__main__":
     os.makedirs(os.path.join(OUT, "grids"), exist_ok=True); t0 = time.time()
     if MODE == "validate":
@@ -87,20 +110,47 @@ if __name__ == "__main__":
                  seconds=round(time.time() - t0, 1), seconds_per_window=round((time.time() - t0) / max(1, len(ok)), 2), k=K)
         json.dump(dict(summary=S, rows=res), open(os.path.join(OUT, "validation_o4a.json"), "w"), indent=1); print(json.dumps(S, indent=1))
     else:
-        wins = [json.loads(l) for l in open(ARG)]; res_path = os.path.join(OUT, "scores.jsonl"); done = set()
+        wins = [json.loads(l) for l in open(ARG)]; res_path = os.path.join(OUT, "scores.jsonl"); done = set(); BUDGET = float(os.environ.get("TIME_BUDGET_S", "0"))
         if os.path.exists(res_path):
+            good = []
             for line in open(res_path):
                 try: r = json.loads(line)
                 except Exception: continue
+                good.append(line if line.endswith("\n") else line + "\n")
                 if not r["error"]: done.add((r["detector"], float(r["gps_start"])))
+            with open(res_path + ".tmp", "w") as fh: fh.writelines(good)   # drop a line cut short by an interrupted call
+            os.replace(res_path + ".tmp", res_path)
         groups = {}
         for w in wins:
             if (w["detector"], float(w["gps_start"])) not in done: groups.setdefault((w["run"], w["detector"], int(w["file_start"])), []).append(w)
         jobs = [(hashlib.sha1(f"{time.time_ns()}|{r}|{d}|{f}|{i}".encode()).hexdigest()[:16], r, d, v[i:i + 7]) for (r, d, f), v in sorted(groups.items(), key=lambda kv: hashlib.sha256(str(kv[0]).encode()).hexdigest()) for i in range(0, len(v), 7)]
         print("windows", sum(len(j[3]) for j in jobs), "jobs", len(jobs), "already done", len(done), flush=True); n = 0
+        NF = int(os.environ.get("FETCHERS", "0"))
+        if NF:   # network readers decoupled from the scoring processes (latency-bound links)
+            import threading
+            sem = threading.Semaphore(int(os.environ.get("MAX_PENDING", "10"))); pending = []; stop = False
+            with Pool(NF) as io, Pool(int(os.environ.get("NPROC", "3")), initializer=init) as pool, open(res_path, "a") as fh:
+                def drain(block):
+                    global_n = 0
+                    for r in list(pending):
+                        if block or r.ready():
+                            out = r.get(); pending.remove(r); sem.release()
+                            for row in out: fh.write(json.dumps(row) + "\n")
+                            fh.flush(); global_n += len(out)
+                    return global_n
+                for item in io.imap_unordered(fetch, jobs):
+                    while not sem.acquire(timeout=0.2): n += drain(False)
+                    pending.append(pool.apply_async(work_pre, (item,))); n += drain(False)
+                    if n and n % 140 < 7: print(n, round(time.time() - t0), "s", flush=True)
+                    if BUDGET and time.time() - t0 > BUDGET: stop = True; break
+                if stop:
+                    n += drain(False); print("budget reached", n, round(time.time() - t0), "s", flush=True); io.terminate(); pool.terminate()
+                else: n += drain(True); print("finished", n, round(time.time() - t0), "s", flush=True)
+            sys.exit(0)
         with Pool(int(os.environ.get("NPROC", "3")), initializer=init) as pool, open(res_path, "a") as fh:
             for out in pool.imap_unordered(work, jobs):
                 for r in out: fh.write(json.dumps(r) + "\n")
                 fh.flush(); n += len(out)
                 if n % 70 < 7: print(n, round(time.time() - t0), "s", flush=True)
-        print("finished", n, round(time.time() - t0), "s", flush=True)
+                if BUDGET and time.time() - t0 > BUDGET: print("budget reached", n, round(time.time() - t0), "s", flush=True); pool.terminate(); break
+            else: print("finished", n, round(time.time() - t0), "s", flush=True)

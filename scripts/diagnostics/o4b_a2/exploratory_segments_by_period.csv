@@ -1,0 +1,11 @@
+detector,period,days,live_days,duty,segment_ends,ends_per_live_day,median_segment_h,frac_segments_under_1h
+H1,E1 start-Jul12,93.4,56.3,0.603,346,6.14,2.13,0.37
+H1,E1 Aug24-Sep13,20.0,12.2,0.611,77,6.31,1.99,0.27
+H1,E2a Sep13-Oct23 (first NPRO),40.0,22.8,0.569,191,8.39,2.02,0.33
+H1,E2b Oct29-Nov22 (O3 spare),24.0,6.3,0.262,84,13.38,1.21,0.44
+H1,E3 Nov22-Jan28,67.7,43.9,0.648,242,5.52,2.51,0.35
+L1,E1 start-Jul12,93.4,69.9,0.748,479,6.86,0.9,0.51
+L1,E1 Aug24-Sep13,20.0,14.4,0.721,53,3.68,2.57,0.23
+L1,E2a Sep13-Oct23 (first NPRO),40.0,21.8,0.546,81,3.71,2.06,0.33
+L1,E2b Oct29-Nov22 (O3 spare),24.0,16.2,0.676,64,3.94,2.38,0.34
+L1,E3 Nov22-Jan28,67.7,47.4,0.7,166,3.5,2.94,0.34
