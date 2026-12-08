@@ -1,0 +1,9 @@
+% Reproducibility and release, draft v0 (2026-12-08). The archive does not exist yet: every item marked TODO is still to be done.
+\section{Reproducibility and release}\label{sec:release}
+All inputs are public: strain from GWOSC~\cite{GWOSC_O3,GWOSC_O4a}, read with GWpy~\cite{Macleod2021}, and the Gravity Spy
+classifications of O3b~\cite{GravitySpyData}. The repository contains, for each experiment, the frozen contract and protocol, the
+window lists, the per-window scores of every statistic, the analysis code, the report with the deviations of execution, and the
+predictions written before the data were read. A script recomputes every number quoted in Sec.~\ref{sec:results} from these files.
+% TODO: Zenodo archive with DOI; commit hash of the release; score-file format (run, detector, gps_start, score) and metrics script
+% that takes such a file for a new method and returns the tables of Sec. V.
+To enter another method one needs only to score the listed windows and apply the released metrics code.
