@@ -58,6 +58,35 @@ Pc = J("/pca_entry/summary.json"); ev = [Pc["arm_32s"]["rule"][d]["model"]["expl
 chk("PCA explained variance min", min(ev), 0.21); chk("PCA explained variance max", max(ev), 0.34); eq("PCA k at the cap everywhere", {Pc["arm_32s"]["rule"][d]["model"]["k_full"] for d in ("H1", "L1")} | {v["k_full"] for d in ("H1", "L1") for v in Pc["arm_centred"]["rule"][d]["model"].values()}, {64})
 c = Pc["arm_centred"]["rule"]["L1"]["cells"]; eq("PCA centred L1 Blip 15-30", [round(c["Blip|15-30"]["methods"][m]["recall"], 2) for m in ("native", "pca")], [1.0, 0.12]); eq("PCA centred L1 Whistle 7.5-10", [round(c["Whistle|7.5-10"]["methods"][m]["recall"], 2) for m in ("native", "pca")], [0.63, 0.4])
 eq("PCA centred H1 matched rate recovers nothing", max(x["methods"]["pca"]["recall"] for x in Pc["arm_centred"]["rule"]["H1"]["matched_rate_cells"].values()), 0.0)
+# 7. amplitude scale of the injections (exploratory), recomputed from the stored trials
+import os; sys.path.insert(0, R)
+MT = list(csv.DictReader(gzip.open(D + "/injection_efficiency_matched/trials_matched.csv.gz", "rt"))); MC = list(csv.DictReader(gzip.open(D + "/injection_efficiency_matched/clean_matched.csv.gz", "rt")))
+pks = lambda r: float(np.sqrt(2 * max(float(r[k]) for k in ("e_0.5", "e_1", "e_2", "e_4")))); cellsS = {}
+for r in MT: cellsS.setdefault((r["detector"], r["morphology"], float(r["snr"])), []).append(r)
+medS = {k: float(np.median([pks(r) for r in v])) for k, v in cellsS.items()}; ratS = {k: float(np.median([pks(r) / k[2] for r in v])) for k, v in cellsS.items()}
+for mor, q in (("Blip", 0.79), ("ScatteredLight", 0.45), ("NarrowChirp", 0.40), ("Whistle", 0.30), ("HarmonicComb", 0.20), ("NoiseBlob", 0.20), ("WallOfLines", 0.20)): chk(f"scale ratio {mor}", np.median([v for k, v in ratS.items() if k[1] == mor and k[2] >= 24]), q)
+for det, m, p99 in (("H1", 6.4, 11.8), ("L1", 6.2, 10.5)):
+    x = [pks(r) for r in MC if r["detector"] == det]; chk(f"quiet sqrt(2 peak) median {det}", np.median(x), m, 0.05); chk(f"quiet sqrt(2 peak) 99th percentile {det}", np.percentile(x, 99), p99, 0.05)
+chk("Whistle injected at 32, peak scale H1", medS[("H1", "Whistle", 32.0)], 9.8, 0.05); chk("Whistle injected at 32, peak scale L1", medS[("L1", "Whistle", 32.0)], 9.7, 0.05)
+lead = [medS[k] for k, v in cellsS.items() if np.mean([r["a1"] == "True" for r in v]) - np.mean([r["base"] == "True" for r in v]) >= 0.2]; eq("cells where A1 leads by 0.2 lie in [7.5, 14]", bool(lead) and min(lead) >= 7.5 and max(lead) <= 14, True)
+# 8. extent of catalogued Whistles and the L1 Whistles without power (exploratory), recomputed from the committed scores
+from src.pipeline_v3_multiscale.efficiency_v2_a1_runner import joint_surprise, ENDPOINT_LABELS
+CD = D + "/gspy_o3b_centred"; crow = {(r["detector"], float(r["gps_start"])): r for r in map(json.loads, gzip.open(CD + "/scores.jsonl.gz", "rt")) if not r["error"] and not r["excluded"]}
+cBG = [json.loads(l) for l in open(CD + "/windows_background.jsonl")]; cPO = [json.loads(l) for l in open(CD + "/windows_positive.jsonl")]; gt = lambda ws: [(w, crow[(w["detector"], float(w["gps_start"]))]) for w in ws if (w["detector"], float(w["gps_start"])) in crow]
+for det, md, lng, sht, nlo, nw in (("H1", 0.39, (0.79, 0.70, 22, 11), (0.37, 0.52, 7, 24), 8, 225), ("L1", 0.29, (0.83, 0.71, 23, 5), (0.50, 0.50, 8, 8), 123, 586)):
+    cal = gt([w for w in cBG if w["detector"] == det and w["role"] == "calibration"]); pos = gt([w for w in cPO if w["detector"] == det and w["cell"].startswith("Whistle|")]); fl = {}
+    for m in ("native", "peak"):
+        cbe = {e: np.sort(np.array([r[m][e] for _, r in cal], float)) for e in ENDPOINT_LABELS}; fl[m] = np.array([joint_surprise(r[m], cbe, heldout=True)[0] for _, r in pos]) > S["detectors"][det]["methods"][m]["threshold"]["point_p99"]
+    snr = np.array([w["target"]["snr"] for w, _ in pos]); dur = np.array([w["target"]["duration"] for w, _ in pos]); pf = np.array([w["target"]["peak_frequency"] for w, _ in pos]); tt = np.array([w["target"]["event_time"] for w, _ in pos])
+    low = snr < 15; med = np.median(dur[low]); chk(f"Whistle median duration {det}", med, md)
+    for name, g, q in (("long", low & (dur > med), lng), ("short", low & (dur <= med), sht)):
+        a, b = fl["native"][g], fl["peak"][g]; chk(f"Whistle {name} {det} A1", a.mean(), q[0]); chk(f"Whistle {name} {det} peak", b.mean(), q[1]); eq(f"Whistle {name} {det} discordant", (int((a & ~b).sum()), int((~a & b).sum())), (q[2], q[3]))
+    ratio = np.sqrt(2 * np.array([max(r["peak"][e] for e in ("0.5", "1", "2", "4")) for _, r in pos])) / snr; lo = ratio < 0.5; eq(f"Whistles without power {det}", (int(lo.sum()), len(pos)), (nlo, nw))
+    if det == "L1":
+        for q, a, b in ((16, 995, 514), (84, 1038, 1636)): chk(f"L1 peak frequency p{q} without power", np.percentile(pf[lo], q), a, 0.5); chk(f"L1 peak frequency p{q} with power", np.percentile(pf[~lo], q), b, 0.5)
+        chk("L1 duration without power", np.median(dur[lo]), 0.14); chk("L1 duration with power", np.median(dur[~lo]), 0.38, 0.0051)
+        day = ((tt[lo] - 1256655618) // 86400).astype(int); cnt = sorted(np.bincount(day)[np.bincount(day) > 0], reverse=True); chk("L1 share of windows without power in five days", sum(cnt[:5]) / lo.sum(), 0.76)
+        chk("L1 without power, 32 s map ratio", np.median(np.sqrt(2 * np.array([r["peak"]["primary_32"] for (_, r), k in zip(pos, lo) if k])) / snr[lo]), 0.34)
 bad = [c for c in checks if not c[3]]
 for label, got, quoted, ok in checks: print("ok  " if ok else "FAIL", label, "| computed", got, "| quoted", quoted)
 print(f"\n{len(checks) - len(bad)} of {len(checks)} checks pass"); sys.exit(1 if bad else 0)

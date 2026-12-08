@@ -8,14 +8,14 @@ the multiscale statistic A1 recovers 2{,}695 injections, the peak of the energy 
 mean energy 2{,}137. The ordering depends on morphology. A1 is above all three energy statistics for the two narrowband sweeping
 families: Whistle at injected SNR 32 (100\% in both detectors, against at most 18\% in H1 and 40\% in L1) and NarrowChirp at SNR 16
 (43\% and 30\%, against at most 5\%). The same label holds for injected slow scattering in H1 only. For Blip the peak energy is at least as good (94\% and 98\% at SNR 16, against 60\% and 56\%).
-Three synthetic families are recovered by no method. These results motivated the single confirmatory hypothesis of
+Three synthetic families are recovered by no method. Section~\ref{sec:res-scale} expresses these amplitudes on the scale of the catalogue. These results motivated the single confirmatory hypothesis of
 Sec.~\ref{sec:res-centred}.
 
 \subsection{Transfer of the frozen threshold from O4a to O4b}\label{sec:res-transfer}
 The O4a threshold of the native score was calibrated on background from which candidate neighbourhoods had been removed. On 5{,}040
 unselected O4a windows per detector it flags 1.25\% [0.91, 1.63] (H1) and 2.98\% [1.85, 4.33] (L1), not 1\%. Applied unchanged to
 5{,}040 unselected O4b windows per detector, the flagged fraction changes by a factor 1.28 (97.5\% interval [0.86, 1.98]) in H1 and
-0.89 [0.53, 1.61] in L1: the pre-registered criterion of stability within a factor two holds in both. The positive control of that
+0.89 [0.53, 1.61] in L1 (Fig.~\ref{fig:transfer}): the pre-registered criterion of stability within a factor two holds in both. The positive control of that
 experiment was invalid, because the period chosen for it has documented glitches in laser channels and not in the strain; the control
 was replaced by the experiments below.
 
@@ -41,8 +41,12 @@ integrated energy statistics in both detectors below SNR 30 (L1 at 7.5--10: 70 a
 Two properties of the positives bound what this test can show. First, the comparison discriminates only below SNR 15: in L1, 47\% of
 the catalogued Whistles at SNR 15--30 and 24\% at 30--100 have no excess power in the centred crops of the public strain
 ($\sqrt{2E_{\rm peak}}$ below half the catalogue SNR), and both A1 and the peak statistic recover essentially all the others. The
-recall of every method is therefore not monotonic in SNR. The missing Whistles are not those that peak near the upper edge of the
-band; we have not identified the cause. Second, for short glitches the peak statistic is nearly the variable that selected the
+recall of every method is therefore not monotonic in SNR. Over all bins these are 123 of the 586 L1 Whistles (8 of 225 in H1). They are absent from the 32~s map as well, their catalogue
+peak frequencies lie in a narrow range around 1~kHz (16th to 84th percentile 995--1038~Hz, against 514--1636~Hz for the others), they
+are shorter (median catalogue duration 0.14~s against 0.38~s), and 76\% of them fall in five days. The catalogue was produced on the
+online channel \texttt{GDS-CALIB\_STRAIN}; the public strain is the offline channel \texttt{DCS-CALIB\_STRAIN\_CLEAN\_SUB60HZ\_C01},
+from which calibration lines and mains harmonics were subtracted~\cite{GWOSC_O3}. We conjecture, and did not verify, that these
+triggers belong to a narrow feature that is not in the released channel. Second, for short glitches the peak statistic is nearly the variable that selected the
 positives (Sec.~\ref{sec:res-omicron}); for Whistles it is not, and there A1 only equals it.
 
 For the descriptive classes, centred Blip, Tomte and Koi fish above SNR 10--15 are recovered by every method. In H1 the energy
@@ -53,6 +57,23 @@ Figure~\ref{fig:omicron} compares $\sqrt{2E_{\rm peak}}$ of the centred crops wi
 pre-registered). The two are on the same scale, with median ratio 1.02 (H1) and 1.09 (L1). For Blip, Tomte and Koi fish the rank
 correlation is 0.97--1.00: on these classes any comparison with the peak statistic is close to a comparison with the selection
 variable. For Whistle it is 0.18 (H1) and 0.44 (L1).
+
+\subsection{Amplitude scale of the injections and extent of the transient}\label{sec:res-scale}
+This subsection is exploratory. The injected signal-to-noise ratio of Sec.~\ref{sec:res-inj} is the optimal matched-filter value of
+the whole waveform; the catalogue value is that of the loudest Omicron tile, which $\sqrt{2E_{\rm peak}}$ reproduces. On the stored
+trials the ratio of the second to the first depends on the family: 0.79 for Blip, 0.45 for slow scattering, 0.40 for NarrowChirp and
+0.30 for Whistle (median at injected values of 24 and above). Windows without injection have a median $\sqrt{2E_{\rm peak}}$ of 6.4
+(H1) and 6.2 (L1), and 1\% of them exceed 11.8 and 10.5. A Whistle injected at 32 therefore has a peak value of 9.8 (H1) and 9.7
+(L1), below what 1\% of quiet windows reach: the peak statistic misses it for that reason, and A1 recovers it. On the common scale
+(Fig.~\ref{fig:injscale}) A1 turns on later than the peak statistic for the compact family and earlier for the extended ones, and
+every cell in which A1 leads by at least 0.2 lies between 7.5 and 14, at the lower edge of the catalogue. The three families recovered by no
+method do not move the peak of the centred crops from its quiet-data value at any injected amplitude (ratio 0.20).
+
+The catalogued Whistles show the same dependence on extent. Below SNR 15, those longer than the median catalogue duration (0.39~s
+in H1, 0.29~s in L1) are recovered more often by A1 than by the peak statistic (H1: 0.79 against 0.70, 22 against 11 discordant
+windows; L1: 0.83 against 0.71, 23 against 5); the shorter ones are not (H1: 0.37 against 0.52, 7 against 24; L1: 0.50 against 0.50,
+8 against 8). This split was chosen after the data were seen, among three that we examined (duration, bandwidth, their product),
+and we attach no test to it.
 
 \subsection{A learned linear baseline}\label{sec:res-pca}
 A third entry, the reconstruction error of a principal-component model fitted to the patch-energy grids of quiet windows, was
@@ -88,3 +109,20 @@ after its rate check failed; L1 at the calibration threshold. Whistle is the con
 excess power in the public strain at the catalogued time.}
 \label{fig:omicron}
 \end{figure*}
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{figures/fig_injection_scale.png}
+\caption{Recall of injected signals against the median $\sqrt{2E_{\rm peak}}$ of the injected windows, which is on the scale of the
+Omicron SNR (exploratory). Each point is one injected matched-filter signal-to-noise ratio (8, 12, 16, 24, 32, 48; 100 trials);
+``ratio'' is the median of $\sqrt{2E_{\rm peak}}$ over the injected value, at 24 and above. The grey band is below the threshold of the
+Gravity Spy catalogue.}
+\label{fig:injscale}
+\end{figure*}
+
+\begin{figure}
+\includegraphics[width=\columnwidth]{figures/fig_threshold_transfer.png}
+\caption{The frozen O4a threshold of the native score on unselected windows (5{,}040 per detector and run). Left: fraction of O4a
+windows flagged, with 95\% intervals; the threshold was calibrated to 1\% on background without candidate neighbourhoods. Right: ratio
+of the O4b to the O4a fraction, with 97.5\% intervals and the pre-registered range of a factor two.}
+\label{fig:transfer}
+\end{figure}

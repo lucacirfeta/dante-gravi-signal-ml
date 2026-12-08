@@ -13,15 +13,22 @@ only if the map differs from quiet data there, and for a whitened map the first 
 can add information about the \emph{shape} of the excess, but for the decision ``is there a transient in this window'' the shape is
 not needed once the amplitude is known.
 
-\subsection{Injections did not predict the result on real glitches}
+\subsection{Injections and catalogue measure amplitude on different scales}
 The injection study had singled out narrowband sweeping signals as the family where the multiscale statistic was better than every
-energy statistic, by a wide margin (Sec.~\ref{sec:res-inj}). The confirmatory test on catalogued Whistles did not reproduce it
-(Sec.~\ref{sec:res-centred}). We see three differences between the two populations, and cannot separate them with these data: the
-two amplitude scales need not be the same quantity, one being the target signal-to-noise ratio of an injected waveform and the
-other that of the loudest Omicron tile; the injected waveforms are idealised members of a family; and the injected Whistles are in the data by construction, while a sizeable fraction of the
-catalogued ones show no excess power in the public strain at the catalogued time. The practical lesson for a benchmark is that
-conclusions per family drawn from injections are hypotheses to be tested on catalogued transients, not results.
-% TODO: state how the injected signal-to-noise ratio is defined in the injection code and compare it with sqrt(2 E_peak) on the injections.
+energy statistic, by a wide margin (Sec.~\ref{sec:res-inj}), and the confirmatory test on catalogued Whistles did not reproduce it
+(Sec.~\ref{sec:res-centred}). The two are reconciled once the amplitudes are put on one scale (Sec.~\ref{sec:res-scale}). The
+injections were specified by matched-filter signal-to-noise ratio, which for an extended waveform is up to three times the value of
+its loudest tile. On the scale of the catalogue the injected advantage sits at the catalogue threshold and just above it, where the
+confirmatory test has its lowest bin and finds a small, non-significant difference in L1 and none in H1 (the opposite at matched rate). The exploratory split by duration points
+the same way: the multiscale statistic gains on transients that are extended and whose peak is close to the level of quiet data, and
+loses on compact ones.
+
+Two consequences follow. First, a benchmark must state injected amplitudes on the scale of the catalogue it is compared with, or on
+both; an efficiency curve against matched-filter signal-to-noise ratio favours any statistic that integrates along the signal, by
+an amount that depends on the family. Second, the baseline that this behaviour has to be compared with is not the peak but an
+excess-power statistic matched to the extent of the signal~\cite{Anderson2001}, such as the summed energy of a cluster of tiles. Our
+top-$k$ and mean statistics integrate over a fixed fraction of the whole map and are not that baseline. Whether the embedding adds
+anything to a clustered energy on extended transients is open, and can be tested on catalogue data that this work has not read.
 
 \subsection{What the catalogue selection allows us to say}
 The positives are Omicron triggers. For short glitches the peak statistic is nearly the variable that selected them
@@ -40,8 +47,8 @@ when it fails, for any comparison at a nominal false-alarm rate.
 \subsection{What was not tested}
 Three questions are outside these measurements, and the negative result should not be extended to them.
 \begin{enumerate}
-\item \emph{Transients that are not in the catalogue.} A detector that responds to something other than excess power would show its
-value here. Without labels this needs a different design, for instance coincidence with auxiliary channels.
+\item \emph{Transients that are not in the catalogue.} A detector that responds to something other than the loudest tile would show
+its value here, in particular on extended transients whose peak is below the catalogue threshold (Sec.~\ref{sec:res-scale}). Without labels this needs a different design, for instance coincidence with auxiliary channels.
 \item \emph{Characterization.} We measured detection. Whether the same embedding groups glitches by morphology, retrieves similar
 glitches, or ranks a glitch of an unseen class above glitches of known classes of the same amplitude was not measured. The last
 question can be asked with the same catalogue, by building the reference with one class held out and comparing at matched
@@ -55,8 +62,8 @@ of Refs.~\cite{Coughlin2019,Soni2021} as the baseline to equal.
 \subsection{Further limits}
 Labels are those of the machine classifier at confidence of at least 0.9 and were not vetted by eye. References and thresholds built
 on O4a were applied to O3b. Thresholds at the 99th percentile rest on a small number of windows above them, which the intervals reflect.
-The positive control of the threshold-transfer experiment was invalid and is reported as such. The cause of the catalogued L1 Whistles
-without excess power in the public strain is not known to us. % TODO(author): ask the Gravity Spy authors or GWOSC before submission.
+The positive control of the threshold-transfer experiment was invalid and is reported as such. A fifth of the catalogued L1 Whistles are not in the public strain, probably because catalogue and public data come from different
+channels (Sec.~\ref{sec:res-centred}); a benchmark built on a catalogue should check each class for presence in the data it uses. % TODO(author): ask the Gravity Spy authors or GWOSC before submission.
 
 \subsection{Corrections to earlier preprints}
 Reference~\cite{Cirfeta2026b} motivated the embedding score with the failure of traditional unsupervised baselines on raw pixels or

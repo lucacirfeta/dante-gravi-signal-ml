@@ -1,0 +1,23 @@
+== H1: point-threshold flags recomputed from the committed scores; recall check Whistle 7.5-10: A1 0.53 peak 0.57
+(1) discordant windows by catalogue duration, SNR below 15 (where the methods are not at ceiling)
+  Whistle          n=225 median duration 0.393 s | short: n=113 A1 0.37 peak 0.52 A1-only  7 peak-only 24 | long: n=112 A1 0.79 peak 0.70 A1-only 22 peak-only 11 | Spearman(A1 minus peak, duration) +0.23 (bandwidth +0.10, duration x bandwidth +0.20)
+  Blip             n=120 median duration 0.047 s | short: n= 64 A1 0.88 peak 1.00 A1-only  0 peak-only  8 | long: n= 56 A1 0.91 peak 1.00 A1-only  0 peak-only  5 | Spearman(A1 minus peak, duration) +0.08 (bandwidth +0.18, duration x bandwidth +0.18)
+  Scattered_Light  n=120 median duration 1.543 s | short: n= 60 A1 0.12 peak 0.77 A1-only  0 peak-only 39 | long: n= 60 A1 0.45 peak 0.93 A1-only  0 peak-only 29 | Spearman(A1 minus peak, duration) +0.10 (bandwidth +0.04, duration x bandwidth +0.06)
+  Fast_Scattering  n=120 median duration 1.625 s | short: n= 62 A1 0.23 peak 0.71 A1-only  3 peak-only 33 | long: n= 58 A1 0.19 peak 0.95 A1-only  0 peak-only 44 | Spearman(A1 minus peak, duration) -0.21 (bandwidth -0.14, duration x bandwidth -0.18)
+(2) Whistles: 8 of 225 with sqrt(2 peak of centred crops)/SNR below 0.5
+== L1: point-threshold flags recomputed from the committed scores; recall check Whistle 7.5-10: A1 0.63 peak 0.52
+(1) discordant windows by catalogue duration, SNR below 15 (where the methods are not at ceiling)
+  Whistle          n=300 median duration 0.292 s | short: n=150 A1 0.50 peak 0.50 A1-only  8 peak-only  8 | long: n=150 A1 0.83 peak 0.71 A1-only 23 peak-only  5 | Spearman(A1 minus peak, duration) +0.21 (bandwidth -0.04, duration x bandwidth +0.16)
+  Blip             n=120 median duration 0.039 s | short: n= 64 A1 0.84 peak 0.88 A1-only  5 peak-only  7 | long: n= 56 A1 0.93 peak 0.91 A1-only  3 peak-only  2 | Spearman(A1 minus peak, duration) +0.02 (bandwidth +0.03, duration x bandwidth +0.05)
+  Tomte            n=120 median duration 0.250 s | short: n= 62 A1 0.98 peak 0.87 A1-only  8 peak-only  1 | long: n= 58 A1 1.00 peak 0.97 A1-only  2 peak-only  0 | Spearman(A1 minus peak, duration) -0.21 (bandwidth -0.15, duration x bandwidth -0.18)
+  Scattered_Light  n=120 median duration 1.500 s | short: n= 62 A1 0.27 peak 0.27 A1-only  8 peak-only  8 | long: n= 58 A1 0.43 peak 0.28 A1-only 12 peak-only  3 | Spearman(A1 minus peak, duration) +0.13 (bandwidth +0.08, duration x bandwidth +0.10)
+  Fast_Scattering  n=120 median duration 1.000 s | short: n= 61 A1 0.69 peak 0.85 A1-only  2 peak-only 12 | long: n= 59 A1 0.58 peak 0.69 A1-only  4 peak-only 11 | Spearman(A1 minus peak, duration) +0.01 (bandwidth +0.02, duration x bandwidth +0.01)
+(2) Whistles: 123 of 586 with sqrt(2 peak of centred crops)/SNR below 0.5
+    same windows, 32 s map: median sqrt(2 peak_32)/SNR 0.34 (with power: 1.10)
+    catalogue SNR      without power: median    21.60 [16-84%: 14.96, 33.81]   with power:    12.44 [8.80, 34.20]   Mann-Whitney p 4.8e-13
+    duration s         without power: median     0.14 [16-84%: 0.08, 0.63]   with power:     0.38 [0.14, 1.01]   Mann-Whitney p 5.4e-14
+    bandwidth Hz       without power: median  1784.57 [16-84%: 1072.33, 5796.91]   with power:  7014.77 [4042.88, 7914.70]   Mann-Whitney p 3.3e-26
+    peak frequency Hz  without power: median  1023.36 [16-84%: 995.30, 1038.31]   with power:  1068.16 [514.12, 1636.34]   Mann-Whitney p 7.5e-02
+    Q                  without power: median    45.25 [16-84%: 22.63, 45.25]   with power:    22.63 [11.31, 45.25]   Mann-Whitney p 7.8e-16
+    days with Whistles without power: 19; with power: 21; in common: 16; share of the without-power windows in the 5 busiest of their days: 0.76
+    A1 flags 0.09 of the windows without power, peak flags 0.10; channel values in the catalogue for these triggers: ['GDS-CALIB_STRAIN']

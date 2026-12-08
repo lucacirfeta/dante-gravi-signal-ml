@@ -31,6 +31,15 @@ is evaluated on the same five endpoints and combined in the same way.
 cross-fitted in five folds by file; the score is the mean squared residual after projection.
 
 \section{Protocol}\label{sec:protocol}
+Figure~\ref{fig:protocol} summarizes the protocol.
+\begin{figure*}
+\includegraphics[width=\textwidth]{figures/fig_protocol.png}
+\caption{The validation protocol. Lists and rules are fixed from public metadata before any strain is read (left); every window is
+scored by the method under test and by energy statistics on the same map (centre); methods are read at a common false-alarm rate
+on quiet data, per class and per bin of catalogue SNR (right).}
+\label{fig:protocol}
+\end{figure*}
+
 \paragraph{Frozen contracts.} For each experiment the populations, the selection of windows, the decision rules, the tests and the
 reading rules were written and committed to the public repository before the corresponding data were read; window lists were built
 from segment metadata and the catalogue only, with hash-based selection. Predictions were written in advance. Deviations of execution
