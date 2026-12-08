@@ -87,6 +87,20 @@ for det, md, lng, sht, nlo, nw in (("H1", 0.39, (0.79, 0.70, 22, 11), (0.37, 0.5
         chk("L1 duration without power", np.median(dur[lo]), 0.14); chk("L1 duration with power", np.median(dur[~lo]), 0.38, 0.0051)
         day = ((tt[lo] - 1256655618) // 86400).astype(int); cnt = sorted(np.bincount(day)[np.bincount(day) > 0], reverse=True); chk("L1 share of windows without power in five days", sum(cnt[:5]) / lo.sum(), 0.76)
         chk("L1 without power, 32 s map ratio", np.median(np.sqrt(2 * np.array([r["peak"]["primary_32"] for (_, r), k in zip(pos, lo) if k])) / snr[lo]), 0.34)
+# 9. pixel-level integrated energy on a third of the calibration windows (exploratory), recomputed from the committed pixel file
+from src.pipeline_v3_multiscale.efficiency_v2_reference import raw_block_bootstrap_p99
+JN = json.load(open(R + "/config/dante_multiscale_efficiency_v2_a1.json"))["joint_null_calibration"]; px = {(r["detector"], float(r["gps_start"])): r for r in map(json.loads, gzip.open(CD + "/exploratory_pixel_energy.jsonl.gz", "rt")) if not r["error"]}
+eq("pixel file windows", len(px), 1765); kk = lambda w: (w["detector"], float(w["gps_start"]))
+for det, lw, sl in (("H1", (0.75, 0.77, 12, 14, 0.23), (0.97, 0.87, 0.18)), ("L1", (0.80, 0.77, 12, 7, 0.48), (0.77, 0.43, 0.18))):
+    cal = [w for w in cBG if w["detector"] == det and w["role"] == "calibration" and kk(w) in px and kk(w) in crow]; pos = [w for w in cPO if w["detector"] == det and kk(w) in px and kk(w) in crow]; eq(f"pixel calibration windows {det}", len(cal), 500)
+    st = lambda w: {"A1": crow[kk(w)]["native"], "peak": crow[kk(w)]["peak"], "cl3": {e: px[kk(w)]["cluster"][e]["3"] for e in ENDPOINT_LABELS}}; sc_, sp_ = [st(w) for w in cal], [st(w) for w in pos]; fl = {}
+    for m in ("A1", "peak", "cl3"):
+        cbe = {e: np.sort(np.array([s[m][e] for s in sc_], float)) for e in ENDPOINT_LABELS}
+        t = raw_block_bootstrap_p99(np.array([joint_surprise(s[m], cbe, heldout=False)[0] for s in sc_]), [str(w["file_start"]) for w in cal], n_resamples=int(JN["bootstrap_resamples"]), seed=int(JN["bootstrap_seed"]), confidence=float(JN["bootstrap_confidence"]), percentile=float(JN["percentile"]))["point_p99"]
+        fl[m] = np.array([joint_surprise(s[m], cbe, heldout=True)[0] for s in sp_]) > t
+    cl = np.array([w["cell"] for w in pos]); snr = np.array([w["target"]["snr"] for w in pos]); dur = np.array([w["target"]["duration"] for w in pos]); wl = np.char.startswith(cl, "Whistle|") & (snr < 15); g = wl & (dur > np.median(dur[wl]))
+    chk(f"subset long Whistle {det} A1", fl["A1"][g].mean(), lw[0]); chk(f"subset long Whistle {det} peak", fl["peak"][g].mean(), lw[1]); eq(f"subset long Whistle {det} discordant", (int((fl["A1"][g] & ~fl["peak"][g]).sum()), int((~fl["A1"][g] & fl["peak"][g]).sum())), (lw[2], lw[3])); chk(f"subset long Whistle {det} cluster", fl["cl3"][g].mean(), lw[4])
+    g = cl == "Scattered_Light|7.5-10"; chk(f"slow scattering 7.5-10 {det} cluster", fl["cl3"][g].mean(), sl[0]); chk(f"... peak", fl["peak"][g].mean(), sl[1]); chk(f"... A1", fl["A1"][g].mean(), sl[2])
 bad = [c for c in checks if not c[3]]
 for label, got, quoted, ok in checks: print("ok  " if ok else "FAIL", label, "| computed", got, "| quoted", quoted)
 print(f"\n{len(checks) - len(bad)} of {len(checks)} checks pass"); sys.exit(1 if bad else 0)

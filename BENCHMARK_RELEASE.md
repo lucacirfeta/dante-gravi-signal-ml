@@ -23,7 +23,7 @@ the data were seen; they are not pre-registered.
 
     python paper_draft/benchmark_v1/tools/check_results_numbers.py .
 
-recomputes every number quoted in the Results from the files above (131 checks). It needs Python 3 with numpy and scipy and the
+recomputes every number quoted in the Results from the files above (148 checks). It needs Python 3 with numpy and scipy and the
 packages imported by `src/pipeline_v3_multiscale/` (see `requirements.txt`). `paper_draft/benchmark_v1/tools/make_figures.py`
 redraws the figures from the same files.
 
