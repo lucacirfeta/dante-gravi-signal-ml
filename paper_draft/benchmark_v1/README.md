@@ -20,8 +20,10 @@ open on arXiv). Second choice: Classical and Quantum Gravity.
 - Added 2026-12-08: `figures/fig_protocol.png`, `fig_injection_scale.png`, `fig_threshold_transfer.png`; exploratory Sec. V.F on the
   amplitude scale of the injections and the extent of the transient; the checker now has 131 checks.
 
-To do: release package (Zenodo archive, score-file format, metrics
-script); acknowledgments and data availability statement.
+- Release: `BENCHMARK_RELEASE.md` at the repository root and `scripts/diagnostics/benchmark_entry/evaluate_entry.py` (entry tool,
+  validated by reproducing the committed summaries from the committed DANTE scores).
+
+To do: Zenodo record and its DOI in the text; acknowledgments and data availability statement.
 
 Required by the journal, to prepare: data availability statement (public GWOSC strain, Gravity Spy catalogue on Zenodo, window lists,
 per-window scores and code in this repository and a Zenodo archive); disclosure of the use of AI tools, which were used throughout
