@@ -50,7 +50,52 @@ def fig_peak_vs_omicron(repo):
     h, l = axes[0].get_legend_handles_labels(); leg = fig.legend(h[::-1], l[::-1], loc="lower center", bbox_to_anchor=(0.5, 0.97), ncol=4, handletextpad=0.2, columnspacing=1.4, markerscale=1.8)
     for lh in leg.legend_handles: lh.set_alpha(1)
     return fig
-FIGURES = {"fig_recall_32s.png": fig_recall_32s, "fig_recall_centred.png": fig_recall_centred, "fig_peak_vs_omicron.png": fig_peak_vs_omicron}
+def fig_injection_scale(repo):
+    """Injection recall against the peak scale sqrt(2 E_peak) (exploratory_scale_cells.csv), A1 and joint peak statistic."""
+    import csv; R = list(csv.DictReader(open(f"{repo}/scripts/diagnostics/injection_efficiency_matched/exploratory_scale_cells.csv")))
+    fams = [("Blip", "Blip"), ("ScatteredLight", "Slow scattering"), ("NarrowChirp", "Narrow chirp"), ("Whistle", "Whistle")]
+    fig, axes = plt.subplots(2, 4, figsize=(7.2, 3.6), sharex=True, sharey=True, gridspec_kw=dict(wspace=0.06, hspace=0.16))
+    for r, det in enumerate(("H1", "L1")):
+        for c, (key, title) in enumerate(fams):
+            ax = axes[r, c]; g = sorted((x for x in R if x["detector"] == det and x["morphology"] == key), key=lambda x: int(x["injected_snr"]))
+            x = np.array([float(v["median_peak_scale"]) for v in g]); ax.axvspan(5, 7.5, color="0.92", lw=0, zorder=0)
+            ax.plot(x, [float(v["recall_peak"]) for v in g], color=COL["peak"], marker="s", ms=3.4, lw=0.9, mec="white", mew=0.4, label="joint peak energy", zorder=3)
+            ax.plot(x, [float(v["recall_a1"]) for v in g], color=COL["dante"], marker="o", ms=4.4, lw=1.6, mec="white", mew=0.4, label="DANTE multiscale (A1)", zorder=5)
+            ax.set_xscale("log"); ax.set_xlim(5, 45); ax.set_ylim(-0.04, 1.04); ax.set_xticks([7.5, 10, 20, 40]); ax.set_xticklabels(["7.5", "10", "20", "40"]); ax.minorticks_off(); ax.set_yticks([0, 0.5, 1])
+            if r == 0: ax.set_title(f"{title}\nratio {np.median([float(v['ratio']) for v in R if v['morphology'] == key and int(v['injected_snr']) >= 24]):.2f}")
+            if c == 0: ax.set_ylabel(det)
+    axes[1, 3].text(16, 0.16, "grey band: below\nthe catalogue\nthreshold of 7.5", fontsize=7, color="0.35", ha="left", va="center")
+    fig.supylabel("recall at 1% false alarms", fontsize=9, x=0.03)
+    h, l = axes[0, 0].get_legend_handles_labels(); fig.legend(h[::-1], l[::-1], loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2, handlelength=1.6, columnspacing=1.6)
+    fig.supxlabel(r"median $\sqrt{2\,\times\,\mathrm{peak\ energy}}$ of the injected windows (Omicron-equivalent SNR)", fontsize=9, y=-0.03); return fig
+def fig_threshold_transfer(repo):
+    """Frozen O4a threshold of the native score: flagged fraction on unselected O4a windows, and O4b to O4a ratio."""
+    A = json.load(open(f"{repo}/scripts/diagnostics/o4b_a2/summary.json")); fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 2.5), gridspec_kw=dict(wspace=0.42))
+    for i, det in enumerate(("H1", "L1")):
+        e = A["E0"][f"{det}|p99"]; y = 100 * e["rate"]; lo, hi = (100 * v for v in e["ci95"]); a.errorbar([i], [y], yerr=[[y - lo], [hi - y]], color=COL["dante"], marker="o", ms=5, lw=1.2, capsize=2.5)
+        a.annotate(f"{y:.2f}%", (i, y), xytext=(9, 0), textcoords="offset points", va="center", fontsize=8)
+        e = A["E1"][det]; lo, hi = e["interval"]; b.errorbar([i], [e["ratio"]], yerr=[[e["ratio"] - lo], [hi - e["ratio"]]], color=COL["dante"], marker="o", ms=5, lw=1.2, capsize=2.5)
+        b.annotate(f"{e['ratio']:.2f}", (i, e["ratio"]), xytext=(9, 0), textcoords="offset points", va="center", fontsize=8)
+    a.axhline(1, color="0.35", lw=0.8, ls="--"); a.text(1.45, 1.06, "nominal 1%", fontsize=7, color="0.35", ha="right", va="bottom"); a.set_ylim(0, 5); a.set_ylabel("O4a windows flagged (%)"); a.set_title("Unselected O4a windows")
+    b.axhspan(0.5, 2, color="0.92", lw=0, zorder=0); b.axhline(1, color="0.35", lw=0.8, ls="--"); b.text(1.45, 2.04, "pre-registered range", fontsize=7, color="0.35", ha="right", va="bottom")
+    b.set_yscale("log"); b.set_ylim(0.4, 2.6); b.set_yticks([0.5, 1, 2]); b.set_yticklabels(["0.5", "1", "2"]); b.minorticks_off(); b.set_ylabel("flagged fraction, O4b / O4a"); b.set_title("Same threshold on O4b")
+    for ax in (a, b): ax.set_xlim(-0.5, 1.5); ax.set_xticks([0, 1]); ax.set_xticklabels(["H1", "L1"])
+    return fig
+def fig_protocol(repo=None):
+    """Schematic of the validation protocol (no data)."""
+    from matplotlib.patches import FancyBboxPatch
+    fig, ax = plt.subplots(figsize=(7.2, 3.3)); ax.set_xlim(0, 100); ax.set_ylim(0, 46); ax.axis("off")
+    cols = [(1, "1  Before any strain is read", COL["mean"], ["Public metadata: segments,\nGravity Spy catalogue", "Window lists by hash:\nquiet, positives per class\nand SNR bin, held-out files", "Frozen contract: rules,\ntests, written predictions"]),
+            (35, "2  Scoring", COL["dante"], ["One time-frequency map\nper window", "Method under test\n(here: DANTE scores)", "Energy on the same map:\npeak, top-$k$, mean"]),
+            (69, "3  Reading", COL["topk"], ["Threshold at 1% of quiet\nwindows; rate check on\nheld-out quiet windows", "Recall per class and SNR\nbin; paired exact tests,\nHolm correction", "Label per class; stability\nat threshold bounds;\ncross-machine check"])]
+    for x0, head, col, boxes in cols:
+        ax.text(x0 + 15, 44.5, head, ha="center", va="center", fontsize=9, color=col, fontweight="bold")
+        for i, t in enumerate(boxes):
+            y0 = 29.5 - i * 14.2; ax.add_patch(FancyBboxPatch((x0, y0), 30, 11.6, boxstyle="round,pad=0,rounding_size=1.2", fc="white", ec=col, lw=1.0)); ax.text(x0 + 15, y0 + 5.8, t, ha="center", va="center", fontsize=8, linespacing=1.25)
+            if i < 2: ax.annotate("", xy=(x0 + 15, y0 - 2.3), xytext=(x0 + 15, y0 - 0.3), arrowprops=dict(arrowstyle="-|>", color=col, lw=0.9, shrinkA=0, shrinkB=0))
+    for x in (31.6, 65.6): ax.annotate("", xy=(x + 2.8, 21), xytext=(x, 21), arrowprops=dict(arrowstyle="-|>", color="0.35", lw=1.1, shrinkA=0, shrinkB=0))
+    return fig
+FIGURES = {"fig_protocol.png": fig_protocol, "fig_injection_scale.png": fig_injection_scale, "fig_threshold_transfer.png": fig_threshold_transfer, "fig_recall_32s.png": fig_recall_32s, "fig_recall_centred.png": fig_recall_centred, "fig_peak_vs_omicron.png": fig_peak_vs_omicron}
 if __name__ == "__main__":
     matplotlib.use("Agg"); repo = sys.argv[1]; out = pathlib.Path(sys.argv[2] if len(sys.argv) > 2 else repo + "/paper_draft/benchmark_v1/figures"); out.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"font.size": 9, "axes.titlesize": 9, "axes.labelsize": 9, "legend.fontsize": 8, "xtick.labelsize": 7, "ytick.labelsize": 7, "axes.spines.top": False, "axes.spines.right": False,
