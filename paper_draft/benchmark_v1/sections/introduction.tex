@@ -1,0 +1,55 @@
+% Introduction, draft v0 (2026-12-08). Every reference is in references.bib and was resolved at its registry on that date.
+% TODO(author) before submission: INSPIRE search and a direct question to people working on detector characterization, to support or
+% correct the sentence "we did not find a shared benchmark".
+\section{Introduction}\label{sec:intro}
+Short bursts of non-Gaussian noise, or glitches, limit the sensitivity of searches for gravitational-wave transients and must be
+identified, classified and, where possible, traced to their cause~\cite{Davis2021}. In the LIGO detectors the first step is done by
+excess-power trigger generators, chiefly Omicron~\cite{Robinet2020}, which tiles the time-frequency plane with the $Q$
+transform~\cite{Chatterji2004} and records every tile above a threshold of signal-to-noise ratio. The second step is classification of
+the triggers by morphology, for which Gravity Spy combines citizen science with a supervised classifier~\cite{Zevin2017,Glanzer2023}.
+New glitch classes have been found with a similarity search in the feature space of that classifier~\cite{Coughlin2019,Soni2021}.
+
+A supervised classifier knows the classes it was trained on. This has motivated methods that need no labels: autoencoders on strain
+or auxiliary channels~\cite{Laguarta2023,Guo2025}, clustering of trigger features~\cite{Ferreira2025}, and embeddings from models
+pre-trained on other domains, audio~\cite{Deshmukh2026} or natural images~\cite{Cirfeta2026a,Cirfeta2026b,Cirfeta2026c}. In its
+strictest form the last approach is attractive: a frozen general-purpose encoder, no training on detector data, and a novelty score
+with respect to a reference built on quiet data.
+
+These methods are hard to compare, with each other and with what detector characterization already does. In the works we read, each reports its own
+evaluation (cluster quality, qualitative agreement with Gravity Spy classes, detection probability against amplitude for its own
+injections), usually without a false-alarm rate on unselected data and without a simple baseline evaluated at the same operating
+point. Shared benchmarks exist for neighbouring tasks. The first machine-learning mock data challenge~\cite{Schafer2023} ranks searches
+for binary black holes by sensitive distance at fixed false-alarm rate, on a month of data. The anomaly-detection challenge
+of Ref.~\cite{Campolongo2025} asks for unmodelled astrophysical signals and removes known glitches from its background.
+Unmodelled-transient searches based on autoencoders~\cite{Raikman2024,Raikman2024b} estimate their background from time slides between
+detectors. Trigger generators are compared on injected sine-Gaussians and band-limited noise~\cite{Son2018,Yarbrough2026}, each work
+with its own set. In all of these the glitch is background, or the method is an excess-power one. We did not find a shared benchmark in
+which the transient noise itself is the target and a learned representation is tested against excess power.
+
+The comparison with excess power is not optional. When only the duration and the band of a transient are known, the sum of the power
+in a time-frequency region is the optimal statistic~\cite{Anderson2001}; a glitch that is visible in a spectrogram has, by
+construction, excess energy there. A method that takes the spectrogram as input must therefore show what it adds to the energy in the
+same map. Work on machine-learning searches has shown how easily this kind of claim goes wrong: detection efficiency depends on how a
+recovery is counted~\cite{Gebhard2019}, a single figure of merit hides regions of parameter space where a method is
+blind~\cite{Nagarajan2025}, and measured sensitivity varies appreciably between evaluation sets~\cite{Koloniari2025}.
+
+This paper has two parts. The first is a validation protocol for unsupervised detectors of transient noise that uses public data
+only~\cite{GWOSC_O3,GWOSC_O4a}: populations defined from segment metadata and the public Gravity Spy catalogue~\cite{GravitySpyData}
+before any strain is read; a common operating point on catalogue-quiet data; recall per class and per bin of catalogue
+signal-to-noise ratio; energy statistics computed on the same map as mandatory baselines; decision rules, tests and predictions
+frozen in a public repository before the data are read; and checks of the scoring chain across machines. The second is its application
+to one method of the pre-trained-embedding family, the DANTE scores, which are patch-level novelty scores of a frozen
+DINOv2 encoder~\cite{Oquab2024,Darcet2024} on $Q$-transform images.
+
+The outcome for that method is negative, and we report it as such. In four independent measurements (injections evaluated at
+matched support, the transfer of a frozen threshold between observing runs, catalogued glitches at their natural position in 32~s
+windows, and a pre-registered confirmatory test on centred glitches) the DANTE scores add no detection sensitivity to the peak of
+the energy map, which is on the scale of the Omicron
+signal-to-noise ratio and, for short glitches, ranks windows almost identically. An advantage seen on injected narrowband
+sweeps did not reproduce on catalogued Whistle glitches. These results correct statements in our earlier
+preprints~\cite{Cirfeta2026a,Cirfeta2026b,Cirfeta2026c}, which
+motivated the embedding with the failure of pixel-level and linear baselines and did not compare it with excess power.
+
+Sections~\ref{sec:data} to~\ref{sec:protocol} describe the data, the statistics and the protocol. Section~\ref{sec:results} gives
+the results, Sec.~\ref{sec:discussion} what they do and do not show, and Sec.~\ref{sec:release} what is released for others to
+run the same test on their own method.

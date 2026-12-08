@@ -1,0 +1,37 @@
+% Benchmark paper, draft v0. Build: pdflatex main && bibtex main && pdflatex main && pdflatex main
+\documentclass[aps,prd,reprint,superscriptaddress,nofootinbib]{revtex4-2}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\begin{document}
+\title{A validation protocol for unsupervised transient-noise detectors on public LIGO data,\\ and a negative result for
+foundation-model embeddings}
+\author{Luca Cirfeta}
+\affiliation{Independent researcher, Rome, Italy} % TODO(author): e-mail address and ORCID
+\date{\today}
+\begin{abstract}
+% Draft v0. Every number here is also in Sec. V and is covered by tools/check_results_numbers.py.
+Unsupervised methods for transient noise in gravitational-wave detectors are usually evaluated each in its own way, rarely at a
+measured false-alarm rate and rarely against excess power computed on the same input. We describe a validation protocol that uses
+public LIGO strain and the public Gravity Spy catalogue only: populations fixed from metadata before the data are read, a common
+operating point on catalogue-quiet windows, recall per class and per bin of signal-to-noise ratio, energy statistics on the same
+time-frequency map as mandatory baselines, and decision rules frozen in advance. We apply it to patch-level novelty scores of a
+frozen DINOv2 encoder on $Q$-transform images. On 4{,}483 windows with catalogued O3b glitches at their natural position, and on
+2{,}851 windows with the glitch centred, these scores add no detection sensitivity to the peak of the energy map, which is on the scale of the Omicron signal-to-noise ratio. A pre-registered hypothesis, suggested by injections, that a multiscale version
+recovers Whistle glitches that energy does not, is not confirmed. The result concerns the detection of catalogued glitches; it does
+not address uncatalogued transients or morphological characterization. Window lists, per-window scores and code are released so
+that other methods can be tested in the same way.
+\end{abstract}
+\maketitle
+\input{sections/introduction}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/release}
+% TODO(author): acknowledgments (GWOSC statement, Gravity Spy), data availability statement.
+\input{sections/ai_use_disclosure}
+\bibliographystyle{apsrev4-2}
+\bibliography{references}
+\end{document}

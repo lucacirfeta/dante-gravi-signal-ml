@@ -12,7 +12,13 @@ open on arXiv). Second choice: Classical and Quantum Gravity.
 - `sections/methods.tex`: first draft of Data, Statistics under test and Protocol.
 - `sections/ai_use_disclosure.tex`: draft of the disclosure required by APS, with the items the author must make true before signing.
 
-To do: Introduction, Discussion; protocol schematic; injection and threshold-transfer figures; release package; main.tex and references.
+- `sections/introduction.tex`, `sections/discussion.tex`, `sections/release.tex`: first drafts (2026-12-08). The Discussion quotes no number
+  that is not in the Results. Items marked `TODO(author)` need the author.
+- `main.tex`, `references.bib`: REVTeX 4.2 main file and bibliography; 32 entries, each resolved at Crossref or arXiv on 2026-12-08
+  (one, Holm 1979, has no DOI and is marked UNVERIFIED). Build: `pdflatex main && bibtex main && pdflatex main && pdflatex main`.
+
+To do: protocol schematic; injection and threshold-transfer figures; release package (Zenodo archive, score-file format, metrics
+script); definition of the injected signal-to-noise ratio in the Discussion; acknowledgments and data availability statement.
 
 Required by the journal, to prepare: data availability statement (public GWOSC strain, Gravity Spy catalogue on Zenodo, window lists,
 per-window scores and code in this repository and a Zenodo archive); disclosure of the use of AI tools, which were used throughout
