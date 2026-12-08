@@ -1,0 +1,52 @@
+% Methods, draft v0 (2026-12-08). Parameter values are those of the versioned configuration files named in the text.
+\section{Data}\label{sec:data}
+All strain is public GWOSC data at 4096 Hz from the two LIGO detectors: O4a and O4b for the injection and threshold-transfer
+experiments, O3b for the experiments on catalogued glitches. Analysis time is the intersection of the \texttt{DATA} and
+\texttt{CBC\_CAT1} segments (for O3b also without detector-characterization and stochastic hardware injections). The unit of
+analysis is a 32 s window with 4 s of context on each side, required to lie inside one segment.
+
+Catalogued glitches are the Omicron triggers of the Gravity Spy machine-learning classification of O3b (SNR $\geq 7.5$, peak
+frequency 10--2048 Hz), with rows of identical time counted once. A window is \emph{catalogue-quiet} when no trigger of any class or
+confidence lies within 8 s of it. A positive is a window associated with a trigger of machine confidence at least 0.9; labels were
+not vetted by eye. The 4096 s files of O3b were split in two halves by a hash of the file name before any data were read; the 32 s
+experiment used one half and the confirmatory experiment the other.
+
+\section{Statistics under test}\label{sec:methods-stats}
+\paragraph{Map.} Each window is whitened with its context and transformed with the constant-$Q$ transform ($Q$ between 4 and 64 for
+32 s, 4 and 32 for shorter crops, 20--2048 Hz, logarithmic frequency axis). The normalized energy map $E(t,f)$ is the common input of
+all statistics.
+
+\paragraph{DANTE scores.} The map is rendered as a $256 \times 256$ image and passed to a frozen DINOv2 ViT-S/14 encoder with
+registers at 518 px, which returns 1369 patch embeddings. The \emph{native score} is the mean of the $k = 68$ largest patch
+novelties, the novelty of a patch being one minus its largest cosine similarity to the centroids of a reference index built on O4a
+background. The multiscale statistic A1 uses five endpoints, the 32 s window and four crops of 0.5, 1, 2 and 4 s centred in it, each
+with its own O4a reference; each endpoint score is converted to an empirical upper-tail probability against calibration windows, and
+the joint statistic is the largest $-\log_{10}$ of the five. No reference, index or model parameter is fitted on the data under test.
+
+\paragraph{Energy statistics.} On the same map: the \emph{peak} $\max E$; the \emph{top-$k$ patch energy}, the mean of the $k$
+largest averages of $E$ over the $37 \times 37$ encoder patches; and the \emph{mean} over all patches. For comparisons with A1 each
+is evaluated on the same five endpoints and combined in the same way.
+
+\paragraph{Learned linear baseline.} Principal components of the logarithm of the patch-averaged map, fitted on quiet windows and
+cross-fitted in five folds by file; the score is the mean squared residual after projection.
+
+\section{Protocol}\label{sec:protocol}
+\paragraph{Frozen contracts.} For each experiment the populations, the selection of windows, the decision rules, the tests and the
+reading rules were written and committed to the public repository before the corresponding data were read; window lists were built
+from segment metadata and the catalogue only, with hash-based selection. Predictions were written in advance. Deviations of execution
+are listed in the reports. Exploratory analyses are labelled as such.
+
+\paragraph{Operating point.} Every method is compared at the same false-alarm rate on quiet data. In the 32 s experiment the threshold
+of a method is the 99th percentile of its statistic on catalogue-quiet background windows. In the centred experiment tail probabilities
+and the threshold of the joint statistic come from 1500 quiet calibration windows per detector, and the rate is checked on 750
+held-out quiet windows with a one-sided exact binomial test (Holm over methods); if the check fails, the detector is read first at
+matched rate, with thresholds set on the held-out windows.
+
+\paragraph{Cells and tests.} Recall is reported per detector, class and bin of catalogue SNR, never pooled across classes. Paired
+comparisons use the exact McNemar test on windows of a cell, with Holm correction over the cells of a family; a per-class label is
+assigned by a fixed rule and called stable only if unchanged when the thresholds are moved to the bounds of their bootstrap intervals.
+Intervals come from bootstrap over 4096 s files.
+
+\paragraph{Chain validation.} Before each experiment the scoring chain was run on windows with stored scores: image and raw-data hashes
+had to match and scores to agree within $10^{-5}$. Each experiment was split between two machines, and a subset of windows was computed
+on both.
