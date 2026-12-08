@@ -69,11 +69,19 @@ trials the ratio of the second to the first depends on the family: 0.79 for Blip
 every cell in which A1 leads by at least 0.2 lies between 7.5 and 14, at the lower edge of the catalogue. The three families recovered by no
 method do not move the peak of the centred crops from its quiet-data value at any injected amplitude (ratio 0.20).
 
-The catalogued Whistles show the same dependence on extent. Below SNR 15, those longer than the median catalogue duration (0.39~s
+A first look at the catalogued Whistles suggested the same dependence on extent. Below SNR 15, those longer than the median catalogue duration (0.39~s
 in H1, 0.29~s in L1) are recovered more often by A1 than by the peak statistic (H1: 0.79 against 0.70, 22 against 11 discordant
 windows; L1: 0.83 against 0.71, 23 against 5); the shorter ones are not (H1: 0.37 against 0.52, 7 against 24; L1: 0.50 against 0.50,
-8 against 8). This split was chosen after the data were seen, among three that we examined (duration, bandwidth, their product),
-and we attach no test to it.
+8 against 8). This split was chosen after the data were seen, among three that we examined (duration, bandwidth, their product), and we attach no
+test to it. It is also not robust: when tail probabilities and thresholds are taken from a third of the quiet calibration windows
+(500 per detector), the long Whistles give 0.75 against 0.77 in H1 (12 against 14) and 0.80 against 0.77 in L1 (12 against 7).
+
+On the same subset we computed energy statistics that integrate over part of the map at pixel level, read like all the others: the
+mean of the $N$ largest pixels of the $256\times256$ map, and the largest summed excess over a connected group of pixels above a
+threshold $T$. For Whistles integration does not help: on the long ones the cluster statistic with $T=3$ recovers 0.23 (H1) and 0.48
+(L1), far below both A1 and the peak. For slow scattering at SNR 7.5--10 it is the best statistic: 0.97 (H1) and 0.77 (L1), against
+0.87 and 0.43 for the peak and 0.18 and 0.18 for A1. The best energy baseline therefore depends on the morphology, and the peak is
+not it for extended broadband glitches.
 
 \subsection{A learned linear baseline}\label{sec:res-pca}
 A third entry, the reconstruction error of a principal-component model fitted to the patch-energy grids of quiet windows, was

@@ -8,7 +8,7 @@ open on arXiv). Second choice: Classical and Quantum Gravity.
 - `figures/`: `fig_recall_32s.png`, `fig_recall_centred.png`, `fig_peak_vs_omicron.png`.
 - `sections/results.tex`: first draft of the Results section.
 - `tools/check_results_numbers.py`: recomputes every number quoted in the Results from the committed summaries, cell tables and scores
-  (131 checks, all passing on 2026-12-08). Run it after any change to the text or to the data.
+  (148 checks, all passing on 2026-12-08). Run it after any change to the text or to the data.
 - `sections/methods.tex`: first draft of Data, Statistics under test and Protocol.
 - `sections/ai_use_disclosure.tex`: draft of the disclosure required by APS, with the items the author must make true before signing.
 
@@ -18,7 +18,7 @@ open on arXiv). Second choice: Classical and Quantum Gravity.
   (one, Holm 1979, has no DOI and is marked UNVERIFIED). Build: `pdflatex main && bibtex main && pdflatex main && pdflatex main`.
 
 - Added 2026-12-08: `figures/fig_protocol.png`, `fig_injection_scale.png`, `fig_threshold_transfer.png`; exploratory Sec. V.F on the
-  amplitude scale of the injections and the extent of the transient; the checker now has 131 checks.
+  amplitude scale of the injections and the extent of the transient; the checker now has 148 checks.
 
 - Release: `BENCHMARK_RELEASE.md` at the repository root and `scripts/diagnostics/benchmark_entry/evaluate_entry.py` (entry tool,
   validated by reproducing the committed summaries from the committed DANTE scores).
