@@ -1,0 +1,90 @@
+% Results, draft v0 (2026-12-08). Numbers copied from the reports in scripts/diagnostics/*/REPORT.md and docs/; to be checked by a
+% claims script before submission. Recalls are fractions of windows; brackets are 95% intervals from bootstrap over 4096 s files.
+\section{Results}\label{sec:results}
+
+\subsection{Injections at matched support}\label{sec:res-inj}
+On 7{,}440 injections centred in O4a windows, with every statistic evaluated on the same five endpoints and combined in the same way,
+the multiscale statistic A1 recovers 2{,}695 injections, the peak of the energy map 2{,}364, the top-$k$ patch energy 2{,}268 and the
+mean energy 2{,}137. The ordering depends on morphology. A1 is above all three energy statistics for the two narrowband sweeping
+families: Whistle at injected SNR 32 (100\% in both detectors, against at most 18\% in H1 and 40\% in L1) and NarrowChirp at SNR 16
+(43\% and 30\%, against at most 5\%). For Blip the peak energy is at least as good (94\% and 98\% at SNR 16, against 60\% and 56\%).
+Three synthetic families are recovered by no method. These results motivated the single confirmatory hypothesis of
+Sec.~\ref{sec:res-centred}.
+
+\subsection{Transfer of the frozen threshold from O4a to O4b}\label{sec:res-transfer}
+The O4a threshold of the native score was calibrated on background from which candidate neighbourhoods had been removed. On 5{,}040
+unselected O4a windows per detector it flags 1.25\% [0.91, 1.63] (H1) and 2.98\% [1.85, 4.33] (L1), not 1\%. Applied unchanged to
+5{,}040 unselected O4b windows per detector, the flagged fraction changes by a factor 1.28 (97.5\% interval [0.86, 1.98]) in H1 and
+0.89 [0.53, 1.61] in L1: the pre-registered criterion of stability within a factor two holds in both. The positive control of that
+experiment was invalid, because the period chosen for it has documented glitches in laser channels and not in the strain; the control
+was replaced by the experiments below.
+
+\subsection{Catalogued glitches at their natural position in 32 s windows}\label{sec:res-32s}
+Figure~\ref{fig:recall32} shows the recall of 4{,}483 windows that contain a single Gravity Spy class, at a threshold that flags 1\% of
+catalogue-quiet windows. The control is valid: the loudest class (\textsc{Extremely\_Loud}, SNR $\geq 100$) is recovered completely by
+every method in both detectors. The peak of the energy map is at least as good as the native score in every class with enough
+windows; in H1 this reading is stable when the thresholds are moved to the bounds of their intervals. Examples in H1: Blip at SNR
+30--100, 0.97 against 0.40; Tomte at 10--15, 1.00 against 0.30; slow scattering at 7.5--10, 0.97 against 0.15. The fraction of windows
+flagged by the native score and by no energy statistic is at most 0.05 in 49 of the 50 cells. A blip of SNR 7.5--10 somewhere in a
+32 s window is invisible to all four statistics (area under the ROC curve between 0.44 and 0.59).
+
+\subsection{Confirmatory test: centred Whistles, multiscale statistic}\label{sec:res-centred}
+The single pre-registered hypothesis was that, with the catalogued trigger at the centre of the window, A1 recovers Whistles that the
+same joint statistic built on energy does not, for all three energy statistics. It was tested on files that the previous experiment
+had not read. \emph{The hypothesis is not confirmed} (Fig.~\ref{fig:recallcentred}). In L1, A1 and the peak statistic are equal in the
+four SNR cells; the largest difference is at SNR 7.5--10, 0.63 [0.54, 0.71] against 0.52 [0.42, 0.61], with 28 against 12 discordant
+windows (Holm-adjusted $p = 0.10$), and it vanishes at matched rate (20 against 19). In H1 the rate check failed for the mean-energy
+statistic, so the pre-registered reading is at matched rate, where the peak statistic is better at SNR 7.5--10 (0.57 against 0.40,
+adjusted $p = 0.004$); at the calibration threshold the two are equal (0.57 against 0.53). A1 is clearly more sensitive than the two
+integrated energy statistics in both detectors below SNR 30 (L1 at 7.5--10: 70 against 1 and 67 against 3 discordant windows).
+
+Two properties of the positives bound what this test can show. First, the comparison discriminates only below SNR 15: in L1, 47\% of
+the catalogued Whistles at SNR 15--30 and 24\% at 30--100 have no excess power in the centred crops of the public strain
+($\sqrt{2E_{\rm peak}}$ below half the catalogue SNR), and both A1 and the peak statistic recover essentially all the others. The
+recall of every method is therefore not monotonic in SNR. The missing Whistles are not those that peak near the upper edge of the
+band; we have not identified the cause. Second, for short glitches the peak statistic is nearly the variable that selected the
+positives (Sec.~\ref{sec:res-omicron}); for Whistles it is not, and there A1 only equals it.
+
+For the descriptive classes, centred Blip, Tomte and Koi fish above SNR 10--15 are recovered by every method. In H1 the energy
+statistics are far better than A1 for scattering at low SNR (slow scattering at 10--15: 1.00, 0.95 and 0.92 against 0.18).
+
+\subsection{The peak statistic is an Omicron-equivalent baseline}\label{sec:res-omicron}
+Figure~\ref{fig:omicron} compares $\sqrt{2E_{\rm peak}}$ of the centred crops with the Omicron SNR in the catalogue (exploratory, not
+pre-registered). The two are on the same scale, with median ratio 1.02 (H1) and 1.09 (L1). For Blip, Tomte and Koi fish the rank
+correlation is 0.97--1.00: on these classes any comparison with the peak statistic is close to a comparison with the selection
+variable. For Whistle it is 0.18 (H1) and 0.44 (L1).
+
+\subsection{A learned linear baseline}\label{sec:res-pca}
+A third entry, the reconstruction error of a principal-component model fitted to the patch-energy grids of quiet windows, was
+pre-registered as descriptive and computed from stored grids. The rule for the number of components stopped at its cap: 64 components
+explain between 21\% and 34\% of the variance, so the grids of quiet data are close to white and the model has little to learn. On
+catalogued glitches the ordering is: peak energy at or above the DANTE scores, DANTE scores above this model. With the glitch centred
+the gap is wide (L1 Blip at SNR 15--30: 1.00 against 0.12; L1 Whistle at 7.5--10: 0.63 against 0.40); the model is above the native
+score only for fast scattering. In H1 at matched rate it recovers nothing, because more than 1\% of held-out quiet windows exceed every
+calibration window.
+
+% ---- figures ----
+\begin{figure*}
+\includegraphics[width=\textwidth]{figures/fig_recall_32s.png}
+\caption{Recall of catalogued O3b glitches at their natural position in 32 s windows, at a threshold flagging 1\% of catalogue-quiet
+windows, against the Omicron SNR of the loudest trigger in the window. One column per Gravity Spy class with at least two SNR cells;
+50 to 100 windows per point; bars are 95\% intervals (10{,}000 bootstrap resamples of 4096 s files, thresholds re-estimated).}
+\label{fig:recall32}
+\end{figure*}
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{figures/fig_recall_centred.png}
+\caption{Recall with the catalogued trigger at the centre of the window, joint statistic over five endpoints (32 s and centred crops
+of 0.5, 1, 2 and 4 s), on files not read by the experiment of Fig.~\ref{fig:recall32}. H1 is shown at matched rate, as pre-registered
+after its rate check failed; L1 at the calibration threshold. Whistle is the confirmatory class; the others are descriptive.
+60 to 150 windows per point; bars are 95\% intervals (2{,}000 bootstrap resamples of 4096 s files).}
+\label{fig:recallcentred}
+\end{figure*}
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{figures/fig_peak_vs_omicron.png}
+\caption{Peak-energy statistic of the centred crops against the Omicron SNR of the target trigger in the Gravity Spy catalogue, for the
+2{,}851 positive windows of Fig.~\ref{fig:recallcentred}. The dashed line marks equality. In L1 a group of catalogued Whistles has no
+excess power in the public strain at the catalogued time.}
+\label{fig:omicron}
+\end{figure*}

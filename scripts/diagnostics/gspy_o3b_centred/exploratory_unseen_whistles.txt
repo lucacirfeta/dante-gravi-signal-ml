@@ -1,0 +1,19 @@
+ratio = sqrt(2 x largest peak energy over the four centred crops) / catalogue SNR of the target
+H1 Whistle n=225: fraction with ratio < 0.5 = 0.04; catalogue peak frequency quartiles [ 492.  841. 1254.] Hz
+   peak frequency    0- 512 Hz: n= 62  median ratio 1.08  fraction with ratio < 0.5: 0.03  median SNR 8.5
+   peak frequency  512-1024 Hz: n= 80  median ratio 0.89  fraction with ratio < 0.5: 0.05  median SNR 9.4
+   peak frequency 1024-1536 Hz: n= 49  median ratio 0.89  fraction with ratio < 0.5: 0.00  median SNR 9.1
+   peak frequency 1536-1800 Hz: n= 18  median ratio 0.94  fraction with ratio < 0.5: 0.11  median SNR 9.3
+   peak frequency 1800-2049 Hz: n= 16  median ratio 1.03  fraction with ratio < 0.5: 0.00  median SNR 10.1
+   SNR 7.5-10: n=150  fraction with ratio < 0.5: 0.00
+   SNR 10-15: n= 75  fraction with ratio < 0.5: 0.11
+L1 Whistle n=586: fraction with ratio < 0.5 = 0.21; catalogue peak frequency quartiles [ 766. 1038. 1440.] Hz
+   peak frequency    0- 512 Hz: n= 73  median ratio 1.03  fraction with ratio < 0.5: 0.12  median SNR 11.5
+   peak frequency  512-1024 Hz: n=208  median ratio 1.01  fraction with ratio < 0.5: 0.30  median SNR 15.6
+   peak frequency 1024-1536 Hz: n=196  median ratio 1.09  fraction with ratio < 0.5: 0.22  median SNR 16.2
+   peak frequency 1536-1800 Hz: n= 76  median ratio 1.09  fraction with ratio < 0.5: 0.09  median SNR 24.5
+   peak frequency 1800-2049 Hz: n= 33  median ratio 1.07  fraction with ratio < 0.5: 0.03  median SNR 13.2
+   SNR 7.5-10: n=150  fraction with ratio < 0.5: 0.00
+   SNR 10-15: n=150  fraction with ratio < 0.5: 0.13
+   SNR 15-30: n=150  fraction with ratio < 0.5: 0.47
+   SNR 30-100: n=136  fraction with ratio < 0.5: 0.24
